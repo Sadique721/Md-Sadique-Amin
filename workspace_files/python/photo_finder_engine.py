@@ -15,9 +15,9 @@ YUNET_PATH = str(MODELS_DIR / "face_detection_yunet_2023mar.onnx")
 SFACE_PATH = str(MODELS_DIR / "face_recognition_sface_2021dec.onnx")
 
 DESTINATION_DIR = BASE_DIR / "my_single_photos"
-LOG_JSON_PATH = BASE_DIR / "moved_photos_manifest.json"
-LOG_CSV_PATH = BASE_DIR / "moved_photos_manifest.csv"
-PROGRESS_LOG_PATH = BASE_DIR / "scan_progress.log"
+LOG_JSON_PATH = BASE_DIR / "workspace_files" / "json" / "moved_photos_manifest.json"
+LOG_CSV_PATH = BASE_DIR / "workspace_files" / "csv" / "moved_photos_manifest.csv"
+PROGRESS_LOG_PATH = BASE_DIR / "workspace_files" / "log" / "scan_progress.log"
 
 # Reference photos of Md Sadique Amin
 REFERENCE_PATHS = [

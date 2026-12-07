@@ -4,8 +4,8 @@ import sys
 from pathlib import Path
 
 BASE_DIR = Path(r"D:\current using file\Mine\Md Sadique Amin")
-JSON_PATH = BASE_DIR / "biometrics_database.json"
-TARGET_MD = BASE_DIR / "md-sadique-amin-face.md"
+JSON_PATH = BASE_DIR / "workspace_files" / "json" / "biometrics_database.json"
+TARGET_MD = BASE_DIR / "workspace_files" / "md" / "md-sadique-amin-face.md"
 
 def generate_monumental_markdown():
     print("Loading biometrics database...")
@@ -696,8 +696,8 @@ def generate_monumental_markdown():
     
     # Save both with hyphen and with space
     targets = [
-        BASE_DIR / "md-sadique-amin-face.md",
-        BASE_DIR / "md sadique amin face.md"
+        BASE_DIR / "workspace_files" / "md" / "md-sadique-amin-face.md",
+        BASE_DIR / "workspace_files" / "md" / "md sadique amin face.md"
     ]
     for target in targets:
         with open(target, "w", encoding="utf-8") as f:

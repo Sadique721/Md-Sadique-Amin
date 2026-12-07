@@ -16,7 +16,7 @@ def build_manifest():
     files = sorted(f for f in os.listdir(REFS_DIR) if f.lower().endswith((".jpg", ".jpeg", ".png")))
     data = {
         "subject": "Md Sadique Amin",
-        "biometric_spec": "final_face_biometrics_2026.json",
+        "biometric_spec": "workspace_files/json/final_face_biometrics_2026.json",
         "reference_count": len(files),
         "files": [os.path.join(REFS_DIR, f) for f in files],
     }

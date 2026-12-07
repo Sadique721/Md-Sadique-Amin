@@ -27,7 +27,7 @@ class DailyMasterFaceEngine:
             os.path.join(MASTER_REFS_DIR, "dec07_frontal_smile_IMG20261207101239.jpg"),
             os.path.join(MASTER_REFS_DIR, "nov28_daylight_eyes_IMG20261128092713.jpg"),
             os.path.join(PROJECT_ROOT, "final_photos", "sadique_final_face_master_2026.jpg"),
-            os.path.join(PROJECT_ROOT, "amin_gold_standard_face.jpg"),
+            os.path.join(PROJECT_ROOT, "workspace_files", "jpg", "amin_gold_standard_face.jpg"),
         ]
 
     def get_today_str(self):
@@ -51,7 +51,7 @@ class DailyMasterFaceEngine:
 
     def deploy_daily_excel_catalog(self):
         from engines.sadique_catalog_engine import generate_master_excel
-        out = os.path.join(PROJECT_ROOT, "Sadique_Master_Production_Catalog.xlsx")
+        out = os.path.join(PROJECT_ROOT, "workspace_files", "xlsx", "Sadique_Master_Production_Catalog.xlsx")
         generate_master_excel(out)
         return out
 

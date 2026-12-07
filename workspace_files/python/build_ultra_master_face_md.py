@@ -5,8 +5,8 @@ import numpy as np
 from pathlib import Path
 
 BASE_DIR = Path(r"D:\current using file\Mine\Md Sadique Amin")
-JSON_PATH = BASE_DIR / "biometrics_database.json"
-LONG_JSON_PATH = BASE_DIR / "longitudinal_age_biometrics.json"
+JSON_PATH = BASE_DIR / "workspace_files" / "json" / "biometrics_database.json"
+LONG_JSON_PATH = BASE_DIR / "workspace_files" / "json" / "longitudinal_age_biometrics.json"
 
 def build_authoritative_master_specification():
     print("Loading biometrics database...", flush=True)
@@ -710,8 +710,8 @@ def build_authoritative_master_specification():
     print(f"Total lines generated: {len(lines)}", flush=True)
 
     targets = [
-        BASE_DIR / "md-sadique-amin-face.md",
-        BASE_DIR / "md sadique amin face.md"
+        BASE_DIR / "workspace_files" / "md" / "md-sadique-amin-face.md",
+        BASE_DIR / "workspace_files" / "md" / "md sadique amin face.md"
     ]
     for target in targets:
         with open(target, "w", encoding="utf-8") as f:

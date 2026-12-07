@@ -28,7 +28,7 @@ if sys.platform.startswith("win"):
         pass
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = PROJECT_ROOT / "md_sadique_amin_automation_records.db"
+DB_PATH = PROJECT_ROOT / "workspace_files" / "db" / "md_sadique_amin_automation_records.db"
 EXCEL_PATH = PROJECT_ROOT / "reports" / "daily_performance.xlsx"
 
 RESULTS = []

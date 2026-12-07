@@ -7,8 +7,8 @@ from collections import Counter
 BASE_DIR = Path(r"D:\current using file\Mine\Md Sadique Amin")
 PHOTOS_DIR = BASE_DIR / "my_single_photos"
 DETAILS_DIR = BASE_DIR / "amin-details-images"
-MANIFEST_PATH = BASE_DIR / "moved_photos_manifest.json"
-OUTPUT_LOG = BASE_DIR / "amin_details_images_manifest.json"
+MANIFEST_PATH = BASE_DIR / "workspace_files" / "json" / "moved_photos_manifest.json"
+OUTPUT_LOG = BASE_DIR / "workspace_files" / "json" / "amin_details_images_manifest.json"
 
 DETAILS_DIR.mkdir(parents=True, exist_ok=True)
 

@@ -152,7 +152,7 @@ def analyze_cohort_photos():
                 "samples": records[:5]
             }
 
-    out_file = BASE_DIR / "longitudinal_age_biometrics.json"
+    out_file = BASE_DIR / "workspace_files" / "json" / "longitudinal_age_biometrics.json"
     with open(out_file, "w", encoding="utf-8") as f:
         json.dump(cohort_results, f, indent=2)
     print(f"--> Successfully saved longitudinal biometrics to {out_file}", flush=True)

@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 ================================================================================
@@ -39,7 +39,7 @@ ENGINES_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = ENGINES_DIR.parent
 EXPORTS_DIR = PROJECT_ROOT / "exports" / "instagram_infographics"
 EXPORTS_DIR.mkdir(parents=True, exist_ok=True)
-DB_PATH = PROJECT_ROOT / "md_sadique_amin_automation_records.db"
+DB_PATH = PROJECT_ROOT / "workspace_files" / "db" / "md_sadique_amin_automation_records.db"
 REPORTS_DIR = PROJECT_ROOT / "reports"
 EXCEL_PATH = REPORTS_DIR / "daily_performance.xlsx"
 
@@ -49,7 +49,7 @@ FACE_PORTRAITS = [
     PROJECT_ROOT / "final_face_references" / "dec07_frontal_neutral_IMG20261207101248.jpg",
     PROJECT_ROOT / "final_face_references" / "dec07_frontal_smile_IMG20261207101239.jpg",
     PROJECT_ROOT / "final photos" / "amin_look2_suit_anchor_24yo.jpg",
-    PROJECT_ROOT / "amin_gold_standard_face.jpg",
+    PROJECT_ROOT / "workspace_files" / "jpg" / "amin_gold_standard_face.jpg",
 ]
 
 def init_sqlite():

@@ -168,7 +168,7 @@ class DailyProductionPackager:
             json.dump(pack, f, indent=2, ensure_ascii=False)
 
         # Update Master Production Excel Catalog if openpyxl available
-        excel_path = os.path.join(PROJECT_ROOT, "Sadique_Master_Production_Catalog.xlsx")
+        excel_path = os.path.join(PROJECT_ROOT, "workspace_files", "xlsx", "Sadique_Master_Production_Catalog.xlsx")
         self._export_to_excel(slots, excel_path, cycle_date)
 
         return pack

@@ -187,14 +187,14 @@ Every cloned upstream repository resides cleanly inside [`third_party/`](third_p
 
 | Metric / Attribute | Locked Specification | Source / Enforcement |
 | :--- | :--- | :--- |
-| **Canonical File** | `final_photos/sadique_profile_permanent.jpg` (`1024x1024` JPEG, `727,797` B) | [`MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md`](MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md) |
-| **SHA-256 Digest** | `6c80afb1a6b6680e7308d2ab82443fc4ef8fb0ab3eb6890d8eca8c3e86ad5f5c` | [`final_face_biometrics_2026.json`](final_face_biometrics_2026.json) + `GEMINI.md` Rule 8 |
+| **Canonical File** | `final_photos/sadique_profile_permanent.jpg` (`1024x1024` JPEG, `727,797` B) | [`workspace_files/md/MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md`](workspace_files/md/MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md) |
+| **SHA-256 Digest** | `6c80afb1a6b6680e7308d2ab82443fc4ef8fb0ab3eb6890d8eca8c3e86ad5f5c` | [`workspace_files/json/final_face_biometrics_2026.json`](workspace_files/json/final_face_biometrics_2026.json) + `GEMINI.md` Rule 8 |
 | **Skin Calibration** | Fair-clear North-Indian warm tone (`#E2B199`) | Calibrated Dec 2026 |
 | **Cranial & Hair** | Frontal `fWHR`: `0.8125` · Thick volumetric pompadour black hair · Full dark groomed beard | `v5.2.0` Master Spec |
 | **Iris Signature** | Olive-hazel green iris with warm amber center & distinct dark limbal ring | Dec 2026 Reference |
 | **Neck Mark Signature** | **ONLY** single tiny flat `1.5mm` brown *til* on viewer's left lower neck base (clean right neck, zero raised bump/*massa*) | Visual + SFace QA |
 | **SFace Similarity** | `1.0000` Self · `0.7794` vs Master Centroid · `0.6856` vs Dec 7 Smile · `0.5616` vs Dec 7 Neutral | [`integrations/biometric_enterprise_gate.py`](integrations/biometric_enterprise_gate.py) |
-| **3D Mesh & Studio** | [`amin_canonical_3d_face_mesh.obj`](amin_canonical_3d_face_mesh.obj) + interactive Three.js viewer ([`index.html`](index.html)) | Local 3D Studio |
+| **3D Mesh & Studio** | [`workspace_files/obj/amin_canonical_3d_face_mesh.obj`](workspace_files/obj/amin_canonical_3d_face_mesh.obj) + interactive Three.js viewer ([`index.html`](index.html)) | Local 3D Studio |
 | **Voice Signature** | `120 Hz` Edge-TTS (`hi-IN-MadhurNeural` Hindi/Hinglish & `en-IN-PrabhatNeural` English); mandatory `"Hello everyone!"`, `0%` `"Namaste"` | [`engines/voice_synthesizer.py`](engines/voice_synthesizer.py) + `consistency_gate.py` |
 | **Image Synthesis** | Native `gemini-3.1-flash-image` (`image-generator`) — zero synthetic OpenCV geometric face drawing | Global Rule 5 |
 
@@ -237,13 +237,18 @@ Md Sadique Amin/
 │   ├── ADR_002_POSTIZ_TRANSACTIONAL_OUTBOX.md
 │   └── API_SPECIFICATION.md               # REST / FastAPI / CLI / Postiz / Termux endpoint contract
 ├── sadique_cli.py                         # Unified CLI (status | face | verify | enterprise | localize | api | architecture | publora)
-├── verify_and_integrate_all_tools.py      # Dependency & artifact integrity auditor
 ├── index.html                             # 3D Three.js Biometric Master Suite + Prompt Builder
 ├── web_launchpad.html                     # Google Stitch dark slate studio launchpad
-├── final_face_biometrics_2026.json        # Machine-readable v5.2.0 biometric database
-├── MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md
-├── amin_canonical_3d_face_mesh.obj        # Canonical 3D cephalometric mesh
 ├── avatar.jpg & favicon.ico               # Root locked avatar (727,797 B) & favicon
+│
+├── workspace_files/                       # Cleanly grouped workspace utilities & artifacts by file type
+│   ├── python/                            # 24 standalone automation, biometric & studio scripts
+│   ├── json/                              # Biometric JSON databases & manifests (final_face_biometrics_2026.json, etc.)
+│   ├── md/                                # Authoritative face specs, manuals & voice architecture docs
+│   ├── jpg/                               # Supplemental portraits & LinkedIn banners
+│   ├── obj/                               # Canonical 3D cephalometric mesh (.obj)
+│   ├── csv/ & xlsx/                       # Photo manifests & Master Production Catalog workbook
+│   └── db/ & log/                         # Runtime automation SQLite DB & scanner logs (gitignored)
 │
 ├── final_photos/                          # Locked official portraits & banner masters
 │   └── sadique_profile_permanent.jpg      # Canonical 1024x1024 SHA256 6c80afb1...
@@ -341,7 +346,7 @@ python sadique_cli.py localize
 python sadique_cli.py api
 
 # 5. Run full toolchain & 24h analytics audit
-python verify_and_integrate_all_tools.py
+python .\workspace_files\python\verify_and_integrate_all_tools.py
 python .\engines\analytics_reporter.py
 
 # 6. Launch Localized MoneyPrinterTurbo WebUI (Port 8501 — Hinglish/Hindi/English)
@@ -362,7 +367,7 @@ python sadique_cli.py publora
 ## 9. Database Ledgers, Testing & Quality Gates
 
 - **Primary Production Ledger:** [`data/md_sadique_amin_production_ledger.db`](data/md_sadique_amin_production_ledger.db) — SQLite WAL ledger tracking generated daily assets (`daily_production_slots`), 30-day anti-repetition checks, AND Postiz multi-channel publishing jobs (`enterprise_publish_outbox`).
-- **Automation Log Ledger:** [`md_sadique_amin_automation_records.db`](md_sadique_amin_automation_records.db) + Excel telemetry ([`reports/daily_performance.xlsx`](reports/daily_performance.xlsx)).
+- **Automation Log Ledger:** [`workspace_files/db/md_sadique_amin_automation_records.db`](workspace_files/db/md_sadique_amin_automation_records.db) + Excel telemetry ([`reports/daily_performance.xlsx`](reports/daily_performance.xlsx)).
 
 ```powershell
 # Run ALL unit & integration tests across all 6 modules:

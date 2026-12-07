@@ -24,7 +24,7 @@ if sys.platform.startswith("win"):
         pass
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-AUTOMATION_DB = ROOT_DIR / "md_sadique_amin_automation_records.db"
+AUTOMATION_DB = ROOT_DIR / "workspace_files" / "db" / "md_sadique_amin_automation_records.db"
 LEDGER_DB = ROOT_DIR / "data" / "md_sadique_amin_production_ledger.db"
 
 

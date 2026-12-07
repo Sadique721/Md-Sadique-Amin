@@ -84,7 +84,7 @@ def generate_master_excel(output_path: Optional[str] = None, target_date: Option
     Handles open file locks gracefully with fallback copies.
     """
     if not output_path:
-        output_path = os.path.join(PROJECT_ROOT, "Sadique_Master_Production_Catalog.xlsx")
+        output_path = os.path.join(PROJECT_ROOT, "workspace_files", "xlsx", "Sadique_Master_Production_Catalog.xlsx")
     if not target_date:
         target_date = datetime.now()
 

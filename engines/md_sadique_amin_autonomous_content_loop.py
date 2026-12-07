@@ -34,7 +34,7 @@ if sys.platform.startswith("win"):
 ENGINES_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = ENGINES_DIR.parent
 PIPELINE_DIR = ENGINES_DIR / "youtube_shorts_pipeline"
-DB_PATH = PROJECT_ROOT / "md_sadique_amin_automation_records.db"
+DB_PATH = PROJECT_ROOT / "workspace_files" / "db" / "md_sadique_amin_automation_records.db"
 REPORTS_DIR = PROJECT_ROOT / "reports"
 EXCEL_PATH = REPORTS_DIR / "daily_performance.xlsx"
 

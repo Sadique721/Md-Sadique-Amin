@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 
 BASE_DIR = Path(r"D:\current using file\Mine\Md Sadique Amin")
-OBJ_OUT = BASE_DIR / "amin_canonical_3d_face_mesh.obj"
+OBJ_OUT = BASE_DIR / "workspace_files" / "obj" / "amin_canonical_3d_face_mesh.obj"
 
 def generate_3d_face_obj():
     print("Generating Canonical 3D Anthropometric Face Mesh (.obj) for Md Sadique Amin...")

@@ -39,7 +39,7 @@ class MasterEndToEndVerification(unittest.TestCase):
     def test_01_canonical_face_anchor_integrity(self):
         """Verifies ground-truth 2026 biometric spec and Dec 7 primary frontal anchor exist and are non-empty."""
         face_path = os.path.join(_ROOT, "final_face_references", "dec07_frontal_neutral_IMG20261207101248.jpg")
-        spec_path = os.path.join(_ROOT, "final_face_biometrics_2026.json")
+        spec_path = os.path.join(_ROOT, "workspace_files", "json", "final_face_biometrics_2026.json")
         self.assertTrue(os.path.exists(face_path), f"Canonical Dec 7 face missing: {face_path}")
         self.assertTrue(os.path.exists(spec_path), f"Biometric 2026 spec missing: {spec_path}")
 

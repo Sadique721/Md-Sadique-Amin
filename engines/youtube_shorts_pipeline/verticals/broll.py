@@ -59,7 +59,7 @@ def _fallback_frame(i: int, out_dir: Path) -> Path:
         Path(r"D:/current using file/Mine/Md Sadique Amin/final_face_references/dec07_frontal_neutral_IMG20261207101248.jpg"),
         Path(r"D:/current using file/Mine/Md Sadique Amin/final_face_references/dec07_frontal_smile_IMG20261207101239.jpg"),
         Path(r"D:/current using file/Mine/Md Sadique Amin/final photos/amin_look2_suit_anchor_24yo.jpg"),
-        Path(r"D:/current using file/Mine/Md Sadique Amin/amin_gold_standard_face.jpg"),
+        Path(r"D:/current using file/Mine/Md Sadique Amin/workspace_files/jpg/amin_gold_standard_face.jpg"),
     ]
     valid_faces = [f for f in face_candidates if f.exists()]
     

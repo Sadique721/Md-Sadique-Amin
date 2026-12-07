@@ -20,7 +20,7 @@ def main():
 
     if args.command == "status":
         print(f"Workspace : {ROOT}")
-        print(f"Specs     : {(ROOT / 'final_face_biometrics_2026.json').exists()}")
+        print(f"Specs     : {(ROOT / 'workspace_files' / 'json' / 'final_face_biometrics_2026.json').exists()}")
         print(f"Avatar    : {(ROOT / 'final_photos' / 'sadique_profile_permanent.jpg').exists()}")
         print(f"Refs      : {len(list((ROOT / 'final_face_references').glob('*.jpg')))} files")
         print(f"DB        : {(ROOT / 'data' / 'md_sadique_amin_production_ledger.db').exists()}")

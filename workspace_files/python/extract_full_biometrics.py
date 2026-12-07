@@ -15,7 +15,7 @@ SFACE_PATH = str(MODELS_DIR / "face_recognition_sface_2021dec.onnx")
 
 PHOTOS_DIR = BASE_DIR / "my_single_photos"
 AMIN_IMAGES_DIR = BASE_DIR / "amin-images"
-OUTPUT_JSON = BASE_DIR / "biometrics_database.json"
+OUTPUT_JSON = BASE_DIR / "workspace_files" / "json" / "biometrics_database.json"
 
 detector = cv2.FaceDetectorYN.create(YUNET_PATH, "", (320, 320), 0.65, 0.3, 5000)
 recognizer = cv2.FaceRecognizerSF.create(SFACE_PATH, "")

@@ -5,4 +5,4 @@ workspace:
   type: Modern Software Engineering & AI Studio Workstation
   desk: Matte dark oak desk with ultrawide monitor running Spring Boot / Python IDE
   lighting: Balanced 5200K key softbox with warm practical desk accent
-identity_ref: final_face_biometrics_2026.json
+identity_ref: workspace_files/json/final_face_biometrics_2026.json

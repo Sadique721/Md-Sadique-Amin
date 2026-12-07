@@ -12,7 +12,7 @@ def generate_look_1_clean_crewneck():
     src_path = os.path.join(BASE_DIR, "my_single_photos", "IMG_20210826_175346953.jpg")
     img = cv2.imread(src_path)
     if img is None:
-        src_path = os.path.join(BASE_DIR, "amin_gold_standard_face.jpg")
+        src_path = os.path.join(BASE_DIR, "workspace_files", "jpg", "amin_gold_standard_face.jpg")
         img = cv2.imread(src_path)
     
     H_orig, W_orig = img.shape[:2]
@@ -87,7 +87,7 @@ def generate_look_1_clean_crewneck():
 def generate_look_2_black_suit():
     print("[2/4] Crafting Look 2: Age 24 — Tailored Black Suit & Tie in Executive Office...")
     # We already have the perfected master black suit
-    src = os.path.join(BASE_DIR, "amin_linkedin_profile_suit.jpg")
+    src = os.path.join(BASE_DIR, "workspace_files", "jpg", "amin_linkedin_profile_suit.jpg")
     if os.path.exists(src):
         img = Image.open(src)
         out_path = os.path.join(FINAL_DIR, "amin_look2_suit_anchor_24yo.jpg")
@@ -99,7 +99,7 @@ def generate_look_3_cyberpunk_fullbeard():
     src_path = os.path.join(BASE_DIR, "scratch", "current_2026_face_references", "amin_wa_ref_0.jpg")
     img = cv2.imread(src_path)
     if img is None:
-        src_path = os.path.join(BASE_DIR, "amin_gold_standard_face.jpg")
+        src_path = os.path.join(BASE_DIR, "workspace_files", "jpg", "amin_gold_standard_face.jpg")
         img = cv2.imread(src_path)
         
     # Scale to 2048x2048 centered
@@ -194,7 +194,7 @@ def generate_look_3_cyberpunk_fullbeard():
 
 def generate_look_4_royal_sherwani():
     print("[4/4] Crafting Look 4: Age 22 — Royal Imperial Ivory & Gold Silk Sherwani (Palace Golden Hour)...")
-    face_path = os.path.join(BASE_DIR, "amin_gold_standard_face.jpg")
+    face_path = os.path.join(BASE_DIR, "workspace_files", "jpg", "amin_gold_standard_face.jpg")
     img = cv2.imread(face_path)
     upscaled = cv2.resize(img, (2048, 2048), interpolation=cv2.INTER_LANCZOS4)
     
