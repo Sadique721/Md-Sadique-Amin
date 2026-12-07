@@ -1,18 +1,18 @@
 <!-- ========== ANIMATED WAVE HEADER BANNER ========== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:8b5cf6&height=210&section=header&text=Md%20Sadique%20Amin&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20Architect%20%7C%20Biometric%20Identity%20%26%20Autonomous%20Studio%20Hub&descAlignY=62&descAlign=50" width="100%" alt="Md Sadique Amin Animated Wave Header" />
+  <img src="assets/header_wave.svg" width="100%" alt="Md Sadique Amin Animated Wave Header" />
 </p>
 
 <!-- ========== TYPING ANIMATION INTRO ========== -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=22D3EE&center=true&vCenter=true&width=780&lines=Senior+System+Design+%7C+DIP+%2B+Circuit+Breaker+%2B+Saga;ONNX+YuNet+%2B+SFace+128-D+%2B+InstantID+5-Pt+Biometrics;6+Upstream+Repos+Cloned+%26+Localized+(EN+%2F+HI+%2F+Hinglish);Postiz+Public+API+v1+%2B+MCP+%2B+SQLite+Transactional+Outbox;3D+Three.js+Studio+%2B+Android+ADB+%2F+Termux+Edge+Node" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=600&color=22D3EE&center=true&vCenter=true&width=720&lines=System+Design+%7C+DIP+%2B+Circuit+Breaker+%2B+Saga;YuNet+%2B+SFace+128-D+%2B+InstantID+5-Pt+Biometrics;6+Cloned+Repos+%2B+EN+%2F+HI+%2F+Hinglish+Localization;Postiz+REST+v1+%2B+MCP+%2B+SQLite+Outbox+Queue;3D+Three.js+Studio+%2B+Android+ADB+%2F+Termux+Node" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- ========== ENTERPRISE STATUS & STACK BADGES ========== -->
 <p align="center">
-  <a href="https://github.com/Sadique721/Md-Sadique-Amin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Sadique721/Md-Sadique-Amin/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20Pipeline&color=10b981&labelColor=0b0f19" alt="CI Status" /></a>
+  <a href="https://github.com/Sadique721/Md-Sadique-Amin/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI%20Pipeline-GitHub%20Actions%20Ready-10b981?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0b0f19" alt="CI Status" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0b0f19" alt="Python 3.11+" />
   <img src="https://img.shields.io/badge/FastAPI-Enterprise%20Control%20Plane-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0b0f19" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Biometrics-YuNet%20%2B%20SFace%20%2B%20InstantID-22d3ee?style=for-the-badge&logo=opencv&logoColor=white&labelColor=0b0f19" alt="Biometrics" />
@@ -406,5 +406,5 @@ python -m unittest discover -s tests -v
 
 <!-- ========== ANIMATED WAVE FOOTER ========== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:8b5cf6&height=120&section=footer&width=100%" alt="Md Sadique Amin Animated Wave Footer" />
+  <img src="assets/footer_wave.svg" width="100%" alt="Md Sadique Amin Animated Wave Footer" />
 </p>

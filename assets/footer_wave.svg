@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+
+  <path fill="rgba(11,15,25,0.14)" d="M0,45 Q300,95 600,45 Q900,0 1200,52 L1200,130 L0,130 Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,45 Q300,95 600,45 Q900,0 1200,52 L1200,130 L0,130 Z;
+              M0,55 Q300,5 600,58 Q900,98 1200,40 L1200,130 L0,130 Z;
+              M0,45 Q300,95 600,45 Q900,0 1200,52 L1200,130 L0,130 Z" />
+  </path>
+
+  <path fill="url(#footerGrad)" d="M0,62 Q320,12 620,62 Q920,112 1200,55 L1200,130 L0,130 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,62 Q320,12 620,62 Q920,112 1200,55 L1200,130 L0,130 Z;
+              M0,48 Q320,104 620,54 Q920,8 1200,68 L1200,130 L0,130 Z;
+              M0,62 Q320,12 620,62 Q920,112 1200,55 L1200,130 L0,130 Z" />
+  </path>
+</svg>

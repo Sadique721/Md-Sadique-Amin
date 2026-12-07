@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="waveFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0.0" />
+    </linearGradient>
+    <pattern id="techGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Main Waving Header Banner -->
+  <path fill="url(#bgGrad)" d="M0,0 L1200,0 L1200,158 Q960,215 600,165 Q240,115 0,175 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,0 L1200,0 L1200,158 Q960,215 600,165 Q240,115 0,175 Z;
+              M0,0 L1200,0 L1200,172 Q900,120 600,178 Q300,220 0,156 Z;
+              M0,0 L1200,0 L1200,158 Q960,215 600,165 Q240,115 0,175 Z" />
+  </path>
+
+  <!-- Subtle Overlay Grid & Secondary Wave -->
+  <path fill="url(#techGrid)" d="M0,0 L1200,0 L1200,165 Q900,205 600,160 Q300,115 0,165 Z" />
+  <path fill="rgba(11,15,25,0.16)" d="M0,0 L1200,0 L1200,140 Q880,192 580,145 Q280,98 0,152 Z">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0,0 L1200,0 L1200,140 Q880,192 580,145 Q280,98 0,152 Z;
+              M0,0 L1200,0 L1200,155 Q860,110 560,165 Q260,205 0,138 Z;
+              M0,0 L1200,0 L1200,140 Q880,192 580,145 Q280,98 0,152 Z" />
+  </path>
+
+  <!-- Accent Orbs -->
+  <circle cx="140" cy="52" r="48" fill="rgba(255,255,255,0.08)" />
+  <circle cx="1070" cy="64" r="64" fill="rgba(255,255,255,0.08)" />
+  <circle cx="1015" cy="96" r="32" fill="rgba(16,185,129,0.18)" />
+
+  <!-- Primary Typography -->
+  <text x="600" y="76" text-anchor="middle"
+        font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+        font-size="48" font-weight="800" fill="#ffffff" letter-spacing="1.2">
+    Md Sadique Amin
+  </text>
+  <text x="600" y="114" text-anchor="middle"
+        font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+        font-size="19" font-weight="600" fill="#e0f2fe" letter-spacing="0.6">
+    AI Systems Architect | Biometric Identity &amp; Autonomous Studio Hub
+  </text>
+</svg>
