@@ -17,6 +17,12 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install core runtime dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install opencv-python-headless numpy pillow pyyaml requests fastapi pydantic imageio-ffmpeg loguru edge-tts httpx
 
       - name: Verify permanent avatar SHA-256 lock
         run: |

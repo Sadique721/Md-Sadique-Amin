@@ -62,10 +62,7 @@ class MoneyPrinterEnterpriseEngine:
         aspect: str = "9:16",
         duration_sec: float = 12.0,
     ) -> Dict[str, Any]:
-        """Construct upstream MoneyPrinterTurbo VideoParams safely in local Python."""
-        from app.models.schema import VideoAspect, VideoConcatMode, VideoParams
-
-        aspect_enum = VideoAspect.landscape if aspect == "16:9" else VideoAspect.portrait
+        """Construct upstream MoneyPrinterTurbo VideoParams safely (or fallback schema if uncloned)."""
         voice_name = "en-IN-PrabhatNeural" if language == "en" else "hi-IN-MadhurNeural"
 
         if language == "en":
@@ -84,22 +81,42 @@ class MoneyPrinterEnterpriseEngine:
                 "Enterprise AI automation aur modern tech stack ka yeh real demo dekhein!"
             )
 
-        params = VideoParams(
-            video_subject=subject,
-            video_script=script,
-            video_terms=f"{subject}, AI architecture, software engineering, Md Sadique Amin",
-            video_aspect=aspect_enum,
-            video_concat_mode=VideoConcatMode.sequential,
-            video_clip_duration=max(3, int(round(duration_sec / 3))),
-            voice_name=voice_name,
-            subtitle_enabled=True,
-            font_name="BeVietnamPro-Bold.ttf",
-        )
+        clip_dur = max(3, int(round(duration_sec / 3)))
+        video_terms = f"{subject}, AI architecture, software engineering, Md Sadique Amin"
+        try:
+            from app.models.schema import VideoAspect, VideoConcatMode, VideoParams
+
+            aspect_enum = VideoAspect.landscape if aspect == "16:9" else VideoAspect.portrait
+            params: Any = VideoParams(
+                video_subject=subject,
+                video_script=script,
+                video_terms=video_terms,
+                video_aspect=aspect_enum,
+                video_concat_mode=VideoConcatMode.sequential,
+                video_clip_duration=clip_dur,
+                voice_name=voice_name,
+                subtitle_enabled=True,
+                font_name="BeVietnamPro-Bold.ttf",
+            )
+            aspect_val = aspect_enum.value
+        except ImportError:
+            aspect_val = "16:9" if aspect == "16:9" else "9:16"
+            params = {
+                "video_subject": subject,
+                "video_script": script,
+                "video_terms": video_terms,
+                "video_aspect": aspect_val,
+                "video_concat_mode": "sequential",
+                "video_clip_duration": clip_dur,
+                "voice_name": voice_name,
+                "subtitle_enabled": True,
+                "font_name": "BeVietnamPro-Bold.ttf",
+            }
         return {
             "params": params,
             "voice_name": voice_name,
             "script": script,
-            "aspect": aspect_enum.value,
+            "aspect": aspect_val,
             "media_inputs": [
                 str(p) for p in (PERMANENT_AVATAR, GITHUB_BANNER, YT_THUMBNAIL) if p.exists()
             ],
