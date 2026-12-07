@@ -70,6 +70,7 @@
 
 1. [Permanent Official Profile Picture & Visual Showcase](#1-permanent-official-profile-picture--visual-showcase)
 2. [A-to-Z Enterprise Architecture](#2-a-to-z-enterprise-architecture)
+   - [2A. Complete A-to-Z System Architecture & End-to-End Diagrams (Main Purpose + Functions)](#2a-complete-a-to-z-system-architecture--end-to-end-diagrams-main-purpose--functions)
    - [Senior System Design Patterns & Layered Modules (`core/`, `docs/`, `.github/`)](#2b-senior-system-design-patterns--layered-modules-core-docs-github)
 3. [Upstream Repositories Integrated, Localized & Attribution Matrix](#3-upstream-repositories-integrated-localized--attribution-matrix)
    - [Image 1: `rushindrasinha/youtube-shorts-pipeline` (Verticals v3)](#image-1-rushindrasinhayoutube-shorts-pipeline-verticals-v3)
@@ -113,6 +114,119 @@ flowchart LR
     D --> E["5. Transactional Outbox & Distribution<br/>Postiz REST v1 + MCP + Meta Graph + Android ADB"]
     E --> F["6. Persistence & Observability<br/>SQLite WAL + Excel Reports + Web Launchpad + Termux Daemon"]
 ```
+
+### 2A. Complete A-to-Z System Architecture & End-to-End Diagrams (Main Purpose + Functions)
+
+> [!IMPORTANT]
+> **Main Purpose of This Repository:** Deliver a **100% Identity-Locked, Offline-Resilient Autonomous Personal AI Creator & Multi-Platform Publishing Hub** for **Md Sadique Amin** — locking real facial biometrics + `120 Hz` bilingual voice (`EN`/`HI`/`Hinglish`), discovering daily Tech/AI topics, generating Shorts/Reels/portraits safely with zero hallucinated faces, and publishing across **Instagram, Threads, LinkedIn, Facebook, YouTube, Postiz, Publora Cloud, and Android ADB/Termux** under strict Circuit Breaker, Anti-Repetition, and Kill-Switch controls.
+
+#### 1) Complete A-to-Z Ecosystem Architecture (Purpose, Modules, Functions & Features)
+
+```mermaid
+flowchart TB
+    MAIN_GOAL["MAIN PURPOSE: Identity-Locked Autonomous Personal AI Studio, Biometric Guard & Omni-Channel Publisher"]
+
+    subgraph ENTRY["Entrypoints & Control Interfaces"]
+        CLI["sadique_cli.py - Unified CLI (status / architecture / enterprise / localize / publora / api / verify)"]
+        API["integrations/enterprise_api_server.py - FastAPI Control Plane (:8090 /health /studio /avatar.jpg /api/publora/status)"]
+        UI["web_launchpad.html & index.html - Google Stitch Dashboard & Three.js 3D Mesh Studio"]
+        SCHED["orchestrator/master_scheduler.py - 24/7 Autonomous Production & Sync Loop"]
+    end
+
+    subgraph CORE_LAYER["Core System Design & Safety Governance (core/)"]
+        DI["ServiceContainer - Dependency Injection (contracts.py Protocols: IBiometricGate, ITopicHarvester, IVideoSynthesizer, IPublisherAdapter)"]
+        SAGA["EnterpriseSagaOrchestrator - 6-Stage Correlated Execution Flow & Dry-Run Probes"]
+        RES["CircuitBreaker (CLOSED / OPEN / HALF_OPEN) + TokenBucketRateLimiter + Exponential Backoff"]
+        BUS["DomainEventBus - Correlation Audit Log (logs/domain_events.jsonl)"]
+        GUARDS["Safety Gates - state/kill_switch.json + 30-Day Rolling Anti-Repetition Ledger"]
+    end
+
+    subgraph BIO_LAYER["Biometric & 3D Identity Lock Layer"]
+        PERM["Locked Master Avatar - final_photos/sadique_profile_permanent.jpg & avatar.jpg (727,797 B, SHA-256 6c80afb1...)"]
+        MODELS["ONNX Verification - YuNet Detector + SFace 128-D Cosine (>= 0.95 Self / 0.7794 Centroid)"]
+        UP_BIO["InsightFace Umeyama 112x112 Alignment + InstantID 5-Point Keypoints (biometric_enterprise_gate.py)"]
+        CGATE["ConsistencyGate (shared/qa/) - Visual Identity & Neck-Til Protection + Zero-Namaste Check"]
+        MESH["3D Cephalometric Model - workspace_files/obj/amin_canonical_3d_face_mesh.obj & final_face_biometrics_2026.json"]
+    end
+
+    subgraph PROD_LAYER["Topic Intelligence, Scripting & Media Synthesis"]
+        VERT["Verticals v3 Bridge - 16 YAML Niches + Google News India RSS Harvester (verticals_enterprise_bridge.py)"]
+        PACK["DailyProductionPackager - 32-Field Bilingual EN/Hinglish Packs + Mandatory 'Hello everyone!' Greeting"]
+        MPT["MoneyPrinterTurbo Localized - 839 EN/HI/Hinglish Keys (0 CJK) + VideoParams Multi-Scene Engine"]
+        SGPT["ShortGPT Engine - 15-Step Declarative EditingEngine JSON DAG (shortgpt_enterprise.py)"]
+        MEDIA["Edge-TTS 120 Hz (hi-IN-MadhurNeural / en-IN-PrabhatNeural) + Gemini 3.1 Flash Images + FFmpeg 1080x1920 60FPS"]
+    end
+
+    subgraph DIST_LAYER["Distribution, Persistence & Android Hardware Bridge"]
+        PUBLORA["PubloraEnterpriseAdapter - Cloud REST v1 (Draft → S3 PUT → complete-media → update-post) + MCP JSON-RPC (IG/Threads/LinkedIn)"]
+        POSTIZ["PostizEnterprisePublisher - Self-Hosted Public API v1 (36 Social Providers + MCP Manifest)"]
+        META["Native Publishers - publishers/ (Instagram, Facebook, Threads Graph API Fallbacks)"]
+        LEDGER["SQLite WAL + Reports - data/md_sadique_amin_production_ledger.db (Outbox) + workspace_files/xlsx/ & reports/"]
+        MOBILE["Android ADB & Termux Bridge - Device WS9X6LLJXW7H7TFQ + mobile_termux_node (:8765)"]
+    end
+
+    MAIN_GOAL --> ENTRY
+    CLI & API & UI & SCHED --> CORE_LAYER
+    DI --> SAGA
+    SAGA --> RES & BUS & GUARDS
+    SAGA --> PROD_LAYER & BIO_LAYER
+    PERM & MODELS & UP_BIO & MESH --> CGATE
+    VERT --> PACK --> MPT & SGPT --> MEDIA
+    MEDIA --> CGATE
+    CGATE -->|Verified 100%| DIST_LAYER
+    PUBLORA & POSTIZ & META --> LEDGER
+    LEDGER --> MOBILE
+```
+
+#### 2) Runtime A-to-Z Execution Sequence (`Saga -> Biometrics -> S3 Media -> Multi-Platform Sync`)
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant User as User / Cron Trigger
+    participant CLI as sadique_cli.py / master_scheduler.py
+    participant Saga as EnterpriseSagaOrchestrator (core/)
+    participant Topic as Verticals v3 + RSS + Packager
+    participant Gen as MoneyPrinter / ShortGPT / Edge-TTS
+    participant Gate as BiometricEnterpriseGate + ConsistencyGate
+    participant Publora as PubloraEnterpriseAdapter (Cloud REST v1)
+    participant S3 as AWS S3 (publora-prod-media)
+    participant Ledger as SQLite Outbox & DomainEventBus
+    participant ADB as Android ADB / Termux (:8765)
+
+    User->>CLI: Trigger run / cycle / API request
+    CLI->>Saga: Execute correlated pipeline stage plan
+    Saga->>Topic: Fetch AI/Tech news & generate 32-field EN/Hinglish script
+    Topic-->>Saga: Verified script ('Hello everyone!', zero 'Namaste', 30-day unique)
+    Saga->>Gen: Render 1080x1920 60FPS Reel + 120 Hz audio + kinetic captions
+    Gen-->>Gate: Pass rendered asset & portrait anchor
+    Gate->>Gate: Verify SHA-256 lock + YuNet/SFace 128-D + InstantID 5-pt + ConsistencyGate
+    alt Biometric Gate REJECTS
+        Gate->>Ledger: Log failure event and abort publishing safely
+    else Biometric Gate PASSES
+        Gate->>Publora: publish_or_queue(caption, media_path, platforms)
+        Publora->>Publora: POST /create-post (Draft first, Idempotency-Key)
+        Publora->>Publora: POST /get-upload-url (pre-signed uploadUrl + mediaId)
+        Publora->>S3: HTTP PUT binary bytes (Content-Type only, no x-publora-key)
+        S3-->>Publora: HTTP 200 ETag
+        Publora->>Publora: POST /complete-media/:mediaId (probe metadata to ready)
+        Publora->>Publora: PUT /update-post/:postGroupId (keep draft, schedule, or publishNow)
+        Publora->>Ledger: Record job, emit DomainEvent and update Excel catalog
+        Ledger->>ADB: Sync permanent avatar, reels and XLSX catalog to mobile storage
+    end
+```
+
+#### 3) A-to-Z Feature, Function & Module Responsibility Summary
+
+| Stage | Feature / Function | Primary Implementation | Core Role in System |
+| :--- | :--- | :--- | :--- |
+| **A–C** | CLI, API & Visual Studio Controls | `sadique_cli.py`, `integrations/enterprise_api_server.py`, `web_launchpad.html`, `index.html` | Single-entry operator interface, `:8090` health/telemetry API, 3D viewer, Stitch dark launchpad |
+| **D–G** | DI Container, Saga, Circuit Breakers & Audit Bus | `core/container.py`, `core/saga_orchestrator.py`, `core/resilience.py`, `core/event_bus.py` | Clean SOLID Protocols, correlation-tracked pipelines, fail-fast breakers, JSONL audit logs |
+| **H–K** | Biometric Identity Lock & 5-Pt / 128-D QA | `integrations/biometric_enterprise_gate.py`, `shared/qa/face_gate.py`, `shared/qa/consistency_gate.py` | Enforces immutable `727,797`-B avatar (`SHA-256`), YuNet + SFace + InstantID + Umeyama similarity |
+| **L–O** | Niche Research, Bilingual Pack & Anti-Repetition | `integrations/verticals_enterprise_bridge.py`, `engines/daily_production_packager.py`, `engines/topic_appearance_engine.py` | Scrapes 16 YAML niches/RSS, enforces `32`-field schema, `Hello everyone!` rule & `30`-day topic uniqueness |
+| **P–S** | Video Synthesis, Localized UI & Voice Mastering | `integrations/moneyprinter_enterprise.py`, `integrations/shortgpt_enterprise.py`, `engines/voice_synthesizer.py` | `839`-key `en`/`hi`/`hinglish` UI (`0` CJK leaks), ShortGPT 15-step DAG, `120 Hz` Edge-TTS, FFmpeg 9:16 |
+| **T–W** | Cloud & Self-Hosted Publishing + Outbox Queue | `integrations/publora_enterprise_adapter.py`, `integrations/postiz_enterprise_publisher.py`, `publishers/` | Live Publora REST v1 (`S3 PUT` + `complete-media` + `MCP`), Postiz 36-provider outbox & Meta fallbacks |
+| **X–Z** | SQLite WAL Ledgers, Mobile ADB & Workspace Hygiene | `engines/production_ledger_db.py`, `mobile_termux_node/`, `workspace_files/` | ACID ledgers, Android gallery sync (`WS9X6LLJXW7H7TFQ`), strict `.env` secrecy & `11`-file clean root |
 
 ### 2B. Senior System Design Patterns & Layered Modules (`core/`, `docs/`, `.github/`)
 
