@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <title>Md Sadique Amin — Autonomous Tech & Biometric Studio Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-surface: #111827;
+      --bg-elevated: #1f293d;
+      --glass: rgba(17, 24, 39, 0.75);
+      --brand-primary: #38bdf8;
+      --brand-glow: #0284c7;
+      --brand-accent: #10b981;
+      --brand-warning: #f59e0b;
+      --text-primary: #f9fafb;
+      --text-secondary: #94a3b8;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-highlight: rgba(56, 189, 248, 0.35);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.12), transparent 45%), var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      padding: 24px;
+      line-height: 1.5;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .hero {
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-highlight);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      align-items: center;
+      box-shadow: 0 0 25px rgba(56, 189, 248, 0.15);
+      margin-bottom: 24px;
+    }
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 2px solid var(--brand-primary);
+    }
+    h1, h2, h3 { font-family: 'Outfit', sans-serif; }
+    h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 4px; }
+    .subtitle { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 12px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--brand-primary);
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+    }
+    .badge.ok { color: var(--brand-accent); border-color: rgba(16, 185, 129, 0.35); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 16px;
+      backdrop-filter: blur(10px);
+    }
+    .card h3 { color: var(--brand-primary); font-size: 1.05rem; margin-bottom: 8px; }
+    .card p, .card li { color: var(--text-secondary); font-size: 0.9rem; }
+    .mono { font-family: 'JetBrains Mono', monospace; color: var(--text-primary); font-size: 0.85rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--brand-primary);
+      border: 1px solid var(--border-highlight);
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .btn:hover { background: var(--brand-glow); color: var(--text-primary); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <img class="avatar" src="final_photos/sadique_profile_permanent.jpg" alt="Md Sadique Amin Permanent Official Profile Picture" />
+      <div>
+        <h1>Md Sadique Amin — Autonomous Tech &amp; Biometric Studio Hub</h1>
+        <p class="subtitle">Full-Stack Software Engineer (Java / Spring Boot / AI &amp; ML) &bull; Self-Contained Personal Project Workspace</p>
+        <div class="badges">
+          <span class="badge ok">PROJECT: 100% ISOLATED</span>
+          <span class="badge">Frontal fWHR: 0.8125 | SFace: 0.7794</span>
+          <span class="badge">Skin: #E2B199 (Fair-Clear)</span>
+          <span class="badge">Voice: Prabhat / Madhur (~120 Hz)</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Biometric Ground Truth (2026)</h3>
+        <p>88% weighted on Oct–Dec 2026 captures across <span class="mono">1,105</span> verified real photos.</p>
+        <p class="mono" style="margin-top:8px;">final_face_biometrics_2026.json<br/>MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md</p>
+      </article>
+      <article class="card">
+        <h3>Standalone Databases</h3>
+        <p>Zero external junctions or shared tokens. Dedicated SQLite ledgers inside this workspace:</p>
+        <p class="mono" style="margin-top:8px;">data/md_sadique_amin_production_ledger.db<br/>md_sadique_amin_automation_records.db</p>
+      </article>
+      <article class="card">
+        <h3>Social &amp; Engineering Channels</h3>
+        <p>IG: <span class="mono">@md_sadique_amin_721</span> &bull; Threads/YT: <span class="mono">@mdsadiqueamin721</span></p>
+        <div class="links">
+          <a class="btn" href="https://github.com/Sadique721" target="_blank" rel="noopener">GitHub (Sadique721)</a>
+          <a class="btn" href="https://myportfoliositesadique.netlify.app/" target="_blank" rel="noopener">Portfolio</a>
+          <a class="btn" href="https://www.linkedin.com/in/md-sadique-amin-b6a948198/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Enterprise Cloned Integrations</h3>
+        <p>Upgraded low/stub modules with 6 cloned repositories in <span class="mono">third_party/</span> &amp; unified adapters in <span class="mono">integrations/</span>:</p>
+        <p class="mono" style="margin-top:8px;">Verticals v3 (16 niches) &bull; MoneyPrinterTurbo (EN/HI/Hinglish)<br/>Postiz v1 + MCP (36 providers) &bull; ShortGPT DAG &bull; YuNet/SFace + InstantID 5-pt</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

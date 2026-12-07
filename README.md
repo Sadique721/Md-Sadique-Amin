@@ -1,0 +1,286 @@
+<div align="center">
+  <img src="assets/thumbnails/sadique_github_readme_banner_16x9.jpg" alt="Md Sadique Amin — AI Systems Architect Hero Banner" width="100%" />
+</div>
+
+<br />
+
+<img src="assets/icons/sadique_icon_128x128.png" width="96" height="96" align="right" alt="Md Sadique Amin Official App Icon" />
+
+# Md Sadique Amin — Enterprise Autonomous Digital Identity, Biometric Studio & Multi-Channel Content Hub
+
+**B.E. Computer Science & Engineering (GEC Patan, 2023–2026) · Full-Stack Software Engineer (Java / Spring Boot / AI & ML) · Keyanna Technology Pvt Ltd**  
+*Begusarai, Bihar / Ahmedabad, Gujarat · Isolated Personal Architecture & Multi-Repository Enterprise Fusion*
+
+> A 100% self-contained personal AI identity, 3D/2D biometric verification, localized Hinglish/Hindi/English video generation, and omnichannel social automation platform uniting custom anthropometric modeling (`v5.2.0`) with **6 cloned & integrated open-source upstream repositories** (`youtube-shorts-pipeline`, `MoneyPrinterTurbo`, `postiz-app`, `ShortGPT`, `insightface`, and `InstantID`).
+
+---
+
+## Table of Contents
+
+1. [Permanent Official Profile Picture & Visual Showcase](#1-permanent-official-profile-picture--visual-showcase)
+2. [A-to-Z Enterprise Architecture](#2-a-to-z-enterprise-architecture)
+3. [Upstream Repositories Integrated, Localized & Attribution Matrix](#3-upstream-repositories-integrated-localized--attribution-matrix)
+   - [Image 1: `rushindrasinha/youtube-shorts-pipeline` (Verticals v3)](#image-1-rushindrasinhayoutube-shorts-pipeline-verticals-v3)
+   - [Image 2: `harry0703/MoneyPrinterTurbo` (Chinese -> Localized EN / Hindi / Hinglish)](#image-2-harry0703moneyprinterturbo-chinese-ui-translated-to-english--hindi--hinglish)
+   - [Image 3: `gitroomhq/postiz-app` (Unified Scheduler & MCP Server)](#image-3-gitroomhqpostiz-app-enterprise-multi-channel-distribution--mcp)
+   - [Complementary Cloned Upgrades: `ShortGPT`, `InsightFace`, `InstantID`](#complementary-cloned-upgrades-shortgpt-insightface-instantid)
+4. [Biometric & Voice Ground-Truth Specification (`v5.2.0`)](#4-biometric--voice-ground-truth-specification-v520)
+5. [Icon & Favicon Pack (`assets/icons/`)](#5-icon--favicon-pack-assetsicons)
+6. [Complete Repository Directory Map](#6-complete-repository-directory-map)
+7. [Synchronized Storage & Mobile ADB / Termux Bridge](#7-synchronized-storage--mobile-adb--termux-bridge)
+8. [Step-by-Step Installation, Setup & Usage Guide](#8-step-by-step-installation-setup--usage-guide)
+9. [Database Ledgers, Testing & Quality Gates](#9-database-ledgers-testing--quality-gates)
+10. [GitHub Status, Dual-Identity Git Policy & Official Channels](#10-github-status-dual-identity-git-policy--official-channels)
+
+---
+
+## 1. Permanent Official Profile Picture & Visual Showcase
+
+The canonical `1024x1024` portrait ([`final_photos/sadique_profile_permanent.jpg`](final_photos/sadique_profile_permanent.jpg), **`727,797` bytes**) is bit-for-bit locked across local engines, web hubs, global Antigravity directives, and mobile Android/Termux endpoints.
+
+<div align="center">
+
+| Canonical Official Avatar (`1:1`) | GitHub & README Banner (`16:9`) | YouTube Studio Thumbnail (`16:9`) |
+| :---: | :---: | :---: |
+| <img src="final_photos/sadique_profile_permanent.jpg" width="220" alt="Md Sadique Amin Permanent Official Profile Picture" /> | <img src="assets/thumbnails/sadique_github_readme_banner_16x9.jpg" width="320" alt="Md Sadique Amin GitHub README Banner" /> | <img src="assets/thumbnails/sadique_youtube_studio_thumbnail_16x9.jpg" width="320" alt="Md Sadique Amin YouTube Studio Thumbnail" /> |
+| `final_photos/sadique_profile_permanent.jpg` | `assets/thumbnails/sadique_github_readme_banner_16x9.jpg` | `assets/thumbnails/sadique_youtube_studio_thumbnail_16x9.jpg` |
+
+</div>
+
+---
+
+## 2. A-to-Z Enterprise Architecture
+
+Previously "low/normal" or stubbed modules (histogram-only face checks, missing `character.consistency_gate`, external cross-repo `verticals` editable path, single-image zoompan stubs, and fragile direct social tokens) have been replaced with a cohesive 6-layer enterprise pipeline:
+
+```mermaid
+flowchart LR
+    A["1. Trend & Niche Discovery<br/>Verticals v3 (16 YAMLs) + Google News RSS"] --> B["2. Bilingual Script & Localization<br/>Hello everyone! + Zero-Namaste + EN/HI/Hinglish"]
+    B --> C["3. Biometric & Consistency Gate<br/>YuNet + SFace 128-D + InstantID 5-Pt + SHA-256 Lock"]
+    C --> D["4. Multi-Engine Media Synthesis<br/>MoneyPrinterTurbo (Localized) + ShortGPT DAG + Edge-TTS 120Hz"]
+    D --> E["5. Transactional Outbox & Distribution<br/>Postiz REST v1 + MCP + Meta Graph + Android ADB"]
+    E --> F["6. Persistence & Observability<br/>SQLite WAL + Excel Reports + Web Launchpad + Termux Daemon"]
+```
+
+---
+
+## 3. Upstream Repositories Integrated, Localized & Attribution Matrix
+
+Every cloned upstream repository resides cleanly inside [`third_party/`](third_party/) and connects to workspace-isolated enterprise adapters inside [`integrations/`](integrations/):
+
+| Repo / Reference | Local Clone Path | Integration Module(s) | Previous Weak / Stub Layer Replaced | Exact Concept / Feature Used |
+| :--- | :--- | :--- | :--- | :--- |
+| **Image 1:** [`rushindrasinha/youtube-shorts-pipeline`](https://github.com/rushindrasinha/youtube-shorts-pipeline) (`v3.1.0`) | [`third_party/youtube-shorts-pipeline/`](third_party/youtube-shorts-pipeline/) | [`integrations/verticals_enterprise_bridge.py`](integrations/verticals_enterprise_bridge.py) + [`engines/youtube_shorts_pipeline/`](engines/youtube_shorts_pipeline/) | Editable `verticals` previously pointed outside workspace; isolated + upgraded | 16 YAML niche profiles, RSS/Trends/Reddit discovery, Whisper ASS captions, retry backoff, YouTube upload |
+| **Image 2:** [`harry0703/MoneyPrinterTurbo`](https://github.com/harry0703/MoneyPrinterTurbo) (`v1.3.11`) | [`third_party/MoneyPrinterTurbo/`](third_party/MoneyPrinterTurbo/) | [`integrations/moneyprinter_enterprise.py`](integrations/moneyprinter_enterprise.py) + [`engines/moneyprinter_md_sadique_amin_adapter.py`](engines/moneyprinter_md_sadique_amin_adapter.py) | Chinese-only UI/config + 100-line hardcoded FFmpeg stub referencing older portraits | Full `839`-key i18n translated to **Hinglish & Hindi** (`0` CJK leaks), `VideoParams` schema, SRT subtitles, multi-scene zoompan, localized `config.toml` |
+| **Image 3:** [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) | [`third_party/postiz-app/`](third_party/postiz-app/) | [`integrations/postiz_enterprise_publisher.py`](integrations/postiz_enterprise_publisher.py) + [`integrations/postiz_mcp_manifest.json`](integrations/postiz_mcp_manifest.json) + [`orchestrator/master_scheduler.py`](orchestrator/master_scheduler.py) | Hardcoded `media.mdsadiqueamin.dev` URL + fragile manual single-API scripts | Official `/public/v1/{upload,posts,integrations,find-slot}` REST contracts, 36 social providers, `/mcp` manifest, SQLite outbox queue (`enterprise_publish_outbox`) |
+| [`RayVentura/ShortGPT`](https://github.com/RayVentura/ShortGPT) | [`third_party/ShortGPT/`](third_party/ShortGPT/) | [`integrations/shortgpt_enterprise.py`](integrations/shortgpt_enterprise.py) + [`engines/shortgpt_md_sadique_amin_adapter.py`](engines/shortgpt_md_sadique_amin_adapter.py) | 98-line single-image Ken Burns stub | Declarative `EditingEngine` + `15` `EditingStep` JSON DAG schemas (`ADD_VOICEOVER_AUDIO`, `SHOW_IMAGE`, `ADD_CAPTION_SHORT`) |
+| [`deepinsight/insightface`](https://github.com/deepinsight/insightface) | [`third_party/insightface/`](third_party/insightface/) | [`integrations/biometric_enterprise_gate.py`](integrations/biometric_enterprise_gate.py) + [`shared/qa/face_gate.py`](shared/qa/face_gate.py) | Naive `128x128` RGB pixel histogram dot product in `face_gate.py` | ArcFace `112x112` canonical destination coords (`face_align.py`) + Umeyama similarity alignment (`cv2.estimateAffinePartial2D`) |
+| [`instantX-research/InstantID`](https://github.com/instantX-research/InstantID) | [`third_party/InstantID/`](third_party/InstantID/) | [`integrations/biometric_enterprise_gate.py`](integrations/biometric_enterprise_gate.py) + [`shared/qa/consistency_gate.py`](shared/qa/consistency_gate.py) | Broken missing `character.consistency_gate` import in `master_scheduler.py` | 5-point anatomical keypoint (`kps`) geometry + IPD measurement alongside YuNet (`232 KB`) & SFace (`38.7 MB`) ONNX 128-D verification |
+
+### Image 1: `rushindrasinha/youtube-shorts-pipeline` (Verticals v3)
+- **What it does in this project:** Drives structured niche intelligence (`niches/*.yaml` across `16` categories including `tech`, `science`, `education`, `finance`, `entertainment`), multi-source trend scraping, resilient retry logic, Whisper ASS subtitles, and YouTube Shorts assembly.
+- **Upgrade performed:** Removed cross-project package coupling (`1 social media automation handler file`), reinstalled `verticals 3.1.0` editable strictly from [`engines/youtube_shorts_pipeline`](engines/youtube_shorts_pipeline), cloned full upstream reference in [`third_party/youtube-shorts-pipeline`](third_party/youtube-shorts-pipeline), and wrapped it via [`integrations/verticals_enterprise_bridge.py`](integrations/verticals_enterprise_bridge.py) locked to [`final_photos/sadique_profile_permanent.jpg`](final_photos/sadique_profile_permanent.jpg).
+
+### Image 2: `harry0703/MoneyPrinterTurbo` (Chinese UI Translated to English / Hindi / Hinglish)
+- **What it does in this project:** Powers multi-scene video synthesis, FastAPI + Streamlit WebUI (`webui/Main.py`), `VideoParams` orchestration, SRT/ASS subtitle timing, and BGM mixing.
+- **Complete Localization from Chinese (`zh-CN`) to Md Sadique Amin's Languages:**
+  - Upstream `MoneyPrinterTurbo` ships primarily in Simplified Chinese (`zh.json`, Chinese comments, `moonshot` default LLM, `MicrosoftYaHeiBold.ttc`).
+  - Added full **`839`-key localized language files**:
+    - [`third_party/MoneyPrinterTurbo/webui/i18n/hinglish.json`](third_party/MoneyPrinterTurbo/webui/i18n/hinglish.json) (`"Hinglish (Md Sadique Amin Studio)"`)
+    - [`third_party/MoneyPrinterTurbo/webui/i18n/hi.json`](third_party/MoneyPrinterTurbo/webui/i18n/hi.json) (`"हिन्दी (Hindi — Md Sadique Amin)"`)
+    - [`config/moneyprinter_i18n_en_hi.json`](config/moneyprinter_i18n_en_hi.json) (master workspace bundle covering `en`, `hinglish`, `hi` with **`0` CJK characters**).
+  - Reconfigured [`third_party/MoneyPrinterTurbo/config.toml`](third_party/MoneyPrinterTurbo/config.toml) & mirrored [`config/moneyprinter_sadique_config.toml`](config/moneyprinter_sadique_config.toml) (`language = "hinglish"`, `video_language = "hi-IN"`, `llm_provider = "ollama"`, `video_source = "local"`, `voice_name = "hi-IN-MadhurNeural"`, `font_name = "BeVietnamPro-Bold.ttf"`, zero Chinese comments or prompts).
+  - Launch anytime via [`scripts/start_moneyprinter_webui.ps1`](scripts/start_moneyprinter_webui.ps1).
+
+### Image 3: `gitroomhq/postiz-app` (Enterprise Multi-Channel Distribution & MCP)
+- **What it does in this project:** Replaces ad-hoc single-platform tokens and broken URLs with an enterprise social publishing backend supporting **36 social provider adapters** (`instagram`, `facebook`, `threads`, `youtube`, `linkedin`, `x`, `reddit`, `pinterest`, `discord`, `slack`, `telegram`, etc.) and an official **Model Context Protocol (MCP)** interface (`http://localhost:4007/mcp`).
+- **Integration implemented:**
+  - [`integrations/postiz_enterprise_publisher.py`](integrations/postiz_enterprise_publisher.py) builds exact Public API v1 payloads (`POST /public/v1/upload`, `POST /public/v1/posts`, `GET /public/v1/integrations`) matching `third_party/postiz-app/apps/backend/src/public-api/routes/v1/public.integrations.controller.ts`.
+  - Backs every publish event in a transactional SQLite table (`enterprise_publish_outbox` inside `data/md_sadique_amin_production_ledger.db`) so offline cycles queue reliably and never drop jobs.
+  - Self-hosted Docker launch helper at [`scripts/start_postiz_enterprise.ps1`](scripts/start_postiz_enterprise.ps1) + MCP config template at [`integrations/postiz_mcp_manifest.json`](integrations/postiz_mcp_manifest.json).
+
+### Complementary Cloned Upgrades (`ShortGPT`, `InsightFace`, `InstantID`)
+- **`RayVentura/ShortGPT` -> [`integrations/shortgpt_enterprise.py`](integrations/shortgpt_enterprise.py):** Drives real `EditingEngine` JSON DAG timelines (`ADD_VOICEOVER_AUDIO`, `SHOW_IMAGE`, `ADD_CAPTION_SHORT`) with permanent portrait assets.
+- **`deepinsight/insightface` + `instantX-research/InstantID` -> [`integrations/biometric_enterprise_gate.py`](integrations/biometric_enterprise_gate.py):** Upgrades [`shared/qa/face_gate.py`](shared/qa/face_gate.py) from RGB histogram matching to **OpenCV YuNet + SFace 128-D ONNX cosine verification + 5-point facial keypoint geometry + Umeyama ArcFace alignment**, indexes `9` canonical reference vectors, and provides [`shared/qa/consistency_gate.py`](shared/qa/consistency_gate.py) to repair [`orchestrator/master_scheduler.py`](orchestrator/master_scheduler.py).
+
+---
+
+## 4. Biometric & Voice Ground-Truth Specification (`v5.2.0`)
+
+| Metric / Attribute | Locked Specification | Source / Enforcement |
+| :--- | :--- | :--- |
+| **Canonical File** | `final_photos/sadique_profile_permanent.jpg` (`1024x1024` JPEG, `727,797` B) | [`MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md`](MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md) |
+| **SHA-256 Digest** | `6c80afb1a6b6680e7308d2ab82443fc4ef8fb0ab3eb6890d8eca8c3e86ad5f5c` | [`final_face_biometrics_2026.json`](final_face_biometrics_2026.json) + `GEMINI.md` Rule 8 |
+| **Skin Calibration** | Fair-clear North-Indian warm tone (`#E2B199`) | Calibrated Dec 2026 |
+| **Cranial & Hair** | Frontal `fWHR`: `0.8125` · Thick volumetric pompadour black hair · Full dark groomed beard | `v5.2.0` Master Spec |
+| **Iris Signature** | Olive-hazel green iris with warm amber center & distinct dark limbal ring | Dec 2026 Reference |
+| **Neck Mark Signature** | **ONLY** single tiny flat `1.5mm` brown *til* on viewer's left lower neck base (clean right neck, zero raised bump/*massa*) | Visual + SFace QA |
+| **SFace Similarity** | `1.0000` Self · `0.7794` vs Master Centroid · `0.6856` vs Dec 7 Smile · `0.5616` vs Dec 7 Neutral | [`integrations/biometric_enterprise_gate.py`](integrations/biometric_enterprise_gate.py) |
+| **3D Mesh & Studio** | [`amin_canonical_3d_face_mesh.obj`](amin_canonical_3d_face_mesh.obj) + interactive Three.js viewer ([`index.html`](index.html)) | Local 3D Studio |
+| **Voice Signature** | `120 Hz` Edge-TTS (`hi-IN-MadhurNeural` Hindi/Hinglish & `en-IN-PrabhatNeural` English); mandatory `"Hello everyone!"`, `0%` `"Namaste"` | [`engines/voice_synthesizer.py`](engines/voice_synthesizer.py) + `consistency_gate.py` |
+| **Image Synthesis** | Native `gemini-3.1-flash-image` (`image-generator`) — zero synthetic OpenCV geometric face drawing | Global Rule 5 |
+
+---
+
+## 5. Icon & Favicon Pack (`assets/icons/`)
+
+Losslessly resampled (Lanczos) directly from the untouched permanent portrait:
+
+| Asset | Dimensions | Usage |
+| :--- | :--- | :--- |
+| [`assets/icons/sadique_icon_512x512.png`](assets/icons/sadique_icon_512x512.png) | `512x512` PNG | Android / PWA splash & mobile sync (`/sdcard/DCIM/Md_Sadique_Amin/`) |
+| [`assets/icons/sadique_icon_256x256.png`](assets/icons/sadique_icon_256x256.png) | `256x256` PNG | Desktop / GitHub square emblem |
+| [`assets/icons/sadique_icon_192x192.png`](assets/icons/sadique_icon_192x192.png) | `192x192` PNG | Android home launcher icon |
+| [`assets/icons/apple-touch-icon.png`](assets/icons/apple-touch-icon.png) | `180x180` PNG | iOS / Safari touch icon |
+| [`assets/icons/sadique_icon_128x128.png`](assets/icons/sadique_icon_128x128.png) | `128x128` PNG | README & launchpad emblem |
+| `assets/icons/sadique_icon_{64,48,32,16}x*.png` | `64` / `48` / `32` / `16` PNG | UI avatar & toolbar sprites |
+| [`favicon.ico`](favicon.ico) & [`assets/icons/favicon.ico`](assets/icons/favicon.ico) | Multi-res ICO | HTML launchpad & mobile web daemon favicon |
+
+---
+
+## 6. Complete Repository Directory Map
+
+```text
+Md Sadique Amin/
+├── README.md                              # Complete A-to-Z enterprise guide (this file)
+├── .gitignore                             # Excludes secrets, large personal photo archives, third_party/, DBs
+├── sadique_cli.py                         # Unified CLI (status | face | verify | enterprise | localize | api)
+├── verify_and_integrate_all_tools.py      # Dependency & artifact integrity auditor
+├── index.html                             # 3D Three.js Biometric Master Suite + Prompt Builder
+├── web_launchpad.html                     # Google Stitch dark slate studio launchpad
+├── final_face_biometrics_2026.json        # Machine-readable v5.2.0 biometric database
+├── MD_SADIQUE_AMIN_FINAL_FACE_MASTER_SPEC_2026.md
+├── amin_canonical_3d_face_mesh.obj        # Canonical 3D cephalometric mesh
+├── avatar.jpg & favicon.ico               # Root locked avatar (727,797 B) & favicon
+│
+├── final_photos/                          # Locked official portraits & banner masters
+│   └── sadique_profile_permanent.jpg      # Canonical 1024x1024 SHA256 6c80afb1...
+├── final_face_references/                 # Calibrated ground-truth photo cohort (8 JPEGs)
+├── assets/
+│   ├── icons/                             # Multi-resolution PNGs + apple-touch-icon + .ico
+│   └── thumbnails/                        # Gemini 3.1 Flash 16:9 README banner & YT thumbnail
+├── models/                                # ONNX YuNet (face_detection_yunet_2023mar.onnx) & SFace (38.7 MB)
+│
+├── third_party/                           # Bootstrapped via scripts/setup_third_party_clones.ps1 (gitignored)
+│   ├── youtube-shorts-pipeline/           # Image 1: rushindrasinha/youtube-shorts-pipeline (v3.1.0)
+│   ├── MoneyPrinterTurbo/                 # Image 2: harry0703/MoneyPrinterTurbo (localized EN/HI/Hinglish)
+│   ├── postiz-app/                        # Image 3: gitroomhq/postiz-app (v1 API + 36 providers + MCP)
+│   ├── ShortGPT/                          # RayVentura/ShortGPT (EditingEngine DAG)
+│   ├── insightface/                       # deepinsight/insightface (ArcFace / face_align geometry)
+│   └── InstantID/                         # instantX-research/InstantID (5-point keypoint conditioning)
+│
+├── integrations/                          # Enterprise abstraction layer bridging third_party/
+│   ├── enterprise_hub.py                  # Unified health & diagnostics JSON reporter
+│   ├── enterprise_api_server.py           # FastAPI Studio Control Plane (UI, avatar, biometrics, outbox)
+│   ├── biometric_enterprise_gate.py       # YuNet + SFace + InstantID 5-pt + ArcFace Umeyama gate
+│   ├── verticals_enterprise_bridge.py     # Verticals v3 bridge (16 niches + bilingual hooks)
+│   ├── moneyprinter_enterprise.py         # Localized EN/HI/Hinglish MoneyPrinterTurbo engine
+│   ├── shortgpt_enterprise.py             # ShortGPT EditingEngine step DAG builder + renderer
+│   ├── postiz_enterprise_publisher.py     # Postiz Public API v1 client + SQLite outbox queue
+│   └── postiz_mcp_manifest.json           # MCP endpoint & route reference
+│
+├── engines/                               # Core production engines, TTS, adapters & pipelines
+├── shared/qa/                             # Upgraded face_gate.py & consistency_gate.py
+├── orchestrator/                          # master_scheduler.py (8 posts/day autonomous loop)
+├── publishers/                            # Instagram, Facebook & Threads native API fallbacks
+├── mobile_termux_node/                    # Termux web daemon (port 8765) & ADB controller
+├── config/                                # Accounts, avatar config, localized MoneyPrinter i18n/TOML
+├── data/                                  # SQLite production ledger (md_sadique_amin_production_ledger.db)
+├── scripts/                               # Bootstrapper & launchers (setup_third_party_clones, WebUI, Postiz)
+└── tests/                                 # 33 automated unit & integration tests (all 6 modules)
+```
+
+---
+
+## 7. Synchronized Storage & Mobile ADB / Termux Bridge
+
+All endpoints serve the exact untouched `727,797`-byte permanent portrait (`SHA-256: 6c80afb1...`):
+- **Local:** `final_photos/sadique_profile_permanent.jpg`, `final_photos/sadique_final_face_master_2026.jpg`, `avatar.jpg`, `mobile_termux_node/avatar.jpg`, `shared/identity/face_anchor_permanent.jpg`
+- **Mobile Android (`WS9X6LLJXW7H7TFQ` via `C:\platform-tools\adb.exe`):**
+  - `/sdcard/DCIM/Md_Sadique_Amin/sadique_profile_permanent.jpg` (`727,797` B)
+  - `/sdcard/DCIM/Md_Sadique_Amin/avatar.jpg` (`727,797` B)
+  - `/sdcard/DCIM/Md_Sadique_Amin/sadique_icon_512x512.png` (`435,858` B)
+  - `/sdcard/DCIM/Md_Sadique_Amin/thumbnails/sadique_github_readme_banner_16x9.jpg` (`613,489` B)
+  - `/sdcard/DCIM/Md_Sadique_Amin/thumbnails/sadique_youtube_studio_thumbnail_16x9.jpg` (`582,572` B)
+  - `/sdcard/DCIM/Md_Sadique_Amin/mobile_termux_node/sadique_web_daemon.py`
+
+---
+
+## 8. Step-by-Step Installation, Setup & Usage Guide
+
+### Prerequisites
+- **Python:** `3.11+` (verified on Python `3.14` with `opencv-python 5.0.0`, `pillow 12.3.0`, `moviepy 2.1.2`, `edge-tts 7.3.1`, `fastapi`, `uvicorn`, `streamlit`, `loguru`, `toml`, `pydub`, `tinydb`, `redis`, `openai`, `litellm`, `khatt[video]`, `google-genai`, `openpyxl`, `PyYAML`).
+- **Node.js & Docker (optional, for Postiz self-hosted server):** `node`, `npm`, and Docker Desktop (`docker compose`).
+- **Local LLM (optional zero-cost drafting):** Ollama (`ollama pull qwen2.5:7b-instruct`).
+
+### 1. Clone Repository & Bootstrap All 6 Upstream Modules
+```powershell
+git clone https://github.com/Sadique721/Md-Sadique-Amin.git
+cd Md-Sadique-Amin
+powershell -ExecutionPolicy Bypass -File .\scripts\setup_third_party_clones.ps1
+```
+*(Automatically clones all 6 repos into `third_party/`, isolates `verticals 3.1.0` editable install inside `engines\youtube_shorts_pipeline`, and applies Hinglish/Hindi localization to `MoneyPrinterTurbo`.)*
+
+### 2. Environment Variables / Secrets Configuration
+Create or populate credentials locally (gitignored — never committed):
+- Meta Graph API: copy `secrets/meta_credentials.template.json` -> `secrets/meta_credentials.json` (`META_IG_USER_ID`, `META_PAGE_ID`, `INSTAGRAM_ACCESS_TOKEN`, `FACEBOOK_PAGE_ACCESS_TOKEN`, `THREADS_ACCESS_TOKEN`).
+- Postiz Enterprise Distribution (optional live server): set `POSTIZ_URL` (default `http://localhost:4007/api/public/v1`) and `POSTIZ_API_KEY` (env var or `secrets/postiz_config.json`), plus `SADIQUE_PUBLIC_MEDIA_BASE_URL` if serving direct URLs.
+
+### 3. CLI Operations, FastAPI Server & Web Launchers
+```powershell
+# 1. Core workspace health check
+python sadique_cli.py status
+
+# 2. Live telemetry across all 6 integrated upstream repos & YuNet/SFace gate
+python sadique_cli.py enterprise
+
+# 3. Verify MoneyPrinterTurbo localization (839 keys in en/hi/hinglish, 0 CJK leaks)
+python sadique_cli.py localize
+
+# 4. Start Enterprise FastAPI Control Plane & Launchpad Server (Port 8090)
+python sadique_cli.py api
+
+# 5. Run full toolchain & 24h analytics audit
+python verify_and_integrate_all_tools.py
+python .\engines\analytics_reporter.py
+
+# 6. Launch Localized MoneyPrinterTurbo WebUI (Port 8501 — Hinglish/Hindi/English)
+powershell -ExecutionPolicy Bypass -File .\scripts\start_moneyprinter_webui.ps1
+
+# 7. Launch Self-Hosted Postiz Docker Stack & MCP Server (Port 4007)
+powershell -ExecutionPolicy Bypass -File .\scripts\start_postiz_enterprise.ps1
+
+# 8. Run a single autonomous orchestrator cycle (Biometric Gate -> Render -> Outbox/Publish)
+python .\orchestrator\master_scheduler.py --run-once --topic "Agentic AI Systems Architecture 2026"
+```
+
+---
+
+## 9. Database Ledgers, Testing & Quality Gates
+
+- **Primary Production Ledger:** [`data/md_sadique_amin_production_ledger.db`](data/md_sadique_amin_production_ledger.db) — SQLite WAL ledger tracking generated daily assets (`daily_production_slots`), 30-day anti-repetition checks, AND Postiz multi-channel publishing jobs (`enterprise_publish_outbox`).
+- **Automation Log Ledger:** [`md_sadique_amin_automation_records.db`](md_sadique_amin_automation_records.db) + Excel telemetry ([`reports/daily_performance.xlsx`](reports/daily_performance.xlsx)).
+
+```powershell
+# Run ALL unit & integration tests across all 6 modules:
+python -m unittest discover -s tests -v
+```
+
+| Test Suite | Scope Verified |
+| :--- | :--- |
+| `tests/test_enterprise_integrations.py` | All 6 `third_party/` clones, workspace-isolated `verticals`, MoneyPrinter `839`-key `en`/`hi`/`hinglish` localization (`0` CJK leaks), YuNet+SFace `>=0.95` & `ConsistencyGate`, ShortGPT `EditingEngine` DAG, Postiz v1 payload & SQLite outbox, `master_scheduler` imports |
+| `tests/test_daily_production_packager.py` | 32-field production schema, language rules, mandatory `"Hello everyone!"` greeting, prompt/title limits |
+| `tests/test_master_end_to_end.py` | Canonical face anchor integrity, 10-slot cycle, 30-day anti-repetition, emergency kill-switch, sync idempotency |
+| `tests/test_google_news_rss_engine.py` | Title/publisher parsing, offline fallback, RSS XML parsing, fact classification |
+| `tests/test_production_ledger_db.py` | Schema migrations, foreign keys, rollback safety, 30-day retention, recovery |
+| `tests/test_sync_manager.py` | Node registration, heartbeat, atomic job leasing, sync checkpointing |
+
+---
+
+## 10. GitHub Status, Dual-Identity Git Policy & Official Channels
+
+- **GitHub Account (Personal Identity):** [`github.com/Sadique721`](https://github.com/Sadique721) (`mdsadiqueamin721786@gmail.com`)
+- **Primary Project Repository (Public):** [`https://github.com/Sadique721/Md-Sadique-Amin`](https://github.com/Sadique721/Md-Sadique-Amin) (secrets, raw camera archives, runtime DBs, and `third_party/` upstream binaries excluded via [`.gitignore`](.gitignore); upstream clones restored cleanly via [`scripts/setup_third_party_clones.ps1`](scripts/setup_third_party_clones.ps1)).
+- **Portfolio:** [`myportfoliositesadique.netlify.app`](https://myportfoliositesadique.netlify.app/)
+- **LinkedIn:** [`linkedin.com/in/md-sadique-amin-b6a948198`](https://www.linkedin.com/in/md-sadique-amin-b6a948198/)
+- **Social Channels:** Instagram `@md_sadique_amin_721` · Threads & YouTube `@mdsadiqueamin721` · Facebook `ambani.jasti`

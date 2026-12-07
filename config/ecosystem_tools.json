@@ -1,0 +1,15 @@
+{
+  "project": "Md Sadique Amin Personal Tech & Biometric Creator Ecosystem",
+  "version": "2.0.0",
+  "workspace": "D:\\current using file\\Mine\\Md Sadique Amin",
+  "hardware_profile": {
+    "host_os": "Windows 11 x64",
+    "host_ram": "16 GB Unified",
+    "mobile_target": "OPPO A78 5G (Android 15)",
+    "mobile_serial": "WS9X6LLJXW7H7TFQ"
+  },
+  "mobile_sync": {
+    "role": "Isolated sync between Md Sadique Amin exports/ and /sdcard/DCIM/Md_Sadique_Amin/",
+    "termux_home": "/data/data/com.termux/files/home/sadique_mobile_ecosystem"
+  }
+}

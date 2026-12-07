@@ -1,0 +1,67 @@
+{
+  "system_info": {
+    "version": "2.0.0",
+    "project": "Md Sadique Amin Personal Tech & Biometric Creator Ecosystem",
+    "master_email": "mdsadiqueamin721786@gmail.com",
+    "master_username": "md_sadique_amin_721",
+    "master_password": "ENV_PROTECTED_SEE_DOT_ENV",
+    "created_at": "2026-12-07",
+    "status": "ISOLATED_PERSONAL_ECOSYSTEM"
+  },
+  "persona_profile": {
+    "name": "Md Sadique Amin",
+    "gender": "Male",
+    "age": 24,
+    "niche": "Full-Stack Software Engineering, Java/Spring Boot, AI/ML, Data Science & Tech Insights",
+    "primary_language": "English / Hindi (Hinglish)",
+    "voice_frequency_target": "120 Hz",
+    "default_voice_en": "en-IN-PrabhatNeural",
+    "default_voice_hi": "hi-IN-MadhurNeural",
+    "biometric_spec": "final_face_biometrics_2026.json",
+    "default_image_benchmark": "final_photos/sadique_profile_permanent.jpg",
+    "permanent_profile_photo": "final_photos/sadique_profile_permanent.jpg",
+    "permanent_profile_sha256": "6c80afb1a6b6680e7308d2ab82443fc4ef8fb0ab3eb6890d8eca8c3e86ad5f5c"
+  },
+  "meta_channels": {
+    "instagram_accounts": [
+      {
+        "id": "ig_md_sadique_amin_721",
+        "username": "md_sadique_amin_721",
+        "url": "https://www.instagram.com/md_sadique_amin_721/",
+        "target": "Instagram Reels & Feed"
+      }
+    ],
+    "facebook_pages": [
+      {
+        "id": "fb_ambani_jasti",
+        "name": "Md Sadique Amin",
+        "profile_slug": "ambani.jasti",
+        "url": "https://www.facebook.com/ambani.jasti",
+        "target": "Facebook Reels & Posts"
+      }
+    ],
+    "threads_accounts": [
+      {
+        "id": "threads_mdsadiqueamin721",
+        "username": "mdsadiqueamin721",
+        "url": "https://www.threads.com/@mdsadiqueamin721",
+        "target": "Threads Feed"
+      }
+    ]
+  },
+  "youtube_channels": [
+    {
+      "id": "yt_mdsadiqueamin721",
+      "channel_name": "Md Sadique Amin",
+      "handle": "@mdsadiqueamin721",
+      "url": "https://www.youtube.com/@mdsadiqueamin721",
+      "admin_email": "mdsadiqueamin721786@gmail.com",
+      "client_secrets_file": "client_secrets.json"
+    }
+  ],
+  "developer_links": {
+    "github": "https://github.com/Sadique721",
+    "linkedin": "https://www.linkedin.com/in/md-sadique-amin-b6a948198/",
+    "portfolio": "https://myportfoliositesadique.netlify.app/"
+  }
+}

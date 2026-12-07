@@ -1,0 +1,7 @@
+{
+  "paused": false,
+  "reason": "Emergency unit test resume",
+  "updated_at": "2026-12-07 15:45:08",
+  "production_enabled": true,
+  "updated_by": "TEST_RUNNER"
+}

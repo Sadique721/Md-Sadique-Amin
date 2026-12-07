@@ -1,0 +1,42 @@
+# Git Ignore for Md Sadique Amin Personal Enterprise Ecosystem (github.com/Sadique721/Md-Sadique-Amin)
+
+# Cloned third-party repositories (bootstrapped cleanly via scripts/setup_third_party_clones.ps1)
+third_party/
+
+# Secrets, tokens & environment files (keep *.template.json tracked)
+.env
+.env.*
+secrets/*.json
+!secrets/meta_credentials.template.json
+secrets/*oauth*
+*.token
+client_secrets.json
+
+# Raw personal camera rolls, scratch, caches, archives & local binaries
+my_single_photos/
+amin-details-images/
+ahmedabad_portraits/
+sadique-360-day-bases-face-images/
+sadique-test/
+daily_generated_images/
+voice_output/
+audio/
+scratch/
+logs/
+_archive/
+
+# Runtime SQLite databases & logs (recreated automatically)
+*.db
+*.db-wal
+*.db-shm
+*.log
+reports/*.json
+
+# Python / Node build caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+node_modules/
+.DS_Store
+Thumbs.db

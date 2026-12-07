@@ -1,0 +1,30 @@
+{
+  "name": "postiz-enterprise-mcp-connector",
+  "source_upstream": "third_party/postiz-app/libraries/nestjs-libraries/src/chat/start.mcp.ts",
+  "self_hosted_endpoint": "http://localhost:4007/mcp",
+  "public_api_base": "http://localhost:4007/api/public/v1",
+  "supported_public_routes": [
+    "GET /public/v1/is-connected",
+    "GET /public/v1/integrations",
+    "GET /public/v1/find-slot/:id",
+    "GET /public/v1/posts",
+    "POST /public/v1/posts",
+    "DELETE /public/v1/posts/:id",
+    "POST /public/v1/upload",
+    "POST /public/v1/upload-from-url",
+    "GET /public/v1/media",
+    "GET /public/v1/media/:id/status"
+  ],
+  "mcp_client_config_example": {
+    "mcpServers": {
+      "postiz": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-remote",
+          "http://localhost:4007/mcp/${POSTIZ_API_KEY}"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "age_18_19_year_2021": {
+    "sample_count": 14,
+    "fwhr_mean": 0.7521885642871665,
+    "fwhr_std": 0.02364318503231002,
+    "ipd_ratio_mean": 0.4568281469854091,
+    "ipd_ratio_std": 0.03460179475509476,
+    "mouth_ratio_mean": 0.38367968771321825,
+    "mouth_ratio_std": 0.0344912233806486,
+    "ita_mean": 44.974052333802774,
+    "beard_texture_variance_mean": 449.0412705888448,
+    "beard_luminance_mean": 101.80107963359553,
+    "samples": [
+      {
+        "fn": "IMG_20210606_101846.jpg",
+        "confidence": 0.9485114216804504,
+        "fwhr": 0.7703081232492998,
+        "ipd_ratio": 0.4552576239144507,
+        "mouth_ratio": 0.4161372945722172,
+        "skin_rgb": [
+          227,
+          171,
+          164
+        ],
+        "ita": 64.27105883851792,
+        "beard_texture_variance": 84.48215996694215,
+        "beard_mean_luminance": 114.94581818181818
+      },
+      {
+        "fn": "IMG_20210607_132000720.jpg",
+        "confidence": 0.9313098192214966,
+        "fwhr": 0.7511111111111111,
+        "ipd_ratio": 0.3966508169375239,
+        "mouth_ratio": 0.3481360107247756,
+        "skin_rgb": [
+          194,
+          151,
+          142
+        ],
+        "ita": 55.94509716998115,
+        "beard_texture_variance": 190.70653226628988,
+        "beard_mean_luminance": 129.01552492341966
+      },
+      {
+        "fn": "IMG_20210608_085211.jpg",
+        "confidence": 0.9189574718475342,
+        "fwhr": 0.7317073170731707,
+        "ipd_ratio": 0.5112318697923263,
+        "mouth_ratio": 0.41246024873934634,
+        "skin_rgb": [
+          204,
+          170,
+          129
+        ],
+        "ita": 39.9328382741468,
+        "beard_texture_variance": 565.7816043568239,
+        "beard_mean_luminance": 96.39106753812636
+      },
+      {
+        "fn": "IMG_20210608_085225.jpg",
+        "confidence": 0.9186985492706299,
+        "fwhr": 0.7540983606557377,
+        "ipd_ratio": 0.4240523739811122,
+        "mouth_ratio": 0.3601748157778455,
+        "skin_rgb": [
+          205,
+          171,
+          132
+        ],
+        "ita": 41.54975322103759,
+        "beard_texture_variance": 501.4774354428208,
+        "beard_mean_luminance": 91.8385026737968
+      },
+      {
+        "fn": "IMG_20210608_085243.jpg",
+        "confidence": 0.9205160140991211,
+        "fwhr": 0.7538461538461538,
+        "ipd_ratio": 0.4763848000003156,
+        "mouth_ratio": 0.4154675233905434,
+        "skin_rgb": [
+          210,
+          179,
+          146
+        ],
+        "ita": 49.85882740914216,
+        "beard_texture_variance": 102.41330847448945,
+        "beard_mean_luminance": 90.32561983471075
+      }
+    ]
+  },
+  "age_20_year_2022": {
+    "sample_count": 15,
+    "fwhr_mean": 0.7228201437108903,
+    "fwhr_std": 0.026760241787083715,
+    "ipd_ratio_mean": 0.47449592925098566,
+    "ipd_ratio_std": 0.035037949416081626,
+    "mouth_ratio_mean": 0.4066657512838157,
+    "mouth_ratio_std": 0.03331411576190981,
+    "ita_mean": 56.677009225984094,
+    "beard_texture_variance_mean": 492.6386650441202,
+    "beard_luminance_mean": 128.7564936147485,
+    "samples": [
+      {
+        "fn": "IMG_20220125_124058_223.webp",
+        "confidence": 0.9204248785972595,
+        "fwhr": 0.7835820895522388,
+        "ipd_ratio": 0.4857142857142857,
+        "mouth_ratio": 0.40101910993194856,
+        "skin_rgb": [
+          171,
+          171,
+          171
+        ],
+        "ita": 25.0,
+        "beard_texture_variance": 753.8067860056714,
+        "beard_mean_luminance": 84.2172096908939
+      },
+      {
+        "fn": "IMG_20220125_125144_180.webp",
+        "confidence": 0.9140986800193787,
+        "fwhr": 0.7021276595744681,
+        "ipd_ratio": 0.3945944437304672,
+        "mouth_ratio": 0.34881407373397993,
+        "skin_rgb": [
+          240,
+          202,
+          190
+        ],
+        "ita": 72.22563406009623,
+        "beard_texture_variance": 223.94279665887265,
+        "beard_mean_luminance": 124.65989968951517
+      },
+      {
+        "fn": "IMG_20220126_112336_893.webp",
+        "confidence": 0.9198763966560364,
+        "fwhr": 0.7,
+        "ipd_ratio": 0.49121570752083316,
+        "mouth_ratio": 0.4140757027908343,
+        "skin_rgb": [
+          249,
+          217,
+          114
+        ],
+        "ita": 34.74272700872545,
+        "beard_texture_variance": 857.6462661101252,
+        "beard_mean_luminance": 135.3436548600282
+      },
+      {
+        "fn": "IMG_20220306_130835_262.webp",
+        "confidence": 0.920585036277771,
+        "fwhr": 0.7552447552447552,
+        "ipd_ratio": 0.4053093188624139,
+        "mouth_ratio": 0.3303045986310939,
+        "skin_rgb": [
+          180,
+          125,
+          123
+        ],
+        "ita": 38.79655209830817,
+        "beard_texture_variance": 122.91926980604866,
+        "beard_mean_luminance": 112.60089743589744
+      },
+      {
+        "fn": "IMG_20220306_130850_336.webp",
+        "confidence": 0.9195630550384521,
+        "fwhr": 0.7176470588235294,
+        "ipd_ratio": 0.4938209975693817,
+        "mouth_ratio": 0.4108184946275957,
+        "skin_rgb": [
+          181,
+          129,
+          125
+        ],
+        "ita": 42.66269414087619,
+        "beard_texture_variance": 205.88189773909787,
+        "beard_mean_luminance": 118.80529916884787
+      }
+    ]
+  },
+  "age_21_22_year_2023": {
+    "sample_count": 11,
+    "fwhr_mean": 0.7396739176637156,
+    "fwhr_std": 0.026119524778986256,
+    "ipd_ratio_mean": 0.47471287285999253,
+    "ipd_ratio_std": 0.018338233427136124,
+    "mouth_ratio_mean": 0.4026580359322358,
+    "mouth_ratio_std": 0.019777658898482372,
+    "ita_mean": 60.48342699735004,
+    "beard_texture_variance_mean": 631.6449762392514,
+    "beard_luminance_mean": 136.07048474570846,
+    "samples": [
+      {
+        "fn": "1152424c-7c4f-4691-96ed-698a520234c6.jpg",
+        "confidence": 0.9284049868583679,
+        "fwhr": 0.7323943661971831,
+        "ipd_ratio": 0.4760586536509722,
+        "mouth_ratio": 0.40387477004841094,
+        "skin_rgb": [
+          214,
+          214,
+          228
+        ],
+        "ita": 89.84032365080937,
+        "beard_texture_variance": 212.78335239000003,
+        "beard_mean_luminance": 122.9657
+      },
+      {
+        "fn": "91_93183_02850_20230704_193716.jpg",
+        "confidence": 0.9120572805404663,
+        "fwhr": 0.7183098591549296,
+        "ipd_ratio": 0.45734123633290547,
+        "mouth_ratio": 0.37410807823592307,
+        "skin_rgb": [
+          252,
+          229,
+          219
+        ],
+        "ita": 79.35165220367394,
+        "beard_texture_variance": 435.3998980034758,
+        "beard_mean_luminance": 146.07856913257106
+      },
+      {
+        "fn": "IMG_20230102_115230_346.jpg",
+        "confidence": 0.9039483666419983,
+        "fwhr": 0.7270642201834863,
+        "ipd_ratio": 0.49648226675734347,
+        "mouth_ratio": 0.4171678297745499,
+        "skin_rgb": [
+          236,
+          236,
+          236
+        ],
+        "ita": 25.0,
+        "beard_texture_variance": 2262.488977248617,
+        "beard_mean_luminance": 162.49245038826575
+      },
+      {
+        "fn": "IMG_20230102_115250_055.jpg",
+        "confidence": 0.9388109445571899,
+        "fwhr": 0.724373576309795,
+        "ipd_ratio": 0.457803749191747,
+        "mouth_ratio": 0.39488892759841765,
+        "skin_rgb": [
+          241,
+          199,
+          176
+        ],
+        "ita": 63.114192036628644,
+        "beard_texture_variance": 521.4315552766678,
+        "beard_mean_luminance": 114.68296939513898
+      },
+      {
+        "fn": "IMG_20230127_114815_752.jpg",
+        "confidence": 0.9178664088249207,
+        "fwhr": 0.7019230769230769,
+        "ipd_ratio": 0.467274410134637,
+        "mouth_ratio": 0.41187113365405226,
+        "skin_rgb": [
+          253,
+          241,
+          231
+        ],
+        "ita": 82.58110020346064,
+        "beard_texture_variance": 326.26088253536847,
+        "beard_mean_luminance": 177.28916256157635
+      }
+    ]
+  },
+  "age_24_year_2026": {
+    "sample_count": 15,
+    "fwhr_mean": 0.7240381611218429,
+    "fwhr_std": 0.0340532950264818,
+    "ipd_ratio_mean": 0.4327196751421196,
+    "ipd_ratio_std": 0.03264430120750873,
+    "mouth_ratio_mean": 0.36605643946492095,
+    "mouth_ratio_std": 0.038166431943648445,
+    "ita_mean": 30.58600322147348,
+    "beard_texture_variance_mean": 1070.0124010446923,
+    "beard_luminance_mean": 82.40908569906436,
+    "samples": [
+      {
+        "fn": "amin_wa_ref_0.jpg",
+        "confidence": 0.9525411128997803,
+        "fwhr": 0.706855791962175,
+        "ipd_ratio": 0.47491638795986624,
+        "mouth_ratio": 0.41472920465720986,
+        "skin_rgb": [
+          184,
+          144,
+          124
+        ],
+        "ita": 39.38867973845921,
+        "beard_texture_variance": 560.4847185515018,
+        "beard_mean_luminance": 82.77245762711864
+      },
+      {
+        "fn": "amin_wa_ref_1.jpg",
+        "confidence": 0.953380286693573,
+        "fwhr": 0.741304347826087,
+        "ipd_ratio": 0.4636770762710234,
+        "mouth_ratio": 0.39658894223830904,
+        "skin_rgb": [
+          171,
+          129,
+          108
+        ],
+        "ita": 23.017561796881367,
+        "beard_texture_variance": 2011.5755139328528,
+        "beard_mean_luminance": 91.517578125
+      },
+      {
+        "fn": "amin_wa_ref_2.jpg",
+        "confidence": 0.9496088624000549,
+        "fwhr": 0.7509293680297398,
+        "ipd_ratio": 0.4703035434671371,
+        "mouth_ratio": 0.3935721401559199,
+        "skin_rgb": [
+          160,
+          119,
+          96
+        ],
+        "ita": 11.09372301155785,
+        "beard_texture_variance": 1409.5044606494687,
+        "beard_mean_luminance": 78.14806638868448
+      },
+      {
+        "fn": "amin_wa_ref_3.jpg",
+        "confidence": 0.9295367002487183,
+        "fwhr": 0.6804878048780488,
+        "ipd_ratio": 0.3997982559290595,
+        "mouth_ratio": 0.33845830880363514,
+        "skin_rgb": [
+          176,
+          135,
+          117
+        ],
+        "ita": 30.98440365893224,
+        "beard_texture_variance": 998.2923720091749,
+        "beard_mean_luminance": 73.25887635756057
+      },
+      {
+        "fn": "amin_wa_ref_4.jpg",
+        "confidence": 0.9279162287712097,
+        "fwhr": 0.6756756756756757,
+        "ipd_ratio": 0.38910790107332177,
+        "mouth_ratio": 0.3164472198885726,
+        "skin_rgb": [
+          176,
+          134,
+          115
+        ],
+        "ita": 30.98440365893224,
+        "beard_texture_variance": 120.09801989225475,
+        "beard_mean_luminance": 75.66778309409888
+      }
+    ]
+  }
+}

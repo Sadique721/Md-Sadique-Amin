@@ -1,0 +1,12 @@
+version: 1.0-sadique-2026
+enforcement: STRICT_WHITELIST_ONLY
+props:
+  - id: SAD-PROP-01
+    name: Developer Laptop & Ultrawide Monitor
+    category: Tech
+  - id: SAD-PROP-02
+    name: Mechanical Keyboard & Audio Interface
+    category: Workstation
+  - id: SAD-PROP-03
+    name: Matte Titanium Analog/Smart Watch
+    category: Wearable

@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <title>Md Sadique Amin — Definitive 3D Biometric Master Suite & AI Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #07090e;
+      --card-bg: rgba(16, 21, 32, 0.75);
+      --card-border: rgba(0, 255, 170, 0.18);
+      --card-border-subtle: rgba(255, 255, 255, 0.08);
+      --accent-green: #00ffaa;
+      --accent-cyan: #00e5ff;
+      --accent-gold: #ffd166;
+      --text-main: #f0f4f8;
+      --text-muted: #8fa0b5;
+      --font-ui: 'Outfit', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(circle at 15% 20%, rgba(0, 229, 255, 0.07) 0%, transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(0, 255, 170, 0.05) 0%, transparent 40%);
+      color: var(--text-main);
+      font-family: var(--font-ui);
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--card-border-subtle);
+    }
+
+    .brand-title h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #ffffff 40%, var(--accent-cyan) 80%, var(--accent-green) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-title p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-top: 0.25rem;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(0, 255, 170, 0.1);
+      border: 1px solid var(--accent-green);
+      color: var(--accent-green);
+      padding: 0.4rem 0.9rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-green);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--accent-green);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.2); }
+    }
+
+    /* Grid Layout */
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    @media (max-width: 1024px) {
+      .dashboard-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Glass Cards */
+    .card {
+      background: var(--card-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--card-border-subtle);
+      border-radius: 20px;
+      padding: 1.75rem;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent-cyan), var(--accent-green), transparent);
+      opacity: 0.6;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .card-title span {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* 3D Viewport */
+    #viewport-container {
+      width: 100%;
+      height: 480px;
+      border-radius: 14px;
+      background: #040609;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(0, 229, 255, 0.2);
+    }
+
+    #webgl-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .viewport-overlay {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      right: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .viewport-controls {
+      display: flex;
+      gap: 0.5rem;
+      pointer-events: auto;
+    }
+
+    .btn-vp {
+      background: rgba(16, 24, 38, 0.85);
+      border: 1px solid rgba(0, 255, 170, 0.3);
+      color: var(--text-main);
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: var(--font-mono);
+    }
+
+    .btn-vp:hover, .btn-vp.active {
+      background: var(--accent-green);
+      color: #000;
+      border-color: var(--accent-green);
+      box-shadow: 0 0 12px rgba(0, 255, 170, 0.4);
+    }
+
+    .vp-stats {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent-cyan);
+      background: rgba(0, 0, 0, 0.6);
+      padding: 0.3rem 0.6rem;
+      border-radius: 6px;
+      border: 1px solid rgba(0, 229, 255, 0.2);
+    }
+
+    /* Biometric Age Progression Slider */
+    .slider-section {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--card-border-subtle);
+    }
+
+    .slider-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.75rem;
+    }
+
+    .slider-val {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--accent-green);
+      font-size: 1.1rem;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      height: 8px;
+      background: #151c28;
+      border-radius: 4px;
+      outline: none;
+      -webkit-appearance: none;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--accent-green);
+      cursor: pointer;
+      box-shadow: 0 0 10px var(--accent-green);
+      transition: transform 0.15s;
+    }
+
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.2);
+    }
+
+    .metrics-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+
+    .metric-pill {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--card-border-subtle);
+      padding: 0.6rem;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .metric-pill .lbl {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .metric-pill .val {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin-top: 0.2rem;
+    }
+
+    /* Prompt Studio */
+    .studio-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+      font-weight: 500;
+    }
+
+    select, input[type="text"] {
+      width: 100%;
+      background: #0d121c;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #fff;
+      padding: 0.65rem 0.85rem;
+      border-radius: 10px;
+      font-family: var(--font-ui);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    select:focus {
+      border-color: var(--accent-cyan);
+    }
+
+    .prompt-box-wrapper {
+      position: relative;
+      margin-bottom: 1rem;
+    }
+
+    .prompt-textarea {
+      width: 100%;
+      height: 160px;
+      background: #080b11;
+      border: 1px solid rgba(0, 255, 170, 0.2);
+      border-radius: 12px;
+      color: #e0e8f2;
+      padding: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      line-height: 1.5;
+      resize: vertical;
+      outline: none;
+    }
+
+    .btn-copy {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.75rem;
+      background: var(--accent-green);
+      color: #000;
+      border: none;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      box-shadow: 0 4px 12px rgba(0, 255, 170, 0.3);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .btn-copy:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 255, 170, 0.5);
+    }
+
+    /* Master Quad Gallery */
+    .gallery-section {
+      margin-top: 3rem;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .gallery-item {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border-subtle);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent-cyan);
+      box-shadow: 0 12px 28px rgba(0, 229, 255, 0.25);
+    }
+
+    .gallery-img-wrapper {
+      width: 100%;
+      height: 280px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .gallery-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .gallery-item:hover .gallery-img-wrapper img {
+      transform: scale(1.05);
+    }
+
+    .gallery-item-desc {
+      padding: 1.25rem;
+    }
+
+    .item-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--accent-green);
+      background: rgba(0, 255, 170, 0.1);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+    }
+
+    .item-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.35rem;
+    }
+
+    .item-meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Toast Notification */
+    #toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--accent-green);
+      color: #000;
+      padding: 0.75rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 8px 24px rgba(0, 255, 170, 0.4);
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+      z-index: 1000;
+    }
+
+    #toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="brand-title">
+        <h1>🧬 MD SADIQUE AMIN</h1>
+        <p>Definitive 3D Cephalometric Blueprint & Multi-Model Generative AI Studio</p>
+      </div>
+      <div class="status-badge">
+        <div class="status-dot"></div>
+        100% Identity Locked
+      </div>
+    </header>
+
+    <div class="dashboard-grid">
+      
+      <!-- Left Column: Real-Time 3D Cephalometric Mesh -->
+      <div class="card">
+        <div class="card-title">
+          <span>🎮 3D Anthropometric Mesh Viewport</span>
+          <div class="vp-stats" id="vp-stats-display">Vertices: 2,304 | Normals: 2,304</div>
+        </div>
+
+        <div id="viewport-container">
+          <canvas id="webgl-canvas"></canvas>
+          <div class="viewport-overlay">
+            <div class="viewport-controls">
+              <button class="btn-vp" id="btn-wireframe" onclick="toggleWireframe()">Wireframe</button>
+              <button class="btn-vp active" id="btn-rotate" onclick="toggleRotate()">Auto-Rotate</button>
+              <button class="btn-vp" onclick="resetCamera()">Reset View</button>
+            </div>
+            <div class="vp-stats">FLAME / MediaPipe 468 Spacing</div>
+          </div>
+        </div>
+
+        <!-- Age Slider -->
+        <div class="slider-section">
+          <div class="slider-header">
+            <span style="font-weight: 600;">Longitudinal Morphing Age Timeline:</span>
+            <span class="slider-val" id="age-display">Age 24 (2026 — Current)</span>
+          </div>
+          <input type="range" id="age-slider" min="18" max="25" value="24" step="1" oninput="updateAge(this.value)">
+          
+          <div class="metrics-summary-grid">
+            <div class="metric-pill">
+              <div class="lbl">fWHR Ratio</div>
+              <div class="val" id="metric-fwhr">0.724</div>
+            </div>
+            <div class="metric-pill">
+              <div class="lbl">Beard Density</div>
+              <div class="val" id="metric-beard">1070.0 Var</div>
+            </div>
+            <div class="metric-pill">
+              <div class="lbl">Canthal Tilt</div>
+              <div class="val">+3.8° (Alert)</div>
+            </div>
+            <div class="metric-pill">
+              <div class="lbl">Skin ITA°</div>
+              <div class="val" id="metric-ita">+30.6°</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Prompt Generator Studio -->
+      <div class="card">
+        <div class="card-title">
+          <span>⚡ Universal Generative AI Prompt Studio</span>
+          <span style="font-size: 0.8rem; color: var(--accent-cyan);">Zero-Hallucination Guardrail</span>
+        </div>
+
+        <div class="studio-form">
+          <div class="form-group">
+            <label>Target AI Architecture</label>
+            <select id="sel-model" onchange="generatePrompt()">
+              <option value="universal" selected>Universal (Any Normal/Basic AI)</option>
+              <option value="flux">FLUX.1 (Dev / Schnell)</option>
+              <option value="sdxl">Stable Diffusion XL (SDXL)</option>
+              <option value="midjourney">Midjourney v6.1</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Facial Hair State</label>
+            <select id="sel-beard" onchange="generatePrompt()">
+              <option value="anchor" selected>Sculpted Anchor Beard (12mm)</option>
+              <option value="full">Full Sunnah Beard (45mm Extended)</option>
+              <option value="stubble">Designer Stubble (2mm)</option>
+              <option value="clean">Clean-Shaven (Pure Structure)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Camera Perspective / View</label>
+            <select id="sel-angle" onchange="generatePrompt()">
+              <option value="frontal" selected>Frontal Orthogonal (0° Eye-Level)</option>
+              <option value="quarter_right">Three-Quarter Right (30° Yaw)</option>
+              <option value="quarter_left">Three-Quarter Left (30° Yaw)</option>
+              <option value="profile_left">Left Profile (75° Yaw)</option>
+              <option value="high_angle">High Angle Selfie (+20° Pitch)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Attire & Scene Aesthetic</label>
+            <select id="sel-attire" onchange="generatePrompt()">
+              <option value="suit" selected>Executive Tailored Black Suit & Tie</option>
+              <option value="cyberpunk">Cyberpunk Matrix Hacker (Techwear)</option>
+              <option value="sherwani">Royal Ivory & Gold Silk Sherwani</option>
+              <option value="crewneck">Minimalist Charcoal Crewneck</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="prompt-box-wrapper">
+          <button class="btn-copy" onclick="copyPrompt()">
+            📋 Copy Prompt
+          </button>
+          <textarea class="prompt-textarea" id="prompt-output" readonly></textarea>
+        </div>
+
+        <div style="font-size: 0.8rem; color: var(--text-muted); display: flex; justify-content: space-between;">
+          <span>Target Subject: <code>[sadique_amin_v1]</code></span>
+          <span>Color Calibration: <code>Jade Hazel #6E8B75 | Limbal #1A1D20</code></span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Master Gallery Section -->
+    <div class="gallery-section">
+      <div class="section-title">
+        <span>🖼️ Master Ultra-HD 8K Generated Suite (All 4 Distinct Looks)</span>
+      </div>
+
+      <div class="gallery-grid">
+        
+        <!-- Permanent Official 2026 Profile Portrait -->
+        <div class="gallery-item" style="border: 1px solid rgba(56,189,248,0.5);">
+          <div class="gallery-img-wrapper">
+            <img src="final_photos/sadique_profile_permanent.jpg" alt="Md Sadique Amin Permanent Official Profile">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">2026 PERMANENT OFFICIAL AVATAR</div>
+            <div class="item-title">Canonical Macro Studio Portrait (LOCKED)</div>
+            <div class="item-meta">1024x1024 | Fair Clear Skin #E2B199 | Single Flat Viewer-Left Neck Til | SFace Centroid 0.7794</div>
+          </div>
+        </div>
+
+        <!-- Generated 16:9 GitHub README Hero Banner -->
+        <div class="gallery-item" style="border: 1px solid rgba(56,189,248,0.35);">
+          <div class="gallery-img-wrapper">
+            <img src="assets/thumbnails/sadique_github_readme_banner_16x9.jpg" alt="Md Sadique Amin GitHub README Banner 16:9">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">16:9 HERO BANNER &bull; GEMINI 3.1 FLASH</div>
+            <div class="item-title">GitHub README &amp; Developer Showcase</div>
+            <div class="item-meta">Stitch #0B0F19/#38BDF8 slate-circuit composition anchored on locked permanent avatar.</div>
+          </div>
+        </div>
+
+        <!-- Generated 16:9 YouTube Studio Thumbnail -->
+        <div class="gallery-item" style="border: 1px solid rgba(16,185,129,0.35);">
+          <div class="gallery-img-wrapper">
+            <img src="assets/thumbnails/sadique_youtube_studio_thumbnail_16x9.jpg" alt="Md Sadique Amin YouTube Studio Thumbnail 16:9">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">16:9 YOUTUBE THUMBNAIL &bull; GEMINI 3.1 FLASH</div>
+            <div class="item-title">Editorial Studio Wide Thumbnail</div>
+            <div class="item-meta">Charcoal blazer studio wide shot preserving exact eyes, skin tone, and single left-neck til.</div>
+          </div>
+        </div>
+
+        <!-- Flagship 1: Black Shirt (Black Shut) -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="final photos/amin_authentic_master_portrait_black_shirt.jpg" alt="Authentic Master Black Shirt">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">Age 24 • Authentic Master</div>
+            <div class="item-title">Signature Black Shirt (Black Shut)</div>
+            <div class="item-meta">100% Ground-truth likeness, jade-green hazel irises & full natural beard.</div>
+          </div>
+        </div>
+
+        <!-- Flagship 2: White Shirt (White Shut) -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="final photos/amin_authentic_master_portrait_white_shirt.jpg" alt="Authentic Master White Shirt">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">Age 24 • Authentic Master</div>
+            <div class="item-title">Crisp White Shirt (White Shut)</div>
+            <div class="item-meta">Crisp luxury tailored white shirt in elegant ambient studio illumination.</div>
+          </div>
+        </div>
+
+        <!-- Look 1 -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="final photos/amin_look1_clean_crewneck_20yo.jpg" alt="Look 1 Clean Crewneck">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">Age 20 • Clean Shaven</div>
+            <div class="item-title">Minimalist Tech Prodigy</div>
+            <div class="item-meta">Charcoal knit crewneck in glass tech office daylight bokeh.</div>
+          </div>
+        </div>
+
+        <!-- Look 2 -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="final photos/amin_look2_suit_anchor_24yo.jpg" alt="Look 2 Black Suit">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">Age 24 • 12mm Anchor Beard</div>
+            <div class="item-title">Executive Software Architect</div>
+            <div class="item-meta">Bespoke black suit blazer, crisp white shirt, corporate lighting.</div>
+          </div>
+        </div>
+
+        <!-- Look 3 -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="final photos/amin_look3_cyberpunk_fullbeard_24yo.jpg" alt="Look 3 Cyberpunk Full Beard">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">Age 24 • Full 45mm Beard</div>
+            <div class="item-title">Cyberpunk Matrix Hacker</div>
+            <div class="item-meta">Techwear high collar, falling cyan binary code reflections.</div>
+          </div>
+        </div>
+
+        <!-- Look 4 -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="final photos/amin_look4_royal_sherwani_22yo.jpg" alt="Look 4 Royal Sherwani">
+          </div>
+          <div class="gallery-item-desc">
+            <div class="item-tag">Age 22 • Gold Standard</div>
+            <div class="item-title">Imperial Royal Sherwani</div>
+            <div class="item-meta">Ivory & gold raw silk, heritage palace golden hour warmth.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="toast">Prompt copied to clipboard!</div>
+
+  <script>
+    // --- THREE.JS 3D FACE MESH RENDERER ---
+    let scene, camera, renderer, faceMesh, isWireframe = false, autoRotate = true;
+
+    function init3D() {
+      const container = document.getElementById('viewport-container');
+      const canvas = document.getElementById('webgl-canvas');
+      
+      const width = container.clientWidth;
+      const height = container.clientHeight;
+
+      scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x06090e);
+
+      camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 1000);
+      camera.position.set(0, 0, 220);
+
+      renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true });
+      renderer.setSize(width, height);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+      // Lighting
+      const ambientLight = new THREE.AmbientLight(0xffffff, 0.45);
+      scene.add(ambientLight);
+
+      const keyLight = new THREE.DirectionalLight(0x00ffaa, 1.2);
+      keyLight.position.set(60, 60, 100);
+      scene.add(keyLight);
+
+      const fillLight = new THREE.DirectionalLight(0x00e5ff, 0.8);
+      fillLight.position.set(-60, -30, 80);
+      scene.add(fillLight);
+
+      const rimLight = new THREE.PointLight(0xffd166, 1.5, 300);
+      rimLight.position.set(0, 80, -60);
+      scene.add(rimLight);
+
+      // Create Anthropometric Cephalometric Skull Mesh
+      createFaceMesh();
+
+      window.addEventListener('resize', onWindowResize);
+      animate();
+    }
+
+    function createFaceMesh() {
+      const nTheta = 40, nPhi = 40;
+      const geom = new THREE.BufferGeometry();
+      const vertices = [];
+      const indices = [];
+
+      const Rx = 139.8 / 2.0; // Bizygomatic width
+      const Ry = 184.0 / 2.0; // Morphological height
+      const Rz = 95.0;         // Anterior projection
+
+      for (let i = 0; i < nTheta; i++) {
+        const theta = (i / (nTheta - 1) - 0.5) * Math.PI;
+        for (let j = 0; j < nPhi; j++) {
+          const phi = (j / (nPhi - 1) - 0.5) * Math.PI;
+
+          let x = Rx * Math.cos(theta) * Math.sin(phi);
+          let y = Ry * Math.sin(theta);
+          let z = Rz * Math.cos(theta) * Math.cos(phi);
+
+          // Nose projection
+          if (theta > -0.2 && theta < 0.15 && Math.abs(phi) < 0.25) {
+            z += 16.5 * Math.sin(((theta + 0.2) / 0.35) * Math.PI) * Math.cos(phi * Math.PI / 0.25);
+          }
+          // Cheeks
+          if (theta > -0.1 && theta < 0.2 && Math.abs(phi) > 0.3 && Math.abs(phi) < 0.6) {
+            z += 3.8;
+          }
+          // Chin
+          if (theta < -0.55 && Math.abs(phi) < 0.35) {
+            z += 7.0 * Math.cos(phi * Math.PI / 0.35);
+          }
+
+          vertices.push(x, y, z);
+        }
+      }
+
+      for (let i = 0; i < nTheta - 1; i++) {
+        for (let j = 0; j < nPhi - 1; j++) {
+          const a = i * nPhi + j;
+          const b = (i + 1) * nPhi + j;
+          const c = (i + 1) * nPhi + (j + 1);
+          const d = i * nPhi + (j + 1);
+
+          indices.push(a, b, c);
+          indices.push(a, c, d);
+        }
+      }
+
+      geom.setAttribute('position', new THREE.Float32BufferAttribute(vertices, 3));
+      geom.setIndex(indices);
+      geom.computeVertexNormals();
+
+      const mat = new THREE.MeshStandardMaterial({
+        color: 0x1b283d,
+        metalness: 0.2,
+        roughness: 0.45,
+        wireframe: false
+      });
+
+      faceMesh = new THREE.Mesh(geom, mat);
+      scene.add(faceMesh);
+    }
+
+    function toggleWireframe() {
+      isWireframe = !isWireframe;
+      faceMesh.material.wireframe = isWireframe;
+      document.getElementById('btn-wireframe').classList.toggle('active', isWireframe);
+    }
+
+    function toggleRotate() {
+      autoRotate = !autoRotate;
+      document.getElementById('btn-rotate').classList.toggle('active', autoRotate);
+    }
+
+    function resetCamera() {
+      camera.position.set(0, 0, 220);
+      if (faceMesh) faceMesh.rotation.set(0, 0, 0);
+    }
+
+    function onWindowResize() {
+      const container = document.getElementById('viewport-container');
+      const width = container.clientWidth;
+      const height = container.clientHeight;
+      camera.aspect = width / height;
+      camera.updateProjectionMatrix();
+      renderer.setSize(width, height);
+    }
+
+    function animate() {
+      requestAnimationFrame(animate);
+      if (faceMesh && autoRotate) {
+        faceMesh.rotation.y += 0.008;
+      }
+      renderer.render(scene, camera);
+    }
+
+    // --- LONGITUDINAL AGE SLIDER LOGIC ---
+    const ageData = {
+      18: { fwhr: "0.752", beard: "449.0 Var (Clean/Shadow)", ita: "+45.0° (Fair)", label: "Age 18 (2020 — Genesis)" },
+      20: { fwhr: "0.723", beard: "492.6 Var (Anchor 8-12mm)", ita: "+56.7° (Gora Rang)", label: "Age 20 (2022 — Early Prime)" },
+      22: { fwhr: "0.740", beard: "631.6 Var (Anchor 12-15mm)", ita: "+60.5° (Glowing Wheatish)", label: "Age 22 (2023 — Gold Standard)" },
+      24: { fwhr: "0.724", beard: "1070.0 Var (Full Sunnah 45mm)", ita: "+30.6° (Warm Wheatish)", label: "Age 24 (2026 — Current)" },
+      25: { fwhr: "0.722", beard: "1120.0 Var (Mature Mandible)", ita: "+32.0° (Mature)", label: "Age 25 (2027 — Projected)" }
+    };
+
+    function updateAge(val) {
+      const d = ageData[val] || ageData[24];
+      document.getElementById('age-display').innerText = d.label;
+      document.getElementById('metric-fwhr').innerText = d.fwhr;
+      document.getElementById('metric-beard').innerText = d.beard;
+      document.getElementById('metric-ita').innerText = d.ita;
+      generatePrompt();
+    }
+
+    // --- PROMPT GENERATOR LOGIC ---
+    function generatePrompt() {
+      const model = document.getElementById('sel-model').value;
+      const beard = document.getElementById('sel-beard').value;
+      const angle = document.getElementById('sel-angle').value;
+      const attire = document.getElementById('sel-attire').value;
+      const age = document.getElementById('age-slider').value;
+
+      const subject = "Md Sadique Amin";
+      const ethnicity = `${age}-year-old Indian male software engineer`;
+      const cranio = "Mesofacial lean athletic oval-rectangular face structure with sculpted high cheekbones and defined angular jawline (121-degree gonial angle, 0.74 fWHR)";
+      const eyes = "Striking, luminous light jade-green hazel irises with an intense, crisp jet-black limbal ring (#1A1D20) and bright white sclera, natural almond eye aperture with +3.8 degree positive canthal tilt";
+      const hair = "Dense, high-volume textured jet-black quiff hair styled upward into a 5cm pompadour wave with neatly tapered sides";
+      const mole = "Small natural dark mole (#2A2421) at the base of the lower left neck near the clavicle";
+
+      let beardDesc = "";
+      if (beard === "anchor") beardDesc = "Sculpted designer anchor beard 12mm long with razor-clean jawline chinstrap along mandible and cleanly shaved cheeks, neatly trimmed mustache hugging upper lip with subtle natural corner separation gap";
+      else if (beard === "full") beardDesc = "Full natural extended Sunnah-length tapered black chin beard extending 45mm (1.8 inches) below the chin with natural bushy volume, neatly trimmed mustache with distinct separation gap";
+      else if (beard === "stubble") beardDesc = "Neat 2mm designer stubble along the jawline and chin";
+      else beardDesc = "Clean-shaven face revealing sharp angular jawline and smooth chin structure";
+
+      let angleDesc = "";
+      if (angle === "frontal") angleDesc = "Direct eye-level frontal orthogonal portrait (0 deg yaw) looking directly into camera with bilateral symmetry";
+      else if (angle === "quarter_right") angleDesc = "Three-quarter turn facing slightly right (30 deg yaw), showcasing left jawline, neck mole, and 3D nasal projection";
+      else if (angle === "quarter_left") angleDesc = "Three-quarter turn facing slightly left (30 deg yaw), highlighting right jawline definition and cheekbone";
+      else if (angle === "profile_left") angleDesc = "Side profile view facing left (75 deg yaw), exhibiting full nasal dorsum contour and 121-degree jaw angle";
+      else angleDesc = "High-angle selfie perspective (+20 deg pitch), accentuating upward hazel eye luminescence and quiff lift";
+
+      let attireDesc = "";
+      if (attire === "suit") attireDesc = "Wearing a bespoke tailored black wool suit blazer with crisp white formal shirt and dark tie, executive corporate office bokeh";
+      else if (attire === "cyberpunk") attireDesc = "Cyberpunk aesthetic, wearing a matte black techwear jacket, subtle green and cyan holographic binary code reflections, moody city bokeh";
+      else if (attire === "sherwani") attireDesc = "Wearing an ivory and gold silk imperial Sherwani with mandarin collar, warm golden hour heritage palace courtyard lighting";
+      else attireDesc = "Wearing a minimalist dark charcoal crewneck knit sweater, modern glass tech office with soft daylight";
+
+      let prompt = "";
+      if (model === "universal") {
+        prompt = `Ultra-photorealistic 8k portrait of ${subject}, a ${ethnicity}. AUTHENTIC BIOMETRIC FACE SPECIFICATIONS: ${cranio}. ${eyes}. Straight refined nasal bridge with smooth natural tip and 98-degree nasolabial angle. Calm, intelligent expression with a subtle warm charismatic half-smile. Radiant fair glowing warm wheatish skin tone (ITA +26 deg). ${hair}. BEARD: ${beardDesc}. ${mole}. PERSPECTIVE: ${angleDesc}. ATTIRE & SCENE: ${attireDesc}. Shot on 85mm portrait lens, f/1.8, natural diffused studio lighting, ultra-detailed skin texture, non-generic authentic likeness, masterpiece.`;
+      } else if (model === "flux") {
+        prompt = `RAW candid medium close-up portrait of [sadique_amin_v1], a ${ethnicity} with fair glowing warm wheatish skin tone. Authentic facial likeness: ${cranio}. ${eyes}. ${hair}. ${beardDesc}. ${mole}. ${angleDesc}. ${attireDesc}. Shot on Hasselblad H6D-100c, 85mm f/1.8 lens, natural diffused lighting, realistic skin micropores, photorealistic 8k UHD.`;
+      } else if (model === "sdxl") {
+        prompt = `score_9, score_8_up, masterpiece, photo of [sadique_amin_v1], a ${ethnicity}, authentic facial likeness, ${eyes}, ${hair}, ${beardDesc}, ${mole}, ${angleDesc}, ${attireDesc}, natural skin pores, realistic subsurface scattering, 85mm portrait photography, soft natural lighting, ultra-detailed 8k.`;
+      } else if (model === "midjourney") {
+        prompt = `/imagine prompt: cinematic 8k portrait of ${subject}, ${ethnicity}, fair glowing wheatish skin, structured angular jaw, almond eyes with luminous light jade-green hazel irises and black limbal ring, ${beardDesc}, ${hair}, ${mole}, ${angleDesc}, ${attireDesc}, natural lighting, Kodak Portra 400 aesthetic, ultra-sharp focus --ar 4:5 --iw 2.0 --stylize 100 --v 6.1`;
+      }
+
+      document.getElementById('prompt-output').value = prompt;
+    }
+
+    function copyPrompt() {
+      const text = document.getElementById('prompt-output').value;
+      navigator.clipboard.writeText(text).then(() => {
+        showToast("Prompt copied to clipboard!");
+      });
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.innerText = msg;
+      toast.classList.add('show');
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2500);
+    }
+
+    window.onload = function() {
+      init3D();
+      generatePrompt();
+    };
+  </script>
+</body>
+</html>
