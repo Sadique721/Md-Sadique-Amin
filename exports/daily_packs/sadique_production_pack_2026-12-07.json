@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "ecosystem": "Md Sadique Amin Autonomous Virtual Creator",
   "cycle_date": "2026-12-07",
-  "generated_at_ist": "2026-12-07 15:45:08 IST",
+  "generated_at_ist": "2026-12-07 15:58:49 IST",
   "total_slots": 15,
   "slots": [
     {
@@ -20,7 +20,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:46 IST"
+        "2026-12-07 15:58:27 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "How Indias Digital Public Infrastructure (UPI, Aadhaar, ONDC) Became a Global Benchmark (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -30,16 +30,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_01_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_01_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: How India s Digital Public Infrastructure (UPI, Aadhaar, ONDC) Became a Global Benchmark (Deep Dive). Attire: Midnight Navy fine merino knit minimalist denim overshirt over charcoal tee featuring minimalist placket weave, complemented by modern matte-black spectacles. Environment: Modern Civic Briefing Studio in Clean neutral studio with soft frosted architectural glass, featuring Minimalist glass lectern and subtle ambient screen glow. Even 5600K broadcast key light with Smooth softly out-of-focus studio background. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: How India s Digital Public Infrastructure (UPI, Aadhaar, ONDC) Became a Global Benchmark (Deep Dive). Attire: Ivory White structured wool-blend classic navy single-breasted suit with monochrome pocket square featuring tone-on-tone knit texture, complemented by minimalist brushed steel bracelet. Environment: Modern Civic Briefing Studio in Clean neutral studio with soft frosted architectural glass, featuring Minimalist glass lectern and subtle ambient screen glow. Even 5600K broadcast key light with Smooth softly out-of-focus studio background. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "SMART_CASUAL",
-        "garment": "minimalist denim overshirt over charcoal tee",
-        "color": "midnight-navy",
-        "fabric": "fine merino knit",
-        "pattern": "minimalist placket weave",
-        "accessories": "modern matte-black spectacles",
-        "full_description": "Midnight Navy fine merino knit minimalist denim overshirt over charcoal tee featuring minimalist placket weave, complemented by modern matte-black spectacles",
-        "wardrobe_hash": "cb965d1483e82d03059940a9c266061bfc280115d58e2e29f9638460ab25d05d"
+        "category": "FORMAL",
+        "garment": "classic navy single-breasted suit with monochrome pocket square",
+        "color": "ivory-white",
+        "fabric": "structured wool-blend",
+        "pattern": "tone-on-tone knit texture",
+        "accessories": "minimalist brushed steel bracelet",
+        "full_description": "Ivory White structured wool-blend classic navy single-breasted suit with monochrome pocket square featuring tone-on-tone knit texture, complemented by minimalist brushed steel bracelet",
+        "wardrobe_hash": "eda92d4e7a66e19b4eb04024c013edf9b9acfd3640140110a94ab76a2815d295"
       },
       "background": {
         "location_type": "Modern Civic Briefing Studio",
@@ -51,11 +51,11 @@
         "setting_hash": "950e769bb11033f2506d027618e237dfeac2d1807e9d336df53cae27b42a789f"
       },
       "visual_composition": {
-        "shot_size": "Medium close-up",
+        "shot_size": "Medium shot",
         "camera_angle": "Direct eye-level",
         "camera_movement": "Slow fluid push-in",
-        "full_description": "Medium close-up from direct eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "762efb0e6359f2d4d11aa36bf2c3e5fd3965c3e5c8f816da11ab86835aa2dd34"
+        "full_description": "Medium shot from direct eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "ab345e31c06dd64c12d150bb72ce5883b2fa31fa9993ed5ea94cb04e664611fc"
       },
       "camera_direction": "Slow fluid push-in on subject",
       "youtube_title": "How India s Digital Public Infrastructure (UPI, Aadhaar, ONDC) #MdSadiqueAmin #Shorts #India",
@@ -64,7 +64,7 @@
       "hashtag_character_count": 29,
       "caption": "How India's Digital Public Infrastructure (UPI, Aadhaar, ONDC) Became a Global Benchmark (Deep Dive). Md Sadique Amin brings you verified insights on India National / Morning Brief. #MdSadiqueAmin #Shorts #India",
       "caption_character_count": 211,
-      "video_prompt_character_count": 854,
+      "video_prompt_character_count": 881,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -86,7 +86,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:47 IST"
+        "2026-12-07 15:58:28 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "Understanding Transformer Neural Networks & Next-Gen Multi-Agent Systems in Plain English (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -96,41 +96,41 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_02_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_02_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Understanding Transformer Neural Networks & Next-Gen Multi-Agent Systems in Plain English (Deep Dive). Attire: Charcoal Grey breathable pima cotton minimalist denim overshirt over charcoal tee featuring fine pinstripes, complemented by modern matte-black spectacles. Environment: AI Architecture Podcast Corner in Dark slate acoustic wall with subtle warm LED strips, featuring Dynamic condenser broadcast microphone on boom arm, laptop stand. Cinematic key light at 45 degrees with crisp rim highlight with Shallow editorial bokeh in background. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Understanding Transformer Neural Networks & Next-Gen Multi-Agent Systems in Plain English (Deep Dive). Attire: Graphite pure linen tailored overshirt layered over fitted dark crewneck featuring tone-on-tone knit texture, complemented by matte titanium chronograph watch. Environment: Software Engineering Studio in Minimalist industrial loft with dark acoustic paneling, featuring Dual curved monitors displaying Java Spring Boot & Python AI pipelines, mechanical keyboard. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
         "category": "SMART_CASUAL",
-        "garment": "minimalist denim overshirt over charcoal tee",
-        "color": "charcoal-grey",
-        "fabric": "breathable pima cotton",
-        "pattern": "fine pinstripes",
-        "accessories": "modern matte-black spectacles",
-        "full_description": "Charcoal Grey breathable pima cotton minimalist denim overshirt over charcoal tee featuring fine pinstripes, complemented by modern matte-black spectacles",
-        "wardrobe_hash": "360e152b66055e619ec61eaf83123c483a808fdcde1bd3320a326277046893b2"
+        "garment": "tailored overshirt layered over fitted dark crewneck",
+        "color": "graphite",
+        "fabric": "pure linen",
+        "pattern": "tone-on-tone knit texture",
+        "accessories": "matte titanium chronograph watch",
+        "full_description": "Graphite pure linen tailored overshirt layered over fitted dark crewneck featuring tone-on-tone knit texture, complemented by matte titanium chronograph watch",
+        "wardrobe_hash": "b3810baac360ef769676997c88e51508777996696fbaa680f7c6a93a7d9b7339"
       },
       "background": {
-        "location_type": "AI Architecture Podcast Corner",
+        "location_type": "Software Engineering Studio",
         "environment": "Indoor",
-        "architecture": "Dark slate acoustic wall with subtle warm LED strips",
-        "props": "Dynamic condenser broadcast microphone on boom arm, laptop stand",
-        "lighting": "Cinematic key light at 45 degrees with crisp rim highlight",
-        "full_description": "AI Architecture Podcast Corner in Dark slate acoustic wall with subtle warm LED strips, featuring Dynamic condenser broadcast microphone on boom arm, laptop stand. Cinematic key light at 45 degrees with crisp rim highlight with Shallow editorial bokeh in background",
-        "setting_hash": "4d0a84d79e3ad7de3ca16bfbc9eb4e9d9cbebd350ee2dd3d1e63572a86500f04"
+        "architecture": "Minimalist industrial loft with dark acoustic paneling",
+        "props": "Dual curved monitors displaying Java Spring Boot & Python AI pipelines, mechanical keyboard",
+        "lighting": "Cool cyan edge light balanced with warm desk key light",
+        "full_description": "Software Engineering Studio in Minimalist industrial loft with dark acoustic paneling, featuring Dual curved monitors displaying Java Spring Boot & Python AI pipelines, mechanical keyboard. Cool cyan edge light balanced with warm desk key light with Clean soft bokeh over dual-monitor engineering desk",
+        "setting_hash": "b886667344d6d626ef0f2e8c007391aa99b40bc1d8a8f391a922612435d808e1"
       },
       "visual_composition": {
-        "shot_size": "Medium shot",
+        "shot_size": "Medium close-up",
         "camera_angle": "Subtle three-quarter eye-level",
-        "camera_movement": "Slow fluid push-in",
-        "full_description": "Medium shot from subtle three-quarter eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "bba2a3dbfe5897f937cecc3f04c0248aa8c22e14ecbae7f0f2c3237ddd606a9b"
+        "camera_movement": "Gentle smooth lateral drift",
+        "full_description": "Medium close-up from subtle three-quarter eye-level with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "7d9cb175119e59b449b4c176b617b353170e3db2acd11442d107601768698cfa"
       },
-      "camera_direction": "Slow fluid push-in on subject",
+      "camera_direction": "Gentle smooth lateral drift on subject",
       "youtube_title": "Understanding Transformer Neural Networks & Next-Gen Multi-Agent #MdSadiqueAmin #Shorts #AI",
       "title_character_count": 91,
       "hashtags": "#MdSadiqueAmin #Shorts #AI",
       "hashtag_character_count": 26,
       "caption": "Understanding Transformer Neural Networks & Next-Gen Multi-Agent Systems in Plain English (Deep Dive). Md Sadique Amin brings you verified insights on Global & Indian Technology / AI. #MdSadiqueAmin #Shorts #AI",
       "caption_character_count": 210,
-      "video_prompt_character_count": 878,
+      "video_prompt_character_count": 805,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -152,7 +152,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:49 IST"
+        "2026-12-07 15:58:30 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "The Science of Fast Bowling Biomechanics and Injury Prevention in Elite Cricket (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -162,16 +162,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_03_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_03_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Science of Fast Bowling Biomechanics and Injury Prevention in Elite Cricket (Deep Dive). Attire: Steel Grey twill weave minimalist moisture-wicking performance tee featuring clean monochrome solid, complemented by minimalist brushed steel bracelet. Environment: Outdoor Fitness Track & Park in Modern landscaped athletic walkway with morning foliage, featuring Clean running track perimeter. Crisp morning daylight with natural catchlights with Deep natural park bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Science of Fast Bowling Biomechanics and Injury Prevention in Elite Cricket (Deep Dive). Attire: Matte Black khadi cotton minimalist moisture-wicking performance tee featuring minimalist placket weave, complemented by modern matte-black spectacles. Environment: Outdoor Fitness Track & Park in Modern landscaped athletic walkway with morning foliage, featuring Clean running track perimeter. Crisp morning daylight with natural catchlights with Deep natural park bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
         "category": "ATHLEISURE",
         "garment": "minimalist moisture-wicking performance tee",
-        "color": "steel-grey",
-        "fabric": "twill weave",
-        "pattern": "clean monochrome solid",
-        "accessories": "minimalist brushed steel bracelet",
-        "full_description": "Steel Grey twill weave minimalist moisture-wicking performance tee featuring clean monochrome solid, complemented by minimalist brushed steel bracelet",
-        "wardrobe_hash": "e94252b85375deab2dff49d255d70bf1fc8132a56c5b821cf2fe6b5814eac48a"
+        "color": "matte-black",
+        "fabric": "khadi cotton",
+        "pattern": "minimalist placket weave",
+        "accessories": "modern matte-black spectacles",
+        "full_description": "Matte Black khadi cotton minimalist moisture-wicking performance tee featuring minimalist placket weave, complemented by modern matte-black spectacles",
+        "wardrobe_hash": "a08049b5b1d803ba407d56616a4e88550acab6a7bddace0b171ab1027bd913a0"
       },
       "background": {
         "location_type": "Outdoor Fitness Track & Park",
@@ -183,11 +183,11 @@
         "setting_hash": "e12393176a5327c52be07a11e079af8af6c52f50ddb30b439e5b31ad5fce57b9"
       },
       "visual_composition": {
-        "shot_size": "Waist-up portrait",
-        "camera_angle": "Slight low angle showing poise",
+        "shot_size": "Medium close-up",
+        "camera_angle": "Subtle three-quarter eye-level",
         "camera_movement": "Gentle smooth lateral drift",
-        "full_description": "Waist-up portrait from slight low angle showing poise with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "43ef745f6c54d253f409f84ca2bbd8b4c864ef33de961f09b17ecfeaa524d892"
+        "full_description": "Medium close-up from subtle three-quarter eye-level with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "7d9cb175119e59b449b4c176b617b353170e3db2acd11442d107601768698cfa"
       },
       "camera_direction": "Gentle smooth lateral drift on subject",
       "youtube_title": "The Science of Fast Bowling Biomechanics and Injury Prevention #MdSadiqueAmin #Shorts #Cricket",
@@ -218,7 +218,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:50 IST"
+        "2026-12-07 15:58:32 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "Demystifying Venture Capital Term Sheets and Startup Valuation Metrics in India (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -228,16 +228,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_04_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_04_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Demystifying Venture Capital Term Sheets and Startup Valuation Metrics in India (Deep Dive). Attire: Steel Grey khadi cotton classic navy single-breasted suit with monochrome pocket square featuring fine pinstripes, complemented by minimalist brushed steel bracelet. Environment: Modern Tech Executive Lounge in Contemporary oak-and-glass skyline office, featuring Laptop workstation, espresso cup, financial analytics display. Soft natural window sidelight with Skyline glass background bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Demystifying Venture Capital Term Sheets and Startup Valuation Metrics in India (Deep Dive). Attire: Midnight Navy khadi cotton structured bandhgala jacket over tailored trousers featuring fine pinstripes, complemented by sleek obsidian ring. Environment: Modern Tech Executive Lounge in Contemporary oak-and-glass skyline office, featuring Laptop workstation, espresso cup, financial analytics display. Soft natural window sidelight with Skyline glass background bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
         "category": "FORMAL",
-        "garment": "classic navy single-breasted suit with monochrome pocket square",
-        "color": "steel-grey",
+        "garment": "structured bandhgala jacket over tailored trousers",
+        "color": "midnight-navy",
         "fabric": "khadi cotton",
         "pattern": "fine pinstripes",
-        "accessories": "minimalist brushed steel bracelet",
-        "full_description": "Steel Grey khadi cotton classic navy single-breasted suit with monochrome pocket square featuring fine pinstripes, complemented by minimalist brushed steel bracelet",
-        "wardrobe_hash": "428aafb5915e86ca5eef710125fba394268769658616505a2a96d4de655c0507"
+        "accessories": "sleek obsidian ring",
+        "full_description": "Midnight Navy khadi cotton structured bandhgala jacket over tailored trousers featuring fine pinstripes, complemented by sleek obsidian ring",
+        "wardrobe_hash": "38f36889ecd7fc5d9d6adaca81a29eb16539feda4c504de053aea7553c6993fe"
       },
       "background": {
         "location_type": "Modern Tech Executive Lounge",
@@ -249,20 +249,20 @@
         "setting_hash": "3c5ffd3777e1c7246186b874fbf233be0a28f3146951c40a858b237ae41847d4"
       },
       "visual_composition": {
-        "shot_size": "Medium shot",
+        "shot_size": "Waist-up portrait",
         "camera_angle": "Subtle three-quarter eye-level",
-        "camera_movement": "Static locked-off telephoto framing",
-        "full_description": "Medium shot from subtle three-quarter eye-level with static locked-off telephoto framing, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "043d884348331f1ef1b63f15802c0503188a86d42ddd50754619b3cdb08a1ac7"
+        "camera_movement": "Gentle smooth lateral drift",
+        "full_description": "Waist-up portrait from subtle three-quarter eye-level with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "2204fb7bc172204df1883c869ef443e97088efd917b194422a776e692f9e814a"
       },
-      "camera_direction": "Static locked-off telephoto framing on subject",
+      "camera_direction": "Gentle smooth lateral drift on subject",
       "youtube_title": "Demystifying Venture Capital Term Sheets and Startup Valuation #MdSadiqueAmin #Shorts #Economy",
       "title_character_count": 94,
       "hashtags": "#MdSadiqueAmin #Shorts #Economy",
       "hashtag_character_count": 31,
       "caption": "Demystifying Venture Capital Term Sheets and Startup Valuation Metrics in India (Deep Dive). Md Sadique Amin brings you verified insights on Indian Economy / Startups / Markets. #MdSadiqueAmin #Shorts #Economy",
       "caption_character_count": 209,
-      "video_prompt_character_count": 826,
+      "video_prompt_character_count": 802,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -284,7 +284,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:52 IST"
+        "2026-12-07 15:58:33 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "The Mathematical Perfection and Architectural Acoustics of Chola Dynasty Temples (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -294,16 +294,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_05_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_05_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Mathematical Perfection and Architectural Acoustics of Chola Dynasty Temples (Deep Dive). Attire: Slate Blue breathable pima cotton embroidered chikankari kurta with fitted pajama featuring minimalist placket weave, complemented by matte titanium chronograph watch. Environment: Heritage Sandstone Courtyard in Classical Indian sandstone arches with warm stone colonnade, featuring Minimalist carved planters and warm ambient lanterns. Soft golden-hour sunlight with natural catchlights with Architectural perspective bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Mathematical Perfection and Architectural Acoustics of Chola Dynasty Temples (Deep Dive). Attire: Midnight Navy khadi cotton structured Mandarin-collar linen shirt over slim chinos featuring minimalist placket weave, complemented by minimalist brushed steel bracelet. Environment: Heritage Sandstone Courtyard in Classical Indian sandstone arches with warm stone colonnade, featuring Minimalist carved planters and warm ambient lanterns. Soft golden-hour sunlight with natural catchlights with Architectural perspective bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "TRADITIONAL",
-        "garment": "embroidered chikankari kurta with fitted pajama",
-        "color": "slate-blue",
-        "fabric": "breathable pima cotton",
+        "category": "INDO_WESTERN",
+        "garment": "structured Mandarin-collar linen shirt over slim chinos",
+        "color": "midnight-navy",
+        "fabric": "khadi cotton",
         "pattern": "minimalist placket weave",
-        "accessories": "matte titanium chronograph watch",
-        "full_description": "Slate Blue breathable pima cotton embroidered chikankari kurta with fitted pajama featuring minimalist placket weave, complemented by matte titanium chronograph watch",
-        "wardrobe_hash": "4a49759e8b6292cd39bdd451032adadc9667f446af6fad5eb521469802b03fc1"
+        "accessories": "minimalist brushed steel bracelet",
+        "full_description": "Midnight Navy khadi cotton structured Mandarin-collar linen shirt over slim chinos featuring minimalist placket weave, complemented by minimalist brushed steel bracelet",
+        "wardrobe_hash": "4cb982e4d7f933577e16d95fa27041bab9252bbe0bb73141696e69aab319a710"
       },
       "background": {
         "location_type": "Heritage Sandstone Courtyard",
@@ -315,11 +315,11 @@
         "setting_hash": "5de790b04793e5ac2fa9b94b9ce706ccaa30ae750c7289058086c4c2269835db"
       },
       "visual_composition": {
-        "shot_size": "Waist-up portrait",
-        "camera_angle": "Subtle three-quarter eye-level",
+        "shot_size": "Medium close-up",
+        "camera_angle": "Direct eye-level",
         "camera_movement": "Slow fluid push-in",
-        "full_description": "Waist-up portrait from subtle three-quarter eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "17df826c15103dbbc439a36c12c1af47c99f898f2bacf821f591b5cff57e0482"
+        "full_description": "Medium close-up from direct eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "762efb0e6359f2d4d11aa36bf2c3e5fd3965c3e5c8f816da11ab86835aa2dd34"
       },
       "camera_direction": "Slow fluid push-in on subject",
       "youtube_title": "The Mathematical Perfection and Architectural Acoustics of Chola #MdSadiqueAmin #Shorts #Culture",
@@ -328,7 +328,7 @@
       "hashtag_character_count": 31,
       "caption": "The Mathematical Perfection and Architectural Acoustics of Chola Dynasty Temples (Deep Dive). Md Sadique Amin brings you verified insights on Culture / Art / Regional Heritage. #MdSadiqueAmin #Shorts #Culture",
       "caption_character_count": 208,
-      "video_prompt_character_count": 860,
+      "video_prompt_character_count": 862,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -350,7 +350,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:54 IST"
+        "2026-12-07 15:58:35 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "The Cinematic Art of Color Grading and Visual Storytelling in Indian Cinema (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -360,16 +360,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_06_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_06_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Cinematic Art of Color Grading and Visual Storytelling in Indian Cinema (Deep Dive). Attire: Slate Blue twill weave minimalist denim overshirt over charcoal tee featuring fine pinstripes, complemented by matte titanium chronograph watch. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Cinematic Art of Color Grading and Visual Storytelling in Indian Cinema (Deep Dive). Attire: Matte Black twill weave breathable linen polo shirt featuring subtle tonal micro-check, complemented by matte titanium chronograph watch. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
         "category": "SMART_CASUAL",
-        "garment": "minimalist denim overshirt over charcoal tee",
-        "color": "slate-blue",
+        "garment": "breathable linen polo shirt",
+        "color": "matte-black",
         "fabric": "twill weave",
-        "pattern": "fine pinstripes",
+        "pattern": "subtle tonal micro-check",
         "accessories": "matte titanium chronograph watch",
-        "full_description": "Slate Blue twill weave minimalist denim overshirt over charcoal tee featuring fine pinstripes, complemented by matte titanium chronograph watch",
-        "wardrobe_hash": "54f4d9f84ad4daec89893cd3999caa89ffeb3260774952bcf078f5c00e318ba6"
+        "full_description": "Matte Black twill weave breathable linen polo shirt featuring subtle tonal micro-check, complemented by matte titanium chronograph watch",
+        "wardrobe_hash": "2beb1d11c196379cf4c15fb22bb997baf3218ee32e0cd991345e6c1c86762030"
       },
       "background": {
         "location_type": "Creator Production Lounge",
@@ -382,19 +382,19 @@
       },
       "visual_composition": {
         "shot_size": "Medium close-up",
-        "camera_angle": "Direct eye-level",
-        "camera_movement": "Slow fluid push-in",
-        "full_description": "Medium close-up from direct eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "762efb0e6359f2d4d11aa36bf2c3e5fd3965c3e5c8f816da11ab86835aa2dd34"
+        "camera_angle": "Subtle three-quarter eye-level",
+        "camera_movement": "Gentle smooth lateral drift",
+        "full_description": "Medium close-up from subtle three-quarter eye-level with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "7d9cb175119e59b449b4c176b617b353170e3db2acd11442d107601768698cfa"
       },
-      "camera_direction": "Slow fluid push-in on subject",
+      "camera_direction": "Gentle smooth lateral drift on subject",
       "youtube_title": "The Cinematic Art of Color Grading and Visual Storytelling in #MdSadiqueAmin #Shorts #Bollywood",
       "title_character_count": 95,
       "hashtags": "#MdSadiqueAmin #Shorts #Bollywood",
       "hashtag_character_count": 33,
       "caption": "The Cinematic Art of Color Grading and Visual Storytelling in Indian Cinema (Deep Dive). Md Sadique Amin brings you verified insights on Bollywood / OTT / Entertainment. #MdSadiqueAmin #Shorts #Bollywood",
       "caption_character_count": 203,
-      "video_prompt_character_count": 800,
+      "video_prompt_character_count": 793,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -416,7 +416,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:55 IST"
+        "2026-12-07 15:58:36 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "How ISROs Slingshot Gravitational Assist Saves Rocket Fuel on Deep Space Missions (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -426,16 +426,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_07_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_07_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: How ISRO s Slingshot Gravitational Assist Saves Rocket Fuel on Deep Space Missions (Deep Dive). Attire: Slate Blue Egyptian cotton short khadi Nehru jacket over crisp white cotton shirt featuring subtle tonal micro-check, complemented by clean leather strap timepiece. Environment: Aerospace Data Command Bay in Minimalist observatory control gallery, featuring Live telemetry trajectory screens. Deep cobalt accent light with crisp key fill with Soft ambient command-room bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: How ISRO s Slingshot Gravitational Assist Saves Rocket Fuel on Deep Space Missions (Deep Dive). Attire: Matte Black khadi cotton classic navy single-breasted suit with monochrome pocket square featuring clean monochrome solid, complemented by matte titanium chronograph watch. Environment: Aerospace Data Command Bay in Minimalist observatory control gallery, featuring Live telemetry trajectory screens. Deep cobalt accent light with crisp key fill with Soft ambient command-room bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "INDO_WESTERN",
-        "garment": "short khadi Nehru jacket over crisp white cotton shirt",
-        "color": "slate-blue",
-        "fabric": "Egyptian cotton",
-        "pattern": "subtle tonal micro-check",
-        "accessories": "clean leather strap timepiece",
-        "full_description": "Slate Blue Egyptian cotton short khadi Nehru jacket over crisp white cotton shirt featuring subtle tonal micro-check, complemented by clean leather strap timepiece",
-        "wardrobe_hash": "cf18e8eb31941af12887e44590d340d37eac8bb9224b0c0518f2e2d04fb9b05a"
+        "category": "FORMAL",
+        "garment": "classic navy single-breasted suit with monochrome pocket square",
+        "color": "matte-black",
+        "fabric": "khadi cotton",
+        "pattern": "clean monochrome solid",
+        "accessories": "matte titanium chronograph watch",
+        "full_description": "Matte Black khadi cotton classic navy single-breasted suit with monochrome pocket square featuring clean monochrome solid, complemented by matte titanium chronograph watch",
+        "wardrobe_hash": "0f0eb0f033804b07ebdc78b8b98d1165310907ef96db0202092be1e162387234"
       },
       "background": {
         "location_type": "Aerospace Data Command Bay",
@@ -447,20 +447,20 @@
         "setting_hash": "6ffda87d315df1007beb6a106a4ee60374f43100c1f8f4efa0c12a044724fee0"
       },
       "visual_composition": {
-        "shot_size": "Medium close-up",
-        "camera_angle": "Slight low angle showing poise",
-        "camera_movement": "Slow fluid push-in",
-        "full_description": "Medium close-up from slight low angle showing poise with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "95fdfb03b51c684816995b8e01aa84e5a365f901b037f23f2243eb59e6f2547f"
+        "shot_size": "Waist-up portrait",
+        "camera_angle": "Direct eye-level",
+        "camera_movement": "Gentle smooth lateral drift",
+        "full_description": "Waist-up portrait from direct eye-level with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "123476321c622872ece86f9e138c1f480d63a438f2fd615e210885fa1c3961c2"
       },
-      "camera_direction": "Slow fluid push-in on subject",
+      "camera_direction": "Gentle smooth lateral drift on subject",
       "youtube_title": "How ISRO s Slingshot Gravitational Assist Saves Rocket Fuel on Deep #MdSadiqueAmin #Shorts #ISRO",
       "title_character_count": 96,
       "hashtags": "#MdSadiqueAmin #Shorts #ISRO",
       "hashtag_character_count": 28,
       "caption": "How ISRO's Slingshot Gravitational Assist Saves Rocket Fuel on Deep Space Missions (Deep Dive). Md Sadique Amin brings you verified insights on ISRO / Space / Innovation. #MdSadiqueAmin #Shorts #ISRO",
       "caption_character_count": 199,
-      "video_prompt_character_count": 811,
+      "video_prompt_character_count": 819,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -482,7 +482,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:57 IST"
+        "2026-12-07 15:58:38 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "Why Memory Safety & Ownership Models Make Modern Systems Resilient Against Exploits (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -492,16 +492,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_08_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_08_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Why Memory Safety & Ownership Models Make Modern Systems Resilient Against Exploits (Deep Dive). Attire: Warm Sand twill weave classic navy single-breasted suit with monochrome pocket square featuring tone-on-tone knit texture, complemented by minimalist brushed steel bracelet. Environment: Software Engineering Studio in Minimalist industrial loft with dark acoustic paneling, featuring Dual curved monitors displaying Java Spring Boot & Python AI pipelines, mechanical keyboard. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Why Memory Safety & Ownership Models Make Modern Systems Resilient Against Exploits (Deep Dive). Attire: Warm Sand Egyptian cotton breathable linen polo shirt featuring minimalist placket weave, complemented by minimalist brushed steel bracelet. Environment: Software Engineering Studio in Minimalist industrial loft with dark acoustic paneling, featuring Dual curved monitors displaying Java Spring Boot & Python AI pipelines, mechanical keyboard. Cool cyan edge light balanced with warm desk key light with Clean soft bokeh over dual-monitor engineering desk. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "FORMAL",
-        "garment": "classic navy single-breasted suit with monochrome pocket square",
+        "category": "SMART_CASUAL",
+        "garment": "breathable linen polo shirt",
         "color": "warm-sand",
-        "fabric": "twill weave",
-        "pattern": "tone-on-tone knit texture",
+        "fabric": "Egyptian cotton",
+        "pattern": "minimalist placket weave",
         "accessories": "minimalist brushed steel bracelet",
-        "full_description": "Warm Sand twill weave classic navy single-breasted suit with monochrome pocket square featuring tone-on-tone knit texture, complemented by minimalist brushed steel bracelet",
-        "wardrobe_hash": "13c5cf823b8cbb5023eb766c960857d01f62153d3dfd3212dfaed1cd0b99dd36"
+        "full_description": "Warm Sand Egyptian cotton breathable linen polo shirt featuring minimalist placket weave, complemented by minimalist brushed steel bracelet",
+        "wardrobe_hash": "90b2b066409b17eb0f0f70829fcae12a903e170d8a8cf9d9d46a443b691ab577"
       },
       "background": {
         "location_type": "Software Engineering Studio",
@@ -513,11 +513,11 @@
         "setting_hash": "b886667344d6d626ef0f2e8c007391aa99b40bc1d8a8f391a922612435d808e1"
       },
       "visual_composition": {
-        "shot_size": "Waist-up portrait",
-        "camera_angle": "Direct eye-level",
+        "shot_size": "Medium shot",
+        "camera_angle": "Slight low angle showing poise",
         "camera_movement": "Slow fluid push-in",
-        "full_description": "Waist-up portrait from direct eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "89150b29b5fb895ab39f4f74425127596bf241723a7188badd6c363197cdd89c"
+        "full_description": "Medium shot from slight low angle showing poise with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "4b84128ec5674012c9f872ee68c6410990ea589e124d92d515b9122bce1cc83e"
       },
       "camera_direction": "Slow fluid push-in on subject",
       "youtube_title": "Why Memory Safety & Ownership Models Make Modern Systems Resilient #MdSadiqueAmin #Shorts #Tech",
@@ -526,7 +526,7 @@
       "hashtag_character_count": 28,
       "caption": "Why Memory Safety & Ownership Models Make Modern Systems Resilient Against Exploits (Deep Dive). Md Sadique Amin brings you verified insights on Future Technology / Developer Ecosystem. #MdSadiqueAmin #Shorts #Tech",
       "caption_character_count": 214,
-      "video_prompt_character_count": 813,
+      "video_prompt_character_count": 893,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -548,7 +548,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:44:58 IST"
+        "2026-12-07 15:58:40 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "The Strategic Geopolitics of Global Maritime Chokepoints and Indias Maritime Vision (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -558,16 +558,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_09_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_09_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Strategic Geopolitics of Global Maritime Chokepoints and India s Maritime Vision (Deep Dive). Attire: Warm Sand structured wool-blend structured Mandarin-collar linen shirt over slim chinos featuring subtle tonal micro-check, complemented by modern matte-black spectacles. Environment: Modern Civic Briefing Studio in Clean neutral studio with soft frosted architectural glass, featuring Minimalist glass lectern and subtle ambient screen glow. Even 5600K broadcast key light with Smooth softly out-of-focus studio background. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Strategic Geopolitics of Global Maritime Chokepoints and India s Maritime Vision (Deep Dive). Attire: Ivory White twill weave short khadi Nehru jacket over crisp white cotton shirt featuring tone-on-tone knit texture, complemented by minimalist brushed steel bracelet. Environment: Modern Civic Briefing Studio in Clean neutral studio with soft frosted architectural glass, featuring Minimalist glass lectern and subtle ambient screen glow. Even 5600K broadcast key light with Smooth softly out-of-focus studio background. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
         "category": "INDO_WESTERN",
-        "garment": "structured Mandarin-collar linen shirt over slim chinos",
-        "color": "warm-sand",
-        "fabric": "structured wool-blend",
-        "pattern": "subtle tonal micro-check",
-        "accessories": "modern matte-black spectacles",
-        "full_description": "Warm Sand structured wool-blend structured Mandarin-collar linen shirt over slim chinos featuring subtle tonal micro-check, complemented by modern matte-black spectacles",
-        "wardrobe_hash": "b653f624554b0b83c1b1e6acb81beb310e47ac7734d142d4795cd84b19d3e176"
+        "garment": "short khadi Nehru jacket over crisp white cotton shirt",
+        "color": "ivory-white",
+        "fabric": "twill weave",
+        "pattern": "tone-on-tone knit texture",
+        "accessories": "minimalist brushed steel bracelet",
+        "full_description": "Ivory White twill weave short khadi Nehru jacket over crisp white cotton shirt featuring tone-on-tone knit texture, complemented by minimalist brushed steel bracelet",
+        "wardrobe_hash": "078cddc0cb7f60ed10bcee5291959d863230336f2fca75bd4355febd54de9121"
       },
       "background": {
         "location_type": "Modern Civic Briefing Studio",
@@ -579,20 +579,20 @@
         "setting_hash": "950e769bb11033f2506d027618e237dfeac2d1807e9d336df53cae27b42a789f"
       },
       "visual_composition": {
-        "shot_size": "Medium shot",
-        "camera_angle": "Direct eye-level",
-        "camera_movement": "Static locked-off telephoto framing",
-        "full_description": "Medium shot from direct eye-level with static locked-off telephoto framing, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "c65c6e4faa03b596c52bc603153b5e940f92a008fb009a2a6ec140053b885a39"
+        "shot_size": "Waist-up portrait",
+        "camera_angle": "Slight low angle showing poise",
+        "camera_movement": "Gentle smooth lateral drift",
+        "full_description": "Waist-up portrait from slight low angle showing poise with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "43ef745f6c54d253f409f84ca2bbd8b4c864ef33de961f09b17ecfeaa524d892"
       },
-      "camera_direction": "Static locked-off telephoto framing on subject",
+      "camera_direction": "Gentle smooth lateral drift on subject",
       "youtube_title": "The Strategic Geopolitics of Global Maritime Chokepoints and #MdSadiqueAmin #Shorts #Global",
       "title_character_count": 91,
       "hashtags": "#MdSadiqueAmin #Shorts #Global",
       "hashtag_character_count": 30,
       "caption": "The Strategic Geopolitics of Global Maritime Chokepoints and India's Maritime Vision (Deep Dive). Md Sadique Amin brings you verified insights on Global Affairs through India's Lens. #MdSadiqueAmin #Shorts #Global",
       "caption_character_count": 213,
-      "video_prompt_character_count": 862,
+      "video_prompt_character_count": 858,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -614,7 +614,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:45:00 IST"
+        "2026-12-07 15:58:41 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "The Neurobiology of Deep Rest and Morning Sunlight Exposure on Circadian Rhythm (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -624,16 +624,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_10_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_10_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Neurobiology of Deep Rest and Morning Sunlight Exposure on Circadian Rhythm (Deep Dive). Attire: Midnight Navy fine merino knit breathable activewear hoodie featuring minimalist placket weave, complemented by matte titanium chronograph watch. Environment: Sunlit Minimalist Study in Warm timber study overlooking green garden terrace, featuring Clean oak desk, houseplant, morning sunlight. Soft warm daylight with Garden foliage bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: The Neurobiology of Deep Rest and Morning Sunlight Exposure on Circadian Rhythm (Deep Dive). Attire: Matte Black breathable pima cotton fine-knit mock-neck pullover featuring clean monochrome solid, complemented by clean leather strap timepiece. Environment: Sunlit Minimalist Study in Warm timber study overlooking green garden terrace, featuring Clean oak desk, houseplant, morning sunlight. Soft warm daylight with Garden foliage bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "ATHLEISURE",
-        "garment": "breathable activewear hoodie",
-        "color": "midnight-navy",
-        "fabric": "fine merino knit",
-        "pattern": "minimalist placket weave",
-        "accessories": "matte titanium chronograph watch",
-        "full_description": "Midnight Navy fine merino knit breathable activewear hoodie featuring minimalist placket weave, complemented by matte titanium chronograph watch",
-        "wardrobe_hash": "4c390c654ae0f007f200461429e14c6af123509629cb4ae8805d8a729e15594c"
+        "category": "SMART_CASUAL",
+        "garment": "fine-knit mock-neck pullover",
+        "color": "matte-black",
+        "fabric": "breathable pima cotton",
+        "pattern": "clean monochrome solid",
+        "accessories": "clean leather strap timepiece",
+        "full_description": "Matte Black breathable pima cotton fine-knit mock-neck pullover featuring clean monochrome solid, complemented by clean leather strap timepiece",
+        "wardrobe_hash": "a056c3f1b1d2338d2aa0b8425ba7850d362aa5ae8717caf61ae7dfce06303eb8"
       },
       "background": {
         "location_type": "Sunlit Minimalist Study",
@@ -647,18 +647,18 @@
       "visual_composition": {
         "shot_size": "Medium shot",
         "camera_angle": "Slight low angle showing poise",
-        "camera_movement": "Gentle smooth lateral drift",
-        "full_description": "Medium shot from slight low angle showing poise with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "5c29cf6aae88d1167eeb15f5daac57d4fd8dd19665dbaf8e05c7c7c6a34e0003"
+        "camera_movement": "Slow fluid push-in",
+        "full_description": "Medium shot from slight low angle showing poise with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "4b84128ec5674012c9f872ee68c6410990ea589e124d92d515b9122bce1cc83e"
       },
-      "camera_direction": "Gentle smooth lateral drift on subject",
+      "camera_direction": "Slow fluid push-in on subject",
       "youtube_title": "The Neurobiology of Deep Rest and Morning Sunlight Exposure on #MdSadiqueAmin #Shorts #Yoga",
       "title_character_count": 91,
       "hashtags": "#MdSadiqueAmin #Shorts #Yoga",
       "hashtag_character_count": 28,
       "caption": "The Neurobiology of Deep Rest and Morning Sunlight Exposure on Circadian Rhythm (Deep Dive). Md Sadique Amin brings you verified insights on Health / Yoga / Wellness. #MdSadiqueAmin #Shorts #Yoga",
       "caption_character_count": 195,
-      "video_prompt_character_count": 772,
+      "video_prompt_character_count": 771,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -680,7 +680,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:45:02 IST"
+        "2026-12-07 15:58:43 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "How Indian Stand-Up Comedy Evolved from Open Mics to Global Streaming Specials (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -690,16 +690,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_11_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_11_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: How Indian Stand-Up Comedy Evolved from Open Mics to Global Streaming Specials (Deep Dive). Attire: Matte Black fine merino knit tailored overshirt layered over fitted dark crewneck featuring clean monochrome solid, complemented by minimalist brushed steel bracelet. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: How Indian Stand-Up Comedy Evolved from Open Mics to Global Streaming Specials (Deep Dive). Attire: Slate Blue fine merino knit minimalist denim overshirt over charcoal tee featuring minimalist placket weave, complemented by minimalist brushed steel bracelet. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
         "category": "SMART_CASUAL",
-        "garment": "tailored overshirt layered over fitted dark crewneck",
-        "color": "matte-black",
+        "garment": "minimalist denim overshirt over charcoal tee",
+        "color": "slate-blue",
         "fabric": "fine merino knit",
-        "pattern": "clean monochrome solid",
+        "pattern": "minimalist placket weave",
         "accessories": "minimalist brushed steel bracelet",
-        "full_description": "Matte Black fine merino knit tailored overshirt layered over fitted dark crewneck featuring clean monochrome solid, complemented by minimalist brushed steel bracelet",
-        "wardrobe_hash": "906a21068dae055e5a254580d95ce5357f2f14ed9e64f994076122f511c050da"
+        "full_description": "Slate Blue fine merino knit minimalist denim overshirt over charcoal tee featuring minimalist placket weave, complemented by minimalist brushed steel bracelet",
+        "wardrobe_hash": "61048dcbf95ea480ad8b6631feaffc13d2c98c068daeb26eba0fdae9ed2a09a5"
       },
       "background": {
         "location_type": "Creator Production Lounge",
@@ -724,7 +724,7 @@
       "hashtag_character_count": 30,
       "caption": "How Indian Stand-Up Comedy Evolved from Open Mics to Global Streaming Specials (Deep Dive). Md Sadique Amin brings you verified insights on Comedy 1: Stand-Up & Comedians Spotlight. #MdSadiqueAmin #Shorts #Comedy",
       "caption_character_count": 212,
-      "video_prompt_character_count": 825,
+      "video_prompt_character_count": 818,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -746,7 +746,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:45:03 IST"
+        "2026-12-07 15:58:44 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "Why Iconic Indian Laughter Shows & Family Sitcoms Never Lose Audience Love (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -756,16 +756,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_12_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_12_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Why Iconic Indian Laughter Shows & Family Sitcoms Never Lose Audience Love (Deep Dive). Attire: Warm Sand fine merino knit minimalist denim overshirt over charcoal tee featuring subtle tonal micro-check, complemented by matte titanium chronograph watch. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Why Iconic Indian Laughter Shows & Family Sitcoms Never Lose Audience Love (Deep Dive). Attire: Midnight Navy khadi cotton minimalist black placket kurta with straight trousers featuring clean monochrome solid, complemented by modern matte-black spectacles. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "SMART_CASUAL",
-        "garment": "minimalist denim overshirt over charcoal tee",
-        "color": "warm-sand",
-        "fabric": "fine merino knit",
-        "pattern": "subtle tonal micro-check",
-        "accessories": "matte titanium chronograph watch",
-        "full_description": "Warm Sand fine merino knit minimalist denim overshirt over charcoal tee featuring subtle tonal micro-check, complemented by matte titanium chronograph watch",
-        "wardrobe_hash": "94980bfe4c0de77098b8cc1811f3525d2dc5a37e9f370a54d867af909624a01c"
+        "category": "INDO_WESTERN",
+        "garment": "minimalist black placket kurta with straight trousers",
+        "color": "midnight-navy",
+        "fabric": "khadi cotton",
+        "pattern": "clean monochrome solid",
+        "accessories": "modern matte-black spectacles",
+        "full_description": "Midnight Navy khadi cotton minimalist black placket kurta with straight trousers featuring clean monochrome solid, complemented by modern matte-black spectacles",
+        "wardrobe_hash": "f801ea54d346f3a0127696bf8103f75167a3ea1d5b7f9baac2121a7db00d3a07"
       },
       "background": {
         "location_type": "Creator Production Lounge",
@@ -777,11 +777,11 @@
         "setting_hash": "05b827538c3f973c6af9c9fb51bfbcbbf4719f2fb50e9d6626da337f069cf36c"
       },
       "visual_composition": {
-        "shot_size": "Medium close-up",
-        "camera_angle": "Slight low angle showing poise",
+        "shot_size": "Medium shot",
+        "camera_angle": "Subtle three-quarter eye-level",
         "camera_movement": "Static locked-off telephoto framing",
-        "full_description": "Medium close-up from slight low angle showing poise with static locked-off telephoto framing, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "0b677c44d42d3964d14f136723add09f43eedfa589e60408b539968ad9b904e1"
+        "full_description": "Medium shot from subtle three-quarter eye-level with static locked-off telephoto framing, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "043d884348331f1ef1b63f15802c0503188a86d42ddd50754619b3cdb08a1ac7"
       },
       "camera_direction": "Static locked-off telephoto framing on subject",
       "youtube_title": "Why Iconic Indian Laughter Shows & Family Sitcoms Never Lose #MdSadiqueAmin #Shorts #KapilSharma",
@@ -790,7 +790,7 @@
       "hashtag_character_count": 35,
       "caption": "Why Iconic Indian Laughter Shows & Family Sitcoms Never Lose Audience Love (Deep Dive). Md Sadique Amin brings you verified insights on Comedy 2: Laughter Shows & Sitcoms Buzz. #MdSadiqueAmin #Shorts #KapilSharma",
       "caption_character_count": 212,
-      "video_prompt_character_count": 812,
+      "video_prompt_character_count": 816,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -812,7 +812,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:45:05 IST"
+        "2026-12-07 15:58:46 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "What Makes Classic Bollywood Comedy Timeless Across Generations of Viewers (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -822,16 +822,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_13_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_13_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: What Makes Classic Bollywood Comedy Timeless Across Generations of Viewers (Deep Dive). Attire: Olive Green khadi cotton handloom textured cotton overshirt with tailored trousers featuring minimalist placket weave, complemented by minimalist brushed steel bracelet. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: What Makes Classic Bollywood Comedy Timeless Across Generations of Viewers (Deep Dive). Attire: Graphite Egyptian cotton minimalist denim overshirt over charcoal tee featuring subtle tonal micro-check, complemented by modern matte-black spectacles. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "INDO_WESTERN",
-        "garment": "handloom textured cotton overshirt with tailored trousers",
-        "color": "olive-green",
-        "fabric": "khadi cotton",
-        "pattern": "minimalist placket weave",
-        "accessories": "minimalist brushed steel bracelet",
-        "full_description": "Olive Green khadi cotton handloom textured cotton overshirt with tailored trousers featuring minimalist placket weave, complemented by minimalist brushed steel bracelet",
-        "wardrobe_hash": "2e6f8c71e54bdb8e57ac833c8dd117ddd3f58ace216cc73e3f3d147412ffc5a2"
+        "category": "SMART_CASUAL",
+        "garment": "minimalist denim overshirt over charcoal tee",
+        "color": "graphite",
+        "fabric": "Egyptian cotton",
+        "pattern": "subtle tonal micro-check",
+        "accessories": "modern matte-black spectacles",
+        "full_description": "Graphite Egyptian cotton minimalist denim overshirt over charcoal tee featuring subtle tonal micro-check, complemented by modern matte-black spectacles",
+        "wardrobe_hash": "4aa46ec412abfd555036b80960f68ac20efd816af0c63e3b801b79a58f77e276"
       },
       "background": {
         "location_type": "Creator Production Lounge",
@@ -843,20 +843,20 @@
         "setting_hash": "05b827538c3f973c6af9c9fb51bfbcbbf4719f2fb50e9d6626da337f069cf36c"
       },
       "visual_composition": {
-        "shot_size": "Medium close-up",
-        "camera_angle": "Subtle three-quarter eye-level",
-        "camera_movement": "Slow fluid push-in",
-        "full_description": "Medium close-up from subtle three-quarter eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "6afd97583b027bda1cfeb9afcb31ee581b6033ea21e2081b4e9ae342c817ebe5"
+        "shot_size": "Medium shot",
+        "camera_angle": "Slight low angle showing poise",
+        "camera_movement": "Gentle smooth lateral drift",
+        "full_description": "Medium shot from slight low angle showing poise with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "5c29cf6aae88d1167eeb15f5daac57d4fd8dd19665dbaf8e05c7c7c6a34e0003"
       },
-      "camera_direction": "Slow fluid push-in on subject",
+      "camera_direction": "Gentle smooth lateral drift on subject",
       "youtube_title": "What Makes Classic Bollywood Comedy Timeless Across Generations of #MdSadiqueAmin #Shorts #Funny",
       "title_character_count": 96,
       "hashtags": "#MdSadiqueAmin #Shorts #Funny",
       "hashtag_character_count": 29,
       "caption": "What Makes Classic Bollywood Comedy Timeless Across Generations of Viewers (Deep Dive). Md Sadique Amin brings you verified insights on Comedy 3: Bollywood Comedy & Viral Humor. #MdSadiqueAmin #Shorts #Funny",
       "caption_character_count": 207,
-      "video_prompt_character_count": 824,
+      "video_prompt_character_count": 807,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -878,7 +878,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:45:06 IST"
+        "2026-12-07 15:58:48 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "Inside the Psychology and Unscripted Drama Behind Bigg Boss & Indian Reality TV (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -888,16 +888,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_14_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_14_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Inside the Psychology and Unscripted Drama Behind Bigg Boss & Indian Reality TV (Deep Dive). Attire: Charcoal Grey khadi cotton structured Mandarin-collar linen shirt over slim chinos featuring tone-on-tone knit texture, complemented by minimalist brushed steel bracelet. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: Inside the Psychology and Unscripted Drama Behind Bigg Boss & Indian Reality TV (Deep Dive). Attire: Charcoal Grey structured wool-blend fine-knit mock-neck pullover featuring subtle tonal micro-check, complemented by modern matte-black spectacles. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "INDO_WESTERN",
-        "garment": "structured Mandarin-collar linen shirt over slim chinos",
+        "category": "SMART_CASUAL",
+        "garment": "fine-knit mock-neck pullover",
         "color": "charcoal-grey",
-        "fabric": "khadi cotton",
-        "pattern": "tone-on-tone knit texture",
-        "accessories": "minimalist brushed steel bracelet",
-        "full_description": "Charcoal Grey khadi cotton structured Mandarin-collar linen shirt over slim chinos featuring tone-on-tone knit texture, complemented by minimalist brushed steel bracelet",
-        "wardrobe_hash": "1b1ad89eecfcc79288de32e93a1617f20052a85cfd144e7e741f7400a0d12165"
+        "fabric": "structured wool-blend",
+        "pattern": "subtle tonal micro-check",
+        "accessories": "modern matte-black spectacles",
+        "full_description": "Charcoal Grey structured wool-blend fine-knit mock-neck pullover featuring subtle tonal micro-check, complemented by modern matte-black spectacles",
+        "wardrobe_hash": "125116da1653d6f56f631545873f7f41a4c53dcd6a4b405a64b9bf1fd7e281f5"
       },
       "background": {
         "location_type": "Creator Production Lounge",
@@ -909,20 +909,20 @@
         "setting_hash": "05b827538c3f973c6af9c9fb51bfbcbbf4719f2fb50e9d6626da337f069cf36c"
       },
       "visual_composition": {
-        "shot_size": "Medium close-up",
-        "camera_angle": "Subtle three-quarter eye-level",
-        "camera_movement": "Gentle smooth lateral drift",
-        "full_description": "Medium close-up from subtle three-quarter eye-level with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "7d9cb175119e59b449b4c176b617b353170e3db2acd11442d107601768698cfa"
+        "shot_size": "Medium shot",
+        "camera_angle": "Slight low angle showing poise",
+        "camera_movement": "Slow fluid push-in",
+        "full_description": "Medium shot from slight low angle showing poise with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "4b84128ec5674012c9f872ee68c6410990ea589e124d92d515b9122bce1cc83e"
       },
-      "camera_direction": "Gentle smooth lateral drift on subject",
+      "camera_direction": "Slow fluid push-in on subject",
       "youtube_title": "Inside the Psychology and Unscripted Drama Behind Bigg Boss & #MdSadiqueAmin #Shorts #BiggBoss",
       "title_character_count": 94,
       "hashtags": "#MdSadiqueAmin #Shorts #BiggBoss",
       "hashtag_character_count": 32,
       "caption": "Inside the Psychology and Unscripted Drama Behind Bigg Boss & Indian Reality TV (Deep Dive). Md Sadique Amin brings you verified insights on Indian TV 1: Bigg Boss & Reality Show Drama. #MdSadiqueAmin #Shorts #BiggBoss",
       "caption_character_count": 218,
-      "video_prompt_character_count": 830,
+      "video_prompt_character_count": 807,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",
@@ -944,7 +944,7 @@
         "https://sadique.ai/evergreen"
       ],
       "publication_dates": [
-        "2026-12-07 15:45:08 IST"
+        "2026-12-07 15:58:49 IST"
       ],
       "event_date": "2026-12-07",
       "opening_hook": "How Indian Daily Serials & Quiz Shows Build Decades-Long Household Loyalty (Deep Dive) ko lekar aaj ki sabse badi update samne aayi hai!",
@@ -954,16 +954,16 @@
       "tts_path_en": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_15_en.mp3",
       "tts_path_hi": "D:\\current using file\\Mine\\Md Sadique Amin\\audio\\2026-12-07\\slot_15_hi.mp3",
       "estimated_duration_seconds": 14.8,
-      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: How Indian Daily Serials & Quiz Shows Build Decades-Long Household Loyalty (Deep Dive). Attire: Olive Green khadi cotton minimalist denim overshirt over charcoal tee featuring fine pinstripes, complemented by modern matte-black spectacles. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
+      "image_to_video_prompt": "Real creator Md Sadique Amin (Reference: final_photos/sadique_profile_permanent.jpg, 24yo Indian male software engineer, warm wheatish #C09B8E complexion, olive-hazel irises, black wavy quiff, groomed Dec 2026 chin beard). He opens delivering 'Hello everyone, Md Sadique Amin here!' presenting: How Indian Daily Serials & Quiz Shows Build Decades-Long Household Loyalty (Deep Dive). Attire: Graphite structured wool-blend minimalist black placket kurta with straight trousers featuring subtle tonal micro-check, complemented by minimalist brushed steel bracelet. Environment: Creator Production Lounge in Modern dark charcoal studio with practical warm neon strips, featuring Creator desk setup with studio camera rig. Balanced studio softbox key light with Creamy studio background bokeh. Cinematic 9:16 vertical 60fps video.",
       "wardrobe": {
-        "category": "SMART_CASUAL",
-        "garment": "minimalist denim overshirt over charcoal tee",
-        "color": "olive-green",
-        "fabric": "khadi cotton",
-        "pattern": "fine pinstripes",
-        "accessories": "modern matte-black spectacles",
-        "full_description": "Olive Green khadi cotton minimalist denim overshirt over charcoal tee featuring fine pinstripes, complemented by modern matte-black spectacles",
-        "wardrobe_hash": "156167a2d64ab37b813a6e7b955a8b9d7cb311caa991f54cb68ab743204ae607"
+        "category": "INDO_WESTERN",
+        "garment": "minimalist black placket kurta with straight trousers",
+        "color": "graphite",
+        "fabric": "structured wool-blend",
+        "pattern": "subtle tonal micro-check",
+        "accessories": "minimalist brushed steel bracelet",
+        "full_description": "Graphite structured wool-blend minimalist black placket kurta with straight trousers featuring subtle tonal micro-check, complemented by minimalist brushed steel bracelet",
+        "wardrobe_hash": "7cc6a889b57366cd6726803b0da79bac295196e2a481e95c3a923e5b2729a62e"
       },
       "background": {
         "location_type": "Creator Production Lounge",
@@ -977,18 +977,18 @@
       "visual_composition": {
         "shot_size": "Medium shot",
         "camera_angle": "Direct eye-level",
-        "camera_movement": "Slow fluid push-in",
-        "full_description": "Medium shot from direct eye-level with slow fluid push-in, subject centered clearly in frame with shallow depth of field",
-        "comp_hash": "ab345e31c06dd64c12d150bb72ce5883b2fa31fa9993ed5ea94cb04e664611fc"
+        "camera_movement": "Gentle smooth lateral drift",
+        "full_description": "Medium shot from direct eye-level with gentle smooth lateral drift, subject centered clearly in frame with shallow depth of field",
+        "comp_hash": "1c18b19261c327c5084f398eb995b42e046be814598838a21a1f087c46bf6c38"
       },
-      "camera_direction": "Slow fluid push-in on subject",
+      "camera_direction": "Gentle smooth lateral drift on subject",
       "youtube_title": "How Indian Daily Serials & Quiz Shows Build Decades-Long #MdSadiqueAmin #Shorts #TVShow",
       "title_character_count": 87,
       "hashtags": "#MdSadiqueAmin #Shorts #TVShow",
       "hashtag_character_count": 30,
       "caption": "How Indian Daily Serials & Quiz Shows Build Decades-Long Household Loyalty (Deep Dive). Md Sadique Amin brings you verified insights on Indian TV 2: Daily Serials, KBC & TRP Updates. #MdSadiqueAmin #Shorts #TVShow",
       "caption_character_count": 213,
-      "video_prompt_character_count": 798,
+      "video_prompt_character_count": 826,
       "duplicate_check": "PASSED",
       "identity_qa": "PASSED",
       "fact_qa": "PASSED",

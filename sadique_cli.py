@@ -14,7 +14,7 @@ def main():
         "command",
         nargs="?",
         default="status",
-        choices=["status", "face", "verify", "enterprise", "localize", "api"],
+        choices=["status", "face", "verify", "enterprise", "localize", "api", "architecture"],
     )
     args = parser.parse_args()
 
@@ -41,6 +41,15 @@ def main():
     elif args.command == "api":
         import uvicorn
         uvicorn.run("integrations.enterprise_api_server:app", host="127.0.0.1", port=8090, reload=False)
+    elif args.command == "architecture":
+        import json
+        from core.container import service_container
+        from core.contracts import ContentPipelineRequest
+        from core.saga_orchestrator import saga_orchestrator
+        dry = saga_orchestrator.execute_plan_and_verify(
+            ContentPipelineRequest(topic="Enterprise System Design Health Probe", dry_run=True)
+        )
+        print(json.dumps({"container": service_container.summary(), "saga_probe": dry}, indent=2))
 
 
 if __name__ == "__main__":

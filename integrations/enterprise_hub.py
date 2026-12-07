@@ -27,11 +27,13 @@ from integrations.moneyprinter_enterprise import moneyprinter_enterprise
 from integrations.postiz_enterprise_publisher import postiz_enterprise_publisher
 from integrations.shortgpt_enterprise import shortgpt_enterprise
 from integrations.verticals_enterprise_bridge import verticals_bridge
+from core.container import service_container
 
 
 def collect_enterprise_status() -> Dict[str, Any]:
     return {
         "project": "Md Sadique Amin Standalone Enterprise Ecosystem",
+        "system_design_architecture": service_container.summary(),
         "biometrics_insightface_instantid": enterprise_biometric_gate.diagnostics(),
         "verticals_v3_image1": verticals_bridge.diagnostics(),
         "moneyprinter_localized_image2": moneyprinter_enterprise.diagnostics(),

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md-sadique-amin-enterprise-hub"
+version = "5.2.0"
+description = "Isolated Autonomous AI Identity, Biometric Verification, Localized Video Studio & Multi-Channel Content Hub"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Md Sadique Amin", email = "mdsadiqueamin721786@gmail.com" }
+]
+keywords = ["ai-agents", "biometrics", "system-design", "fastapi", "video-automation", "postiz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

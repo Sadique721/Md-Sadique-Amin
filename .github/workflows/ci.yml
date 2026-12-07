@@ -1,0 +1,43 @@
+name: Md-Sadique-Amin Enterprise CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify permanent avatar SHA-256 lock
+        run: |
+          python -c "
+          import hashlib, pathlib
+          p = pathlib.Path('final_photos/sadique_profile_permanent.jpg')
+          expected = '6c80afb1a6b6680e7308d2ab82443fc4ef8fb0ab3eb6890d8eca8c3e86ad5f5c'
+          actual = hashlib.sha256(p.read_bytes()).hexdigest()
+          assert actual == expected, f'SHA-256 mismatch: {actual}'
+          print('Permanent Avatar SHA-256 Verified:', actual)
+          "
+
+      - name: Compile all workspace Python modules
+        run: |
+          python -c "
+          import pathlib, py_compile
+          files = [p for p in pathlib.Path('.').rglob('*.py') if not any(x in p.parts for x in ('.git','__pycache__','_archive','third_party'))]
+          for f in files: py_compile.compile(str(f), doraise=True)
+          print(f'Compiled cleanly: {len(files)} files')
+          "
+
+      - name: Run core System Design unit tests
+        run: |
+          python -m unittest tests.test_system_design_core -v

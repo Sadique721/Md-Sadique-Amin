@@ -1,3 +1,54 @@
+<!-- ========== ANIMATED WAVE HEADER BANNER ========== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:8b5cf6&height=210&section=header&text=Md%20Sadique%20Amin&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20Architect%20%7C%20Biometric%20Identity%20%26%20Autonomous%20Studio%20Hub&descAlignY=62&descAlign=50" width="100%" alt="Md Sadique Amin Animated Wave Header" />
+</p>
+
+<!-- ========== TYPING ANIMATION INTRO ========== -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=22D3EE&center=true&vCenter=true&width=780&lines=Senior+System+Design+%7C+DIP+%2B+Circuit+Breaker+%2B+Saga;ONNX+YuNet+%2B+SFace+128-D+%2B+InstantID+5-Pt+Biometrics;6+Upstream+Repos+Cloned+%26+Localized+(EN+%2F+HI+%2F+Hinglish);Postiz+Public+API+v1+%2B+MCP+%2B+SQLite+Transactional+Outbox;3D+Three.js+Studio+%2B+Android+ADB+%2F+Termux+Edge+Node" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- ========== ENTERPRISE STATUS & STACK BADGES ========== -->
+<p align="center">
+  <a href="https://github.com/Sadique721/Md-Sadique-Amin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Sadique721/Md-Sadique-Amin/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20Pipeline&color=10b981&labelColor=0b0f19" alt="CI Status" /></a>
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0b0f19" alt="Python 3.11+" />
+  <img src="https://img.shields.io/badge/FastAPI-Enterprise%20Control%20Plane-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0b0f19" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Biometrics-YuNet%20%2B%20SFace%20%2B%20InstantID-22d3ee?style=for-the-badge&logo=opencv&logoColor=white&labelColor=0b0f19" alt="Biometrics" />
+  <img src="https://img.shields.io/badge/Distribution-Postiz%20v1%20%2B%20MCP-8b5cf6?style=for-the-badge&logo=rss&logoColor=white&labelColor=0b0f19" alt="Postiz" />
+  <img src="https://img.shields.io/badge/SHA--256-Avatar%20Locked-10b981?style=for-the-badge&logo=shieldsdotio&logoColor=white&labelColor=0b0f19" alt="SHA-256 Avatar Locked" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sadique721/Md-Sadique-Amin/stargazers"><img src="https://img.shields.io/github/stars/Sadique721/Md-Sadique-Amin?style=for-the-badge&color=f59e0b&labelColor=0a192f" alt="Stars" /></a>
+  <a href="https://github.com/Sadique721/Md-Sadique-Amin/network/members"><img src="https://img.shields.io/github/forks/Sadique721/Md-Sadique-Amin?style=for-the-badge&color=22d3ee&labelColor=0a192f" alt="Forks" /></a>
+  <a href="docs/SYSTEM_DESIGN.md"><img src="https://img.shields.io/badge/Docs-System%20Design%20(HLD%20%2B%20LLD)-38bdf8?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0a192f" alt="System Design" /></a>
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security-DPDP%20%26%20Zero--Secrets-10b981?style=for-the-badge&logo=shield&logoColor=white&labelColor=0a192f" alt="Security Policy" /></a>
+</p>
+
+<!-- ========== AUTHOR & ARCHITECT PROFILE HEADER CARD ========== -->
+<table>
+<tr>
+<td align="center" width="190">
+  <a href="https://github.com/Sadique721">
+    <img src="final_photos/sadique_profile_permanent.jpg" width="140" alt="Md Sadique Amin Permanent Official Portrait" /><br />
+    <b>Md Sadique Amin</b><br />
+    <sub>AI Systems Architect</sub>
+  </a>
+</td>
+<td>
+
+**Md Sadique Amin** — Software Engineer (`Java / Spring Boot / Python / AI Systems Architecture`) @ **Keyanna Technology Pvt Ltd, Ahmedabad** · B.E. CSE (`GEC Patan`, 2023–2026).
+
+- 🏛️ **System Design Docs:** [`docs/SYSTEM_DESIGN.md`](docs/SYSTEM_DESIGN.md) · [`ADR-001 (Biometrics)`](docs/ADR_001_BIOMETRIC_IDENTITY_LOCK.md) · [`ADR-002 (Postiz Outbox)`](docs/ADR_002_POSTIZ_TRANSACTIONAL_OUTBOX.md) · [`API Spec`](docs/API_SPECIFICATION.md)
+- ⚡ **Quick Launch:** [`web_launchpad.html`](web_launchpad.html) · [`3D Face Studio (index.html)`](index.html) · `python sadique_cli.py architecture`
+- 🌐 **Links:** [GitHub (`Sadique721`)](https://github.com/Sadique721) · [Portfolio](https://myportfoliositesadique.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/md-sadique-amin-b6a948198/) · [YouTube (`@mdsadiqueamin721`)](https://www.youtube.com/@mdsadiqueamin721)
+
+</td>
+</tr>
+</table>
+
 <div align="center">
   <img src="assets/thumbnails/sadique_github_readme_banner_16x9.jpg" alt="Md Sadique Amin — AI Systems Architect Hero Banner" width="100%" />
 </div>
@@ -19,6 +70,7 @@
 
 1. [Permanent Official Profile Picture & Visual Showcase](#1-permanent-official-profile-picture--visual-showcase)
 2. [A-to-Z Enterprise Architecture](#2-a-to-z-enterprise-architecture)
+   - [Senior System Design Patterns & Layered Modules (`core/`, `docs/`, `.github/`)](#2b-senior-system-design-patterns--layered-modules-core-docs-github)
 3. [Upstream Repositories Integrated, Localized & Attribution Matrix](#3-upstream-repositories-integrated-localized--attribution-matrix)
    - [Image 1: `rushindrasinha/youtube-shorts-pipeline` (Verticals v3)](#image-1-rushindrasinhayoutube-shorts-pipeline-verticals-v3)
    - [Image 2: `harry0703/MoneyPrinterTurbo` (Chinese -> Localized EN / Hindi / Hinglish)](#image-2-harry0703moneyprinterturbo-chinese-ui-translated-to-english--hindi--hinglish)
@@ -61,6 +113,25 @@ flowchart LR
     D --> E["5. Transactional Outbox & Distribution<br/>Postiz REST v1 + MCP + Meta Graph + Android ADB"]
     E --> F["6. Persistence & Observability<br/>SQLite WAL + Excel Reports + Web Launchpad + Termux Daemon"]
 ```
+
+### 2B. Senior System Design Patterns & Layered Modules (`core/`, `docs/`, `.github/`)
+
+To elevate the codebase to Principal / Senior Systems Architecture standards without breaking any legacy entrypoint, a decoupled layered governance framework sits cleanly alongside [`integrations/`](integrations/):
+
+<details>
+<summary><b>Click to expand Senior Architectural Modules, Patterns & System Design Contracts</b></summary>
+
+| Layer / Module | Pattern Applied | Concrete Implementation | Key Responsibility |
+| :--- | :--- | :--- | :--- |
+| [`core/contracts.py`](core/contracts.py) | Dependency Inversion (`Protocol`) + Frozen DTOs | `IBiometricGate`, `ITopicHarvester`, `IVideoSynthesizer`, `IPublisherAdapter`, `ContentPipelineRequest` | Decouples high-level orchestration from concrete vendor SDKs & upstream clones |
+| [`core/resilience.py`](core/resilience.py) | Circuit Breaker + Token Bucket + Jitter Backoff | `CircuitBreaker` (`CLOSED`/`OPEN`/`HALF_OPEN`), `TokenBucketRateLimiter`, `retry_with_backoff` | Prevents cascading failures across Postiz, RSS, Gemini & Meta Graph APIs |
+| [`core/event_bus.py`](core/event_bus.py) | Domain Event Pub/Sub + Structured JSONL Audit | `DomainEvent`, `DomainEventBus`, `logs/domain_events.jsonl` | Publishes correlation-tagged events (`pipeline.plan_created`, `biometric_checked`, `completed`) |
+| [`core/container.py`](core/container.py) | Dependency Injection Container | `ServiceContainer`, `build_default_container()` | Centralizes runtime binding & breaker wiring across all 6 upstream integrations |
+| [`core/saga_orchestrator.py`](core/saga_orchestrator.py) | Multi-Stage Saga Coordinator | `EnterpriseSagaOrchestrator.execute_plan_and_verify()` | Coordinates Topic -> Localization -> Biometrics -> Video Spec -> Transactional Outbox cleanly |
+| [`docs/SYSTEM_DESIGN.md`](docs/SYSTEM_DESIGN.md) | HLD / LLD & C4 Architecture Specs | Full Mermaid C4 diagram, SLA latency budgets & failover topology | Documents ACID SQLite WAL + Outbox + ADB edge continuity |
+| [`.github/workflows/ci.yml`](.github/workflows/ci.yml) | Automated Continuous Integration | Syntax compile check, immutable SHA-256 lock check, `core` unit tests | Guards every push and pull request to `main` automatically |
+
+</details>
 
 ---
 
@@ -144,7 +215,21 @@ Losslessly resampled (Lanczos) directly from the untouched permanent portrait:
 Md Sadique Amin/
 ├── README.md                              # Complete A-to-Z enterprise guide (this file)
 ├── .gitignore                             # Excludes secrets, large personal photo archives, third_party/, DBs
-├── sadique_cli.py                         # Unified CLI (status | face | verify | enterprise | localize | api)
+├── pyproject.toml                         # PEP 621 project metadata & pytest configuration
+├── SECURITY.md & CONTRIBUTING.md          # Security governance, DPDP synthetic media & contributor rules
+├── .github/workflows/ci.yml               # GitHub Actions CI pipeline (SHA-256 gate + py_compile + tests)
+├── core/                                  # Senior System Design Architecture Package
+│   ├── contracts.py                       # Dependency Inversion Protocols & typed immutable DTOs
+│   ├── resilience.py                      # 3-State CircuitBreaker, TokenBucketRateLimiter & Exponential Backoff
+│   ├── event_bus.py                       # Thread-safe DomainEventBus & JSONL structured audit sink
+│   ├── container.py                       # Dependency Injection ServiceContainer
+│   └── saga_orchestrator.py               # 6-Stage Saga Pipeline Coordinator with correlation IDs
+├── docs/                                  # Principal Architecture Decision Records & API Specs
+│   ├── SYSTEM_DESIGN.md                   # HLD/LLD C4 Architecture, Failover & Scalability Spec
+│   ├── ADR_001_BIOMETRIC_IDENTITY_LOCK.md # ADR: Immutable SHA-256 + YuNet/SFace + InstantID 5-pt
+│   ├── ADR_002_POSTIZ_TRANSACTIONAL_OUTBOX.md
+│   └── API_SPECIFICATION.md               # REST / FastAPI / CLI / Postiz / Termux endpoint contract
+├── sadique_cli.py                         # Unified CLI (status | face | verify | enterprise | localize | api | architecture)
 ├── verify_and_integrate_all_tools.py      # Dependency & artifact integrity auditor
 ├── index.html                             # 3D Three.js Biometric Master Suite + Prompt Builder
 ├── web_launchpad.html                     # Google Stitch dark slate studio launchpad
@@ -231,6 +316,9 @@ Create or populate credentials locally (gitignored — never committed):
 # 1. Core workspace health check
 python sadique_cli.py status
 
+# 1b. Verify DI Container, Circuit Breakers & 6-Stage Saga Orchestrator dry-run
+python sadique_cli.py architecture
+
 # 2. Live telemetry across all 6 integrated upstream repos & YuNet/SFace gate
 python sadique_cli.py enterprise
 
@@ -268,6 +356,7 @@ python -m unittest discover -s tests -v
 
 | Test Suite | Scope Verified |
 | :--- | :--- |
+| `tests/test_system_design_core.py` | Circuit Breaker state machine, Token Bucket Rate Limiter, Domain Event Bus JSONL sink, DI Container Protocol compliance & Saga Orchestrator probe |
 | `tests/test_enterprise_integrations.py` | All 6 `third_party/` clones, workspace-isolated `verticals`, MoneyPrinter `839`-key `en`/`hi`/`hinglish` localization (`0` CJK leaks), YuNet+SFace `>=0.95` & `ConsistencyGate`, ShortGPT `EditingEngine` DAG, Postiz v1 payload & SQLite outbox, `master_scheduler` imports |
 | `tests/test_daily_production_packager.py` | 32-field production schema, language rules, mandatory `"Hello everyone!"` greeting, prompt/title limits |
 | `tests/test_master_end_to_end.py` | Canonical face anchor integrity, 10-slot cycle, 30-day anti-repetition, emergency kill-switch, sync idempotency |
@@ -284,3 +373,38 @@ python -m unittest discover -s tests -v
 - **Portfolio:** [`myportfoliositesadique.netlify.app`](https://myportfoliositesadique.netlify.app/)
 - **LinkedIn:** [`linkedin.com/in/md-sadique-amin-b6a948198`](https://www.linkedin.com/in/md-sadique-amin-b6a948198/)
 - **Social Channels:** Instagram `@md_sadique_amin_721` · Threads & YouTube `@mdsadiqueamin721` · Facebook `ambani.jasti`
+
+---
+
+<!-- ========== FOOTER NAVIGATION, COMPLIANCE & SIGNATURE ========== -->
+<div align="center">
+
+### Quick Documentation & Governance Navigation
+
+[![System Design](https://img.shields.io/badge/System%20Design-HLD%20%2B%20LLD-22d3ee?style=for-the-badge&logo=diagramsdotnet&logoColor=white&labelColor=0b0f19)](docs/SYSTEM_DESIGN.md)
+[![API Spec](https://img.shields.io/badge/API%20Spec-FastAPI%20%2B%20CLI-38bdf8?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0b0f19)](docs/API_SPECIFICATION.md)
+[![Security](https://img.shields.io/badge/Security-Policy%20Active-10b981?style=for-the-badge&logo=shield&logoColor=white&labelColor=0b0f19)](SECURITY.md)
+[![Contributing](https://img.shields.io/badge/Contributing-Guidelines-f59e0b?style=for-the-badge&logo=git&logoColor=white&labelColor=0b0f19)](CONTRIBUTING.md)
+
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sadique-amin-b6a948198/)
+[![GitHub](https://img.shields.io/badge/GitHub-Sadique721-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sadique721)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white)](https://myportfoliositesadique.netlify.app/)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdsadiqueamin721786@gmail.com)
+
+<br />
+
+*All API credentials, OAuth tokens, and runtime session files are isolated via `.gitignore` and never committed to source control.*  
+*Biometric identity verification adheres strictly to Digital Personal Data Protection (DPDP) & synthetic media transparency standards (`#AIGenerated #VirtualCreator`).*
+
+<p align="center">If this architecture or documentation helps you, consider giving it a star!</p>
+
+<sub>Engineered with Precision &amp; System Design Excellence by <a href="https://github.com/Sadique721"><b>Md Sadique Amin</b></a> &bull; Built with Google Stitch Design System &bull; Isolated Personal AI Ecosystem</sub>
+
+</div>
+
+<!-- ========== ANIMATED WAVE FOOTER ========== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:8b5cf6&height=120&section=footer&width=100%" alt="Md Sadique Amin Animated Wave Footer" />
+</p>

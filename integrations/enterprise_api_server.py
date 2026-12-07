@@ -25,6 +25,8 @@ from engines.analytics_reporter import collect_24h_metrics
 from integrations.biometric_enterprise_gate import PERMANENT_AVATAR_PATH, enterprise_biometric_gate
 from integrations.enterprise_hub import collect_enterprise_status
 from integrations.postiz_enterprise_publisher import postiz_enterprise_publisher
+from core.container import service_container
+from core.event_bus import domain_event_bus
 
 app = FastAPI(
     title="Md Sadique Amin Enterprise AI & Biometric Studio API",
@@ -101,4 +103,12 @@ def postiz_outbox() -> Dict[str, object]:
         "providers_count": len(postiz_enterprise_publisher.list_provider_modules()),
         "base_url": postiz_enterprise_publisher.base_url,
         "live_connected": postiz_enterprise_publisher.is_connected(timeout=1.0),
+    }
+
+
+@app.get("/api/architecture/health")
+def architecture_health() -> Dict[str, object]:
+    return {
+        "architecture": service_container.summary(),
+        "recent_events": domain_event_bus.recent_events(limit=15),
     }
