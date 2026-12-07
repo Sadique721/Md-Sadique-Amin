@@ -94,6 +94,7 @@ class TestSystemDesignCore(unittest.TestCase):
         self.assertIsInstance(service_container.moneyprinter_engine, IVideoSynthesizer)
         self.assertIsInstance(service_container.shortgpt_engine, IVideoSynthesizer)
         self.assertIsInstance(service_container.publisher, IPublisherAdapter)
+        self.assertIsInstance(service_container.publora_publisher, IPublisherAdapter)
 
     def test_05_saga_pipeline_dry_run_and_architecture_cli(self):
         from core.saga_orchestrator import saga_orchestrator

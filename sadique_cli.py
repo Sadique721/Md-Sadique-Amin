@@ -14,7 +14,7 @@ def main():
         "command",
         nargs="?",
         default="status",
-        choices=["status", "face", "verify", "enterprise", "localize", "api", "architecture"],
+        choices=["status", "face", "verify", "enterprise", "localize", "api", "architecture", "publora"],
     )
     args = parser.parse_args()
 
@@ -50,6 +50,10 @@ def main():
             ContentPipelineRequest(topic="Enterprise System Design Health Probe", dry_run=True)
         )
         print(json.dumps({"container": service_container.summary(), "saga_probe": dry}, indent=2))
+    elif args.command == "publora":
+        import json
+        from integrations.publora_enterprise_adapter import publora_enterprise_adapter
+        print(json.dumps(publora_enterprise_adapter.diagnostics(live_probe=True), indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

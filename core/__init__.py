@@ -13,10 +13,23 @@ from core.contracts import (
     PublishReceipt,
     RenderArtifact,
 )
-from core.container import ServiceContainer, service_container
 from core.event_bus import DomainEvent, DomainEventBus, domain_event_bus
 from core.resilience import CircuitBreaker, CircuitBreakerOpenError, TokenBucketRateLimiter
-from core.saga_orchestrator import EnterpriseSagaOrchestrator, saga_orchestrator
+
+_LAZY_CONTAINER = {"ServiceContainer", "service_container"}
+_LAZY_SAGA = {"EnterpriseSagaOrchestrator", "saga_orchestrator"}
+
+
+def __getattr__(name: str):
+    if name in _LAZY_CONTAINER:
+        from core import container
+
+        return getattr(container, name)
+    if name in _LAZY_SAGA:
+        from core import saga_orchestrator as saga_mod
+
+        return getattr(saga_mod, name)
+    raise AttributeError(f"module 'core' has no attribute {name!r}")
 
 __all__ = [
     "BiometricGateResult",

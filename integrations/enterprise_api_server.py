@@ -25,6 +25,7 @@ from engines.analytics_reporter import collect_24h_metrics
 from integrations.biometric_enterprise_gate import PERMANENT_AVATAR_PATH, enterprise_biometric_gate
 from integrations.enterprise_hub import collect_enterprise_status
 from integrations.postiz_enterprise_publisher import postiz_enterprise_publisher
+from integrations.publora_enterprise_adapter import publora_enterprise_adapter
 from core.container import service_container
 from core.event_bus import domain_event_bus
 
@@ -112,3 +113,8 @@ def architecture_health() -> Dict[str, object]:
         "architecture": service_container.summary(),
         "recent_events": domain_event_bus.recent_events(limit=15),
     }
+
+
+@app.get("/api/publora/status")
+def publora_status(live: bool = False) -> Dict[str, object]:
+    return publora_enterprise_adapter.diagnostics(live_probe=live)

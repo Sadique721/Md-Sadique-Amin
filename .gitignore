@@ -8,6 +8,7 @@ third_party/
 .env.*
 secrets/*.json
 !secrets/meta_credentials.template.json
+!secrets/publora_config.template.json
 secrets/*oauth*
 *.token
 client_secrets.json

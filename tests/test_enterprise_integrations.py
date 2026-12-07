@@ -130,8 +130,109 @@ class TestEnterpriseIntegrations(unittest.TestCase):
         st = client.get("/api/enterprise/status")
         self.assertEqual(st.status_code, 200)
         self.assertTrue(st.json()["biometrics_insightface_instantid"]["self_passed"])
+        pub_st = client.get("/api/publora/status")
+        self.assertEqual(pub_st.status_code, 200)
+        self.assertEqual(pub_st.json()["service"], "Publora Cloud REST v1 & MCP")
         metrics = collect_24h_metrics()
         self.assertIn("postiz_outbox_stats", metrics)
+
+    def test_09_publora_adapter_contract_and_s3_media_flow(self):
+        import tempfile
+        from unittest.mock import patch
+        from core.contracts import IPublisherAdapter
+        from core.resilience import CircuitBreaker
+        from integrations.publora_enterprise_adapter import (
+            PubloraEnterpriseAdapter,
+            mask_secret,
+        )
+
+        self.assertEqual(mask_secret("sk_demo12345_example99.sample"), "sk_demo12345...")
+        self.assertEqual(mask_secret(""), "")
+
+        with tempfile.TemporaryDirectory() as td:
+            db = Path(td) / "publora_test.db"
+            offline_pub = PubloraEnterpriseAdapter(api_key="", db_path=db, breaker=CircuitBreaker("offline_cb"))
+            self.assertIsInstance(offline_pub, IPublisherAdapter)
+            self.assertFalse(offline_pub.is_configured())
+            queued = offline_pub.publish_or_queue("Offline draft test", target_platforms=["linkedin"])
+            self.assertEqual(queued["mode"], "queued_offline")
+            self.assertEqual(offline_pub.outbox_stats()["pending"], 1)
+
+            calls = []
+
+            class _FakeResp:
+                def __init__(self, status_code, payload, headers=None):
+                    self.status_code = status_code
+                    self._payload = payload
+                    self.text = json.dumps(payload)
+                    self.headers = headers or {}
+
+                def json(self):
+                    return self._payload
+
+            def _fake_request(method, url, headers=None, json=None, params=None, timeout=15.0):
+                calls.append((method, url, headers or {}, json or {}))
+                if url.endswith("/platform-connections"):
+                    return _FakeResp(
+                        200,
+                        {
+                            "success": True,
+                            "connections": [
+                                {"platformId": "instagram-1784", "username": "md_sadique_amin_721", "connectionStatus": "active", "tokenStatus": "valid"},
+                                {"platformId": "linkedin-Ra41", "username": "Md Sadique Amin", "connectionStatus": "active", "tokenStatus": "valid"},
+                            ],
+                        },
+                    )
+                if url.endswith("/create-post"):
+                    return _FakeResp(200, {"success": True, "postGroupId": "pg_test_123", "scheduledTime": None})
+                if url.endswith("/get-upload-url"):
+                    return _FakeResp(
+                        200,
+                        {
+                            "success": True,
+                            "uploadUrl": "https://publora-prod-media.s3.us-east-1.amazonaws.com/signed",
+                            "fileUrl": "https://media.publora.com/images/avatar.jpg",
+                            "mediaId": "media_test_456",
+                        },
+                    )
+                if "/complete-media/" in url:
+                    return _FakeResp(200, {"success": True, "mediaFile": {"_id": "media_test_456", "status": "ready"}})
+                if "/update-post/" in url:
+                    return _FakeResp(200, {"success": True, "scheduledTime": "2026-12-10T10:00:00Z"})
+                raise AssertionError(f"Unexpected URL: {url}")
+
+            s3_puts = []
+
+            def _fake_put(url, data=b"", headers=None, timeout=30.0):
+                s3_puts.append((url, len(data), headers or {}))
+                return _FakeResp(200, {}, headers={"ETag": '"etag123"'})
+
+            live_pub = PubloraEnterpriseAdapter(
+                api_key="sk_test12345678_masked.samplekey",
+                db_path=db,
+                breaker=CircuitBreaker("live_cb"),
+            )
+            avatar = PROJECT_ROOT / "final_photos" / "sadique_profile_permanent.jpg"
+            with patch("integrations.publora_enterprise_adapter.requests.request", side_effect=_fake_request), \
+                 patch("integrations.publora_enterprise_adapter.requests.put", side_effect=_fake_put):
+                res = live_pub.publish_or_queue(
+                    caption="Scheduled enterprise test post",
+                    media_path=str(avatar),
+                    target_platforms=["instagram", "linkedin"],
+                    post_type="schedule",
+                    scheduled_time="2026-12-10T10:00:00Z",
+                )
+
+            self.assertTrue(res["ok"])
+            self.assertEqual(res["mode"], "publora_live")
+            self.assertEqual(res["postGroupId"], "pg_test_123")
+            self.assertEqual(res["status"], "scheduled")
+            self.assertEqual(len(s3_puts), 1)
+            self.assertEqual(s3_puts[0][1], 727797)
+            self.assertNotIn("x-publora-key", s3_puts[0][2])
+            self.assertEqual(live_pub.outbox_stats()["sent"], 1)
+            diag = live_pub.diagnostics(live_probe=False)
+            self.assertEqual(diag["api_key_masked"], "sk_test12345...")
 
 
 if __name__ == "__main__":

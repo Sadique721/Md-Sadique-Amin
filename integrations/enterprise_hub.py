@@ -25,6 +25,7 @@ if str(PROJECT_ROOT) not in sys.path:
 from integrations.biometric_enterprise_gate import enterprise_biometric_gate
 from integrations.moneyprinter_enterprise import moneyprinter_enterprise
 from integrations.postiz_enterprise_publisher import postiz_enterprise_publisher
+from integrations.publora_enterprise_adapter import publora_enterprise_adapter
 from integrations.shortgpt_enterprise import shortgpt_enterprise
 from integrations.verticals_enterprise_bridge import verticals_bridge
 from core.container import service_container
@@ -38,6 +39,7 @@ def collect_enterprise_status() -> Dict[str, Any]:
         "verticals_v3_image1": verticals_bridge.diagnostics(),
         "moneyprinter_localized_image2": moneyprinter_enterprise.diagnostics(),
         "postiz_distribution_image3": postiz_enterprise_publisher.diagnostics(),
+        "publora_cloud_companion": publora_enterprise_adapter.diagnostics(live_probe=False),
         "shortgpt_editing_engine": shortgpt_enterprise.diagnostics(),
     }
 

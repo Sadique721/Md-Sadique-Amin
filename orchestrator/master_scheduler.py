@@ -24,6 +24,7 @@ from engines.topic_appearance_engine import (
 from engines.laptop_master_avatar_studio import master_studio
 from shared.qa.consistency_gate import consistency_gate
 from integrations.postiz_enterprise_publisher import postiz_enterprise_publisher
+from integrations.publora_enterprise_adapter import publora_enterprise_adapter
 from publishers.instagram import instagram_publisher
 from publishers.facebook import facebook_publisher
 from publishers.threads import threads_publisher
@@ -178,6 +179,15 @@ class SadiqueMasterOrchestrator:
             post_type="now",
         )
         post_ids = {"postiz": postiz_res.get("job_id")}
+        if publora_enterprise_adapter.is_configured():
+            publora_mode = os.environ.get("PUBLORA_MASTER_POST_TYPE", "draft")
+            publora_res = publora_enterprise_adapter.publish_or_queue(
+                caption=caption,
+                media_path=video_path,
+                target_platforms=["instagram", "threads", "linkedin"],
+                post_type=publora_mode,
+            )
+            post_ids["publora"] = publora_res.get("postGroupId") or publora_res.get("job_id")
         video_url = os.environ.get("SADIQUE_PUBLIC_MEDIA_BASE_URL", "")
         if video_url:
             remote_url = f"{video_url.rstrip('/')}/{os.path.basename(video_path)}"

@@ -170,6 +170,13 @@ Every cloned upstream repository resides cleanly inside [`third_party/`](third_p
   - Backs every publish event in a transactional SQLite table (`enterprise_publish_outbox` inside `data/md_sadique_amin_production_ledger.db`) so offline cycles queue reliably and never drop jobs.
   - Self-hosted Docker launch helper at [`scripts/start_postiz_enterprise.ps1`](scripts/start_postiz_enterprise.ps1) + MCP config template at [`integrations/postiz_mcp_manifest.json`](integrations/postiz_mcp_manifest.json).
 
+### Verified Cloud Companion: Publora REST API v1 & MCP (`api.publora.com/api/v1` + `mcp.publora.com`)
+- **What it does in this project:** Pairs seamlessly with self-hosted Postiz via [`integrations/publora_enterprise_adapter.py`](integrations/publora_enterprise_adapter.py) (`IPublisherAdapter`) so scheduled and media posts can dispatch immediately through Publora's managed OAuth cloud when local Docker is stopped.
+- **Official Workflow & Security Controls Verified Live:**
+  - **Auth & Secrets:** Uses `x-publora-key` for REST v1 and `Authorization: Bearer` for JSON-RPC/SSE MCP (`account_context`), loading credentials strictly from gitignored `.env` or `secrets/publora_config.json` (template at [`secrets/publora_config.template.json`](secrets/publora_config.template.json)).
+  - **Verified Connected Channels (Starter `3/3`):** Instagram (`@md_sadique_amin_721` · `instagram-17841452308794738`), Threads (`@mdsadiqueamin721` · `threads-29690142043912692`), and LinkedIn (`Md Sadique Amin` · `linkedin-Ra41S42FRD`) with Starter limits (`15` monthly platform-posts, `3` concurrent scheduled slots, `7`-day schedule horizon).
+  - **Draft-First AWS S3 Media Pipeline:** Executes `POST /create-post` (draft) -> `POST /get-upload-url` -> direct S3 `PUT` (`Content-Type` only) -> `POST /complete-media/{mediaFileId}` -> `PUT /update-post/{postGroupId}`, recording all live/offline jobs in `enterprise_publish_outbox` and exposing masked telemetry at `GET /api/publora/status` and `python sadique_cli.py publora`.
+
 ### Complementary Cloned Upgrades (`ShortGPT`, `InsightFace`, `InstantID`)
 - **`RayVentura/ShortGPT` -> [`integrations/shortgpt_enterprise.py`](integrations/shortgpt_enterprise.py):** Drives real `EditingEngine` JSON DAG timelines (`ADD_VOICEOVER_AUDIO`, `SHOW_IMAGE`, `ADD_CAPTION_SHORT`) with permanent portrait assets.
 - **`deepinsight/insightface` + `instantX-research/InstantID` -> [`integrations/biometric_enterprise_gate.py`](integrations/biometric_enterprise_gate.py):** Upgrades [`shared/qa/face_gate.py`](shared/qa/face_gate.py) from RGB histogram matching to **OpenCV YuNet + SFace 128-D ONNX cosine verification + 5-point facial keypoint geometry + Umeyama ArcFace alignment**, indexes `9` canonical reference vectors, and provides [`shared/qa/consistency_gate.py`](shared/qa/consistency_gate.py) to repair [`orchestrator/master_scheduler.py`](orchestrator/master_scheduler.py).
@@ -229,7 +236,7 @@ Md Sadique Amin/
 │   ├── ADR_001_BIOMETRIC_IDENTITY_LOCK.md # ADR: Immutable SHA-256 + YuNet/SFace + InstantID 5-pt
 │   ├── ADR_002_POSTIZ_TRANSACTIONAL_OUTBOX.md
 │   └── API_SPECIFICATION.md               # REST / FastAPI / CLI / Postiz / Termux endpoint contract
-├── sadique_cli.py                         # Unified CLI (status | face | verify | enterprise | localize | api | architecture)
+├── sadique_cli.py                         # Unified CLI (status | face | verify | enterprise | localize | api | architecture | publora)
 ├── verify_and_integrate_all_tools.py      # Dependency & artifact integrity auditor
 ├── index.html                             # 3D Three.js Biometric Master Suite + Prompt Builder
 ├── web_launchpad.html                     # Google Stitch dark slate studio launchpad
@@ -262,7 +269,12 @@ Md Sadique Amin/
 │   ├── moneyprinter_enterprise.py         # Localized EN/HI/Hinglish MoneyPrinterTurbo engine
 │   ├── shortgpt_enterprise.py             # ShortGPT EditingEngine step DAG builder + renderer
 │   ├── postiz_enterprise_publisher.py     # Postiz Public API v1 client + SQLite outbox queue
+│   ├── publora_enterprise_adapter.py      # Publora Cloud REST v1 (S3 media + MCP) companion publisher
 │   └── postiz_mcp_manifest.json           # MCP endpoint & route reference
+│
+├── secrets/                               # Gitignored live credentials + committed templates
+│   ├── meta_credentials.template.json     # Meta Graph API placeholder template
+│   └── publora_config.template.json       # Publora API & MCP config template
 │
 ├── engines/                               # Core production engines, TTS, adapters & pipelines
 ├── shared/qa/                             # Upgraded face_gate.py & consistency_gate.py
@@ -340,6 +352,9 @@ powershell -ExecutionPolicy Bypass -File .\scripts\start_postiz_enterprise.ps1
 
 # 8. Run a single autonomous orchestrator cycle (Biometric Gate -> Render -> Outbox/Publish)
 python .\orchestrator\master_scheduler.py --run-once --topic "Agentic AI Systems Architecture 2026"
+
+# 9. Verify Publora Cloud REST v1 connections, masked config & outbox stats
+python sadique_cli.py publora
 ```
 
 ---
@@ -357,7 +372,7 @@ python -m unittest discover -s tests -v
 | Test Suite | Scope Verified |
 | :--- | :--- |
 | `tests/test_system_design_core.py` | Circuit Breaker state machine, Token Bucket Rate Limiter, Domain Event Bus JSONL sink, DI Container Protocol compliance & Saga Orchestrator probe |
-| `tests/test_enterprise_integrations.py` | All 6 `third_party/` clones, workspace-isolated `verticals`, MoneyPrinter `839`-key `en`/`hi`/`hinglish` localization (`0` CJK leaks), YuNet+SFace `>=0.95` & `ConsistencyGate`, ShortGPT `EditingEngine` DAG, Postiz v1 payload & SQLite outbox, `master_scheduler` imports |
+| `tests/test_enterprise_integrations.py` | All 6 `third_party/` clones, workspace-isolated `verticals`, MoneyPrinter `839`-key `en`/`hi`/`hinglish` localization (`0` CJK leaks), YuNet+SFace `>=0.95` & `ConsistencyGate`, ShortGPT `EditingEngine` DAG, Postiz v1 payload & SQLite outbox, Publora Cloud S3 media & `IPublisherAdapter` workflow, `master_scheduler` imports |
 | `tests/test_daily_production_packager.py` | 32-field production schema, language rules, mandatory `"Hello everyone!"` greeting, prompt/title limits |
 | `tests/test_master_end_to_end.py` | Canonical face anchor integrity, 10-slot cycle, 30-day anti-repetition, emergency kill-switch, sync idempotency |
 | `tests/test_google_news_rss_engine.py` | Title/publisher parsing, offline fallback, RSS XML parsing, fact classification |
